@@ -1,5 +1,802 @@
 [
     {
+        "title": "Public authorities can now share information with registered digital verification services",
+        "authors": [
+            "Katie Sunley"
+        ],
+        "posted_on": "2026-12-04T16:29:27",
+        "categories": [
+            "Information gateway",
+            "Legislation"
+        ],
+        "content": [
+            {
+                "content": "Public authorities can now share information about an individual with registered digital verification service (DVS) providers to support identity and eligibility checks. This is enabled by, and subject to the conditions in, section 45 of the Data (Use and Access) Act 2025, which has now come into force. This legal power is known as the 'information gateway'. \u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "How the information gateway works\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "This power allows public authorities to share information with DVS providers for the purpose of providing identity or eligibility checks when certain conditions are met. These include:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Benefits of the information gateway\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "This power is designed to support more efficient, fully digital processes across the economy by permitting public authorities to share information directly with registered DVS. This can help to tackle fraud and reduce reliance on physical documents, saving time and money for both individuals and businesses. However, digital verification remains optional, and people can continue to use physical documents if they prefer.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What does commencement of section 45 mean for DVS providers and public authorities?\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Registered DVS providers can contact public authorities to request information about an individual where that information is needed to deliver DVS requested by the individual. ",
+                "tag": "p"
+            },
+            {
+                "content": "Public authorities will consider each request and should discuss details of the request with the DVS provider to determine feasibility and costs. Both organisations will need to agree on how any data sharing will work; this can include contractual and data-sharing arrangements where appropriate. Once this is in place, individual requests can be made and information can be shared accordingly.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Attributes or digital credentials?\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Both! Section 45 of the Act states that a public authority may disclose to registered DVS information relating to an individual. This can include attributes, such as age or address, or government-issued digital credentials, such as the digital driving licence. This helps to give people greater choice about how they use and store their digital credentials if they want to use them.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "As a first step, we strongly encourage registered DVS providers who are planning to provide services to individuals using data held by public authorities to get in touch with the relevant public authorities about setting up the necessary and appropriate data sharing arrangements.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Subscribe to the Enabling Digital Identity blog for further updates.\u00a0",
+                "tag": "p"
+            }
+        ],
+        "link": "https://enablingdigitalidentity.blog.gov.uk/2026/12/04/public-authorities-can-now-share-information-with-registered-digital-verification-services/",
+        "blog": "Enabling digital identity",
+        "blog_link": "https://enablingdigitalidentity.blog.gov.uk",
+        "description": "Public authorities can now share information about an individual with registered digital verification service (DVS) providers to support identity and eligibility checks. This is enabled by, and subject to the conditions in, section 45 of the Data (Use and Access) \u2026"
+    },
+    {
+        "title": "Why soil structure matters: from farming and food production to water quality, flooding, drought and nature\u00a0",
+        "authors": [
+            "Environment Agency"
+        ],
+        "posted_on": "2026-12-04T15:34:03",
+        "categories": [
+            "agriculture",
+            "Climate change",
+            "Drought",
+            "Environment Agency",
+            "Flood",
+            "Nature"
+        ],
+        "content": [
+            {
+                "content": "Good soil structure supports not only crop growth, but the movement of water and nutrients move through our landscapes, and resilience to weather extremes.\u202f\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Healthy soil is full of spaces through which air, water, and roots can move. When soil becomes compacted, these spaces are squeezed. This makes it harder for roots to grow and rainwater to soak in. Water is also more likely to move across the surface, carrying soil and nutrients with it.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Why does soil structure matter?\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "During wet weather, well-structured soil and good land management that slows surface water flows can help reduce water pollution and local surface water flooding. In vulnerable locations, muddy runoff can affect roads and homes. An Environment Agency co-authored case study from East Devon linked soil compaction during maize harvesting and planting subsequent crops in wet weather with increased soil erosion and muddy flooding.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "During drought and prolonged dry weather, like we have seen during 2026, good soil structure helps store water for plants and allows roots to reach moisture.\u202fWhere soil type and geology allow, water can also move deeper to replenish groundwater.\u202f\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Understanding soil conditions matters to farmers.\u00a0 Healthy, well-structured soils can support crop growth and help crops use nutrients from the soil, manufactured fertilisers and organic manures. For farmers, this can mean getting better value from their inputs, while reducing the risk of valuable nutrients, soil and seeds\u00a0 being lost to water and the wider environment. The Agriculture and Horticulture Development Board recognises the importance of healthy soils in making nutrients available to crops and using resources efficiently in their Nutrient Management Guide.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "How do soil conditions influence the Environment Agency\u2019s work?\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Understanding soil conditions helps us regulate agriculture, protect water quality, manage nutrients, support biodiversity, and improve resilience to flooding and drought.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Remote sensing is one of the ways we inspect farms for specific issues and identify where further investigation, advice or guidance may be needed.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Warren Gregory, a Remote Sensing Adviser in our Agriculture Remote Sensing Team said:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "\u201cFrom above, we can identify potential issues linked to the Farming Rules for Water and other agricultural regulations, including potential lack of vegetation cover, livestock poaching and the likely routes runoff may take towards nearby watercourses. ",
+                "tag": "p"
+            },
+            {
+                "content": "\"This helps us to focus attention on where a closer look may be needed. It also helps us prepare reports with useful background information before a farm inspection and support advice, guidance and proportionate regulation.\u201d\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "\u00a0Remote sensing can show where a closer look may be needed, but assessing soil structure also means looking below the surface. Hidden deeper compaction can restrict air and water movement and limit root and crop growth.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Chris Turner, a Soil Protection Adviser in our national Environment and Business Team\u202fsaid:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "\u201cThe soil doesn\u2019t lie. It tells the story of everything that has happened to it, giving us science-led evidence to inform our work.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "\u201cExtracting soil and diagnosing structural problems correctly takes careful handling and observation. Soil type, landscape and management history all help explain what is found. This then supports farming regulation and work on floods, drought, contaminants, nutrients, biodiversity gains and other issues linked to land management.\u201d\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Keeping soil covered over winter can also help protect productive farmland and reduce the risk of soil, sediment, and nutrients reaching rivers. The River Yarty catchment in East Devon provides an example of long-term work with farmers through advice and regulation to improve soil and land management.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The River Yarty is an intensively dairy-farmed area. Maize and other late-harvested crops can leave soil vulnerable to soil erosion or runoff over winter. Runoff from these fields can carry soil and nutrients towards watercourses.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "John Cossens, a Senior Advisor in our Agriculture and Land Team\u202fsaid:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "\u201cI have been advising farmers to choose crops that are suited to the capability of the land. Soil type, soil hydrology, slope and proximity to rivers and streams can all affect whether land is suitable for maize and other late-harvested crops.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "\u201cSatellite monitoring shows a substantial increase in vegetation cover over winter in the River Yarty catchment. Our sustained presence, inspections, advice and engagement with farmers and our partners, along with practical action by farmers has contributed to that change.\u201d\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Remote sensing and satellite images help us identify potential risks and where to take a closer look. Field assessment and professional judgement help us understand the causes and decide what action is appropriate. Advice, engagement and regulation help turn that understanding into practical decisions, supporting more targeted inspections and conversations with farmers. \u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Soil structure can be easy to overlook because much of it is hidden beneath our feet. Yet it connects food production, water quality, drought, flooding, and nature.\u202fThis combination of evidence and practical experience helps the Environment Agency work with farmers and partners, target its resources and support productive land while reducing the risk of diffuse pollution and flooding.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "\u00a0Protecting soil structure remains vital to resilient farming and a healthier environment.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Watch: why good soil structure matters\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Watch our soil structure video on YouTube to learn how good soil structure benefits farming and the environment, and the problems compaction can cause.",
+                "tag": "p"
+            },
+            {
+                "content": "Find out more\u202f\u00a0",
+                "tag": "p"
+            }
+        ],
+        "link": "https://environmentagency.blog.gov.uk/2026/12/04/why-soil-structure-matters-from-farming-and-food-production-to-water-quality-flooding-drought-and-nature/",
+        "blog": "Environment Agency: For homes and habitats.",
+        "blog_link": "https://environmentagency.blog.gov.uk",
+        "description": "Good soil structure supports not only crop growth, but the movement of water and nutrients move through our landscapes, and resilience to weather extremes.\u202f\u202f\u00a0 Healthy soil is full of spaces through which air, water, and roots can move. When soil \u2026"
+    },
+    {
+        "title": "Farming for the Future: Building resilience through healthier soils",
+        "authors": [
+            "The Team"
+        ],
+        "posted_on": "2026-12-04T15:33:21",
+        "categories": [
+            "Defra Farming Podcast",
+            "Farmers",
+            "Payments to improve soil health"
+        ],
+        "content": [
+            {
+                "content": "Livestock farmers are improving their soil health to help reduce costs, boost productivity and build a more resilient farming business.",
+                "tag": "p"
+            },
+            {
+                "content": "Defra\u2019s \u2018Farming for the Future\u2019 campaign brings together practical guidance, on-the-ground experience from farmers, and advice from Catchment Sensitive Farming (CSF) to provide tailored support for farmers in the West Midlands and North West who want to do the same.",
+                "tag": "p"
+            },
+            {
+                "content": "Listen to our podcast",
+                "tag": "h2"
+            },
+            {
+                "content": "In the latest episode of the Defra Farming Podcast - published ahead of World Soils Day (Saturday 5 December 2026) - CSF adviser Laura Teasdale speaks to livestock farmers Nic Renison, who farms a 400-acre upland farm in Cumbria, and Clare Hill, who farms 80 acres in South Shropshire.",
+                "tag": "p"
+            },
+            {
+                "content": "They share their experiences of how their farms have cut costs and improved soil health - with small, simple changes - to build resilience to extreme weather.",
+                "tag": "p"
+            },
+            {
+                "content": "Read on to understand what changes Nic and Clare are making to improve soil health and structure, and why it matters to farming, food production, and the environment.",
+                "tag": "p"
+            },
+            {
+                "content": "Listen to the latest episode wherever you get your podcasts.",
+                "tag": "p"
+            },
+            {
+                "content": "Get to know your soil",
+                "tag": "h2"
+            },
+            {
+                "content": "Nic and Clare both recognise that every farm, and every field, is different. Their first step to lower costs and build resilience was to understand more about their soil. You could do the same to find what works best for your farm.",
+                "tag": "p"
+            },
+            {
+                "content": "They agree that whatever your soil type or starting point, there is significant potential to make improvements.",
+                "tag": "p"
+            },
+            {
+                "content": "The pair discuss a number of simple ways farmers can begin to do this. From digging a small hole to look at the soil\u2019s structure, smell and texture, to counting worms. They also discuss how farmers can go a step further by carrying out infiltration and biological tests.",
+                "tag": "p"
+            },
+            {
+                "content": "Clare shares how soil and forage testing helped her make changes that have improved livestock health and reduced the need for routine worming and fly treatments.",
+                "tag": "p"
+            },
+            {
+                "content": "Nic also highlights some of the physical differences she has seen from soil health improvements. She describes healthy soil as softer and less compacted, allowing it to absorb and hold on to more water when it rains. This is particularly important for building farm resilience to extreme weather.",
+                "tag": "p"
+            },
+            {
+                "content": "Both acknowledge that improving soil health takes time and can require a shift in mindset from more conventional farming approaches. The message is that there is not one single solution. It\u2019s about making small changes and adapting as you go, field by field.",
+                "tag": "p"
+            },
+            {
+                "content": "Improving productivity",
+                "tag": "h2"
+            },
+            {
+                "content": "Nic and Clare have introduced rotational grazing into their farming system to improve productivity and make better use of the resources available on their farms.",
+                "tag": "p"
+            },
+            {
+                "content": "Nic explains how grazing livestock for shorter periods, followed by longer periods of rest, gives grass more time to recover and regrow. The result is more forage for livestock, supporting animal performance and overall farm productivity.",
+                "tag": "p"
+            },
+            {
+                "content": "Clare has seen similar benefits. She explains how her cattle are now finishing at around 24 months on grass alone, helping to reduce spend on additional feed.",
+                "tag": "p"
+            },
+            {
+                "content": "The pair\u2019s advice for farmers looking to start rotational grazing on their farm is that the system does not need to be perfect from the outset. Clare shares how she began by dividing a single field that would previously have been grazed continuously for one or two months into four sections, grazing each section for around a week before moving the livestock on.",
+                "tag": "p"
+            },
+            {
+                "content": "They encourage farmers to reach out and learn from others who are already using similar systems, seeing what works in practice before experimenting with small changes at home.",
+                "tag": "p"
+            },
+            {
+                "content": "Reducing input costs",
+                "tag": "h2"
+            },
+            {
+                "content": "Both farmers say their grazing and soil-management systems have reduced their need for fertiliser, which has reduced their input costs.",
+                "tag": "p"
+            },
+            {
+                "content": "With the price of fertiliser & fuel costs fluctuating significantly in recent years, Clare explains how soil health improvements have allowed her to make better use of the farm\u2019s natural resources. Clare says this has created a more stable and resilient business that is better able to withstand market volatility.",
+                "tag": "p"
+            },
+            {
+                "content": "Nic explains how focusing on soil health has changed the way she manages the farm day-to-day. Rather than relying on machinery, feed or fertiliser to respond to challenges, she now spends more time planning how the livestock will move around the farm and how grass will be managed throughout the year, which she says saves both time and money.",
+                "tag": "p"
+            },
+            {
+                "content": "Both farmers recognise that changing established ways of working can take time but agree that the results seen on the ground - and in their farm finances - continues to reinforce the value of making those changes.",
+                "tag": "p"
+            },
+            {
+                "content": "Resilience to extreme weather",
+                "tag": "h2"
+            },
+            {
+                "content": "Throughout the episode both farmers reflect on the extreme temperatures seen this summer. They share details on how their farms responded to the challenging conditions.",
+                "tag": "p"
+            },
+            {
+                "content": "For Clare in the West Midlands, the region experienced severe drought and wildfires which left the landscape exceptionally dry.",
+                "tag": "p"
+            },
+            {
+                "content": "She shares how this period of extreme weather reinforced the value of the changes she had made to improve soil health. While her fields looked as dry as neighbouring farms on the surface, she continued to see green growth, which she puts down to deeper-rooted grass continuing to cycle and retain water below the ground.",
+                "tag": "p"
+            },
+            {
+                "content": "This resilience in the soil and grass helped Clare get through an exceptionally difficult season. She explains that these benefits become even clearer when the rain returns, as healthier soils are better able to absorb and retain water, which helps the land recover quicker and leaves farms better prepared for future periods of unpredictable weather.",
+                "tag": "p"
+            },
+            {
+                "content": "Nic similarly highlights the importance of having soil that holds on to the water when it rains, especially for building long term farm resilience.",
+                "tag": "p"
+            },
+            {
+                "content": "Together, their experiences show the role healthier soils can play in building stronger, more adaptable systems that are better equipped to cope when conditions become more extreme.",
+                "tag": "p"
+            },
+            {
+                "content": "Further guidance",
+                "tag": "h2"
+            },
+            {
+                "content": "Every farm is different. Support is there to help you improve your soil health in a way that works for your business.",
+                "tag": "p"
+            },
+            {
+                "content": "Explore more about the importance of healthy soils for farming in this post on the Environment Agency Blog.",
+                "tag": "p"
+            },
+            {
+                "content": "You can read the transcript from this latest episode of the podcast on this page on the Farming Blog.",
+                "tag": "p"
+            },
+            {
+                "content": "Catchment Sensitive Farming (CSF)",
+                "tag": "h4"
+            },
+            {
+                "content": "CSF advisers provide free, confidential advice and support tailored to your farm and the challenges you face. They can help you identify practical ways to improve soil health, reduce costs and build a more resilient business.",
+                "tag": "p"
+            },
+            {
+                "content": "Get in touch with Catchment Sensitive Farming, today.",
+                "tag": "p"
+            },
+            {
+                "content": "CSF also host specialist talks, offer on-farm training, and opportunities to learn from other farmers, helping you make informed decisions for your farm.",
+                "tag": "p"
+            },
+            {
+                "content": "CSF is led by Natural England, in partnership with Defra, the Environment Agency, and the Forestry Commission.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defrafarming.blog.gov.uk/2026/12/04/farming-for-the-future-building-resilience-through-healthier-soils/",
+        "blog": "Farming",
+        "blog_link": "https://defrafarming.blog.gov.uk",
+        "description": "Healthier soils = lower costs + greater resilience. Ahead of \u2018World Soils Day\u2019, hear how livestock farmers Nic and Clare are making small changes to build stronger farm businesses."
+    },
+    {
+        "title": "New Peatland Restoration Grant Scheme 2027-2029",
+        "authors": [
+            "Steve Clarke"
+        ],
+        "posted_on": "2026-12-04T14:54:17",
+        "categories": [
+            "Climate change",
+            "Ecosystem Services",
+            "Natural England",
+            "Nature Recovery",
+            "Nature-based solutions",
+            "Peat",
+            "Wildfire"
+        ],
+        "content": [
+            {
+                "content": "By Steve Clarke, Principal Officer, Peatland Grant Schemes Natural England",
+                "tag": "p"
+            },
+            {
+                "content": "Natural England, on behalf of Defra, is launching a new Peatland Restoration Grant Scheme, running from April 2027 to March 2029 and opening to applicants early in the new year. Part of the government's wider package to strengthen wildfire prevention and response, the scheme will fund work to rewet and restore damaged peatlands, helping to protect people, wildlife and habitats from the growing risk of fire. Read on to find out how peatland restoration works, how it can reduce the risk and severity of wildfires, and how to join our webinar on 7 January 2027.",
+                "tag": "p"
+            },
+            {
+                "content": "New Scheme",
+                "tag": "p"
+            },
+            {
+                "content": "Natural England is pleased to announce the launch of a new Peatland Restoration Grant Scheme on behalf of Defra. The scheme will run from April 2027 to March 2029 and will be open to applicants early in the new year and builds on the previous Nature for Climate Peatland Grant Scheme. Successful projects will be expected to deliver restoration activities in both years.",
+                "tag": "p"
+            },
+            {
+                "content": "A webinar providing full information on the new scheme will be held on 7 January 2027. To sign up to the event please email the Peatland Scheme mailbox.",
+                "tag": "p"
+            },
+            {
+                "content": "The scheme follows the government announcement at the Wildfire Summit in October 2026, which set out a package of measures to strengthen wildfire prevention and response through \u00a325 million of additional funding. As part of this package, Defra will support farmers and landowners to develop Wildfire Management Plans, establish firebreaks and fire ponds, as well as direct peatland restoration.",
+                "tag": "p"
+            },
+            {
+                "content": "Peatland Restoration and Wildfire",
+                "tag": "p"
+            },
+            {
+                "content": "Climate change is increasing the risk of wildfires and drought by creating hotter, drier conditions in which large fires can develop and spread, threatening people and wildlife across the country. The major fires of recent summers have also demonstrated how vulnerable drained and degraded peatlands are to burning.",
+                "tag": "p"
+            },
+            {
+                "content": "Fortunately, nature itself can be one of our best defences against wildfire. Restoring degraded peatlands and keeping more water in the landscape, creates healthier, more resilient habitats that are less susceptible to fire. Evidence shows that habitat restoration at scale, including re-wetting drained peat, can reduce the risk and severity of future wildfires while also helping to tackle climate change.",
+                "tag": "p"
+            },
+            {
+                "content": "Restoring damaged peatlands involves helping the peat hold more water. Bare and eroding peat is stabilised using materials such as stone and timber dams or heather brash. Drainage channels blocked with solid dams made from timber or peat to prevent water escaping. On gently sloping areas, low peat banks can also be created to spread water more evenly across the landscape. Underground channels within the peat also are identified and blocked, helping to restore the peatland\u2019s natural water levels. The Peatland Restoration Grant Scheme will fund restoration activities such as these, as well as activities to survey new areas to come into restoration.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Further information",
+                "tag": "p"
+            },
+            {
+                "content": "If you have any questions on the new scheme, please send them to the Peat Team Peatland Scheme mailbox (peatlandscheme@naturalengland.org.uk).",
+                "tag": "p"
+            },
+            {
+                "content": "Steve Clarke",
+                "tag": "p"
+            },
+            {
+                "content": "Principal Officer, Peatland Grant Schemes, Natural England",
+                "tag": "p"
+            }
+        ],
+        "link": "https://naturalengland.blog.gov.uk/2026/12/04/new-peatland-restoration-grant-scheme-2027-2029/",
+        "blog": "Natural England",
+        "blog_link": "https://naturalengland.blog.gov.uk",
+        "description": "By Steve Clarke, Principal Officer, Peatland Grant Schemes Natural England Natural England, on behalf of Defra, is launching a new Peatland Restoration Grant Scheme, running from April 2027 to March 2029 and opening to applicants early in the new year. \u2026"
+    },
+    {
+        "title": "Another life for our hardware: saving cash and carbon",
+        "authors": [
+            "Gerry Hackett"
+        ],
+        "posted_on": "2026-12-04T11:39:08",
+        "categories": [
+            "Circular economy",
+            "GDSA",
+            "Sustainable ICT"
+        ],
+        "content": [
+            {
+                "content": "When we buy a piece of technology, how far ahead are we thinking? Getting it up and running is only the start. What happens when it needs a repair, when its first user no longer needs it, or when it finally reaches the end of its useful life?",
+                "tag": "p"
+            },
+            {
+                "content": "Those are the kinds of questions we wanted to help people work through in the new Hardware Lifecycle Toolkit, published by the Government Digital Sustainability Alliance (GDSA) Circular Economy working group. As lead author, I want it to be something people can use, not just something they read and put aside.",
+                "tag": "p"
+            },
+            {
+                "content": "The idea is straightforward: help government and public sector teams understand and measure how a more circular approach to hardware can save money and reduce environmental impacts.",
+                "tag": "p"
+            },
+            {
+                "content": "There is plenty at stake. The UK government spends billions of pounds each year buying, deploying and managing technology. It also generated nearly 1000 tonnes of e-waste in 2024/2025. For me, that makes looking after our hardware a question of getting good value from public money as well as doing better for the environment.",
+                "tag": "p"
+            },
+            {
+                "content": "We have written the Toolkit for anyone involved in those decisions: policymakers, purchasers, contract managers, sustainability specialists, departmental managers and accountants. You do not need to be a circular economy specialist to get something from it.",
+                "tag": "p"
+            },
+            {
+                "content": "What is inside?",
+                "tag": "h2"
+            },
+            {
+                "content": "The Toolkit has three main sections. The first explains circularity and the benefits of making it a bigger part of how government works.",
+                "tag": "p"
+            },
+            {
+                "content": "The second looks at the policy questions. A big theme here is consistency: there is a lot to be gained from taking a shared approach across government rather than solving the same problems separately. It covers:",
+                "tag": "p"
+            },
+            {
+                "content": "The third section gets into the practical detail, with separate toolkits for Datacentre/Networking and End User Devices.",
+                "tag": "p"
+            },
+            {
+                "content": "Think beyond the first life",
+                "tag": "h2"
+            },
+            {
+                "content": "Both toolkits follow the same six stages of the hardware lifecycle:",
+                "tag": "p"
+            },
+            {
+                "content": "We start by getting the right equipment, putting it where it is needed and keeping it working properly. At the end of its first or second life, it needs to be decommissioned, data cleansed and audited.",
+                "tag": "p"
+            },
+            {
+                "content": "But that does not automatically mean it is ready for recycling. Could it be used elsewhere in the organisation? Could it be resold to someone who still needs it? Reuse should be our first option. When hardware really does reach the end of its useful life, the aim should be to recover as much raw material as possible. Then the cycle starts again.",
+                "tag": "p"
+            },
+            {
+                "content": "At each stage, the toolkits highlight good practice and the cash and carbon benefits. You can use them to explore the two hardware categories, understand a particular service activity or check that a contract covers what it needs to.",
+                "tag": "p"
+            },
+            {
+                "content": "Start asking the questions early",
+                "tag": "h2"
+            },
+            {
+                "content": "One message I would really like readers to take away is that good reporting matters. Agree it with suppliers early, build it into contracts and make sure it arrives regularly. Without that information, it is much harder to make good decisions or spot problems before they lead to costly changes.",
+                "tag": "p"
+            },
+            {
+                "content": "That is part of building a better relationship with product and service providers - one that works financially and environmentally.",
+                "tag": "p"
+            },
+            {
+                "content": "Many of the opportunities begin before we buy anything. Here are some practical things to consider:",
+                "tag": "p"
+            },
+            {
+                "content": "The bigger aim is to plan for several lives for our ICT equipment, rather than just the first one. Once we know what to measure and the reports start coming in, we can build a clearer picture of costs and carbon impacts - and use it to make better decisions over the longer term.",
+                "tag": "p"
+            },
+            {
+                "content": "Give it a read - then make it work for you",
+                "tag": "h2"
+            },
+            {
+                "content": "My advice is to read the toolkit from start to finish at least once. It is worth seeing how the wider circularity questions, the policy choices and the practical hardware guidance fit together. After that, dip back into the parts that help with the decisions in front of you.",
+                "tag": "p"
+            },
+            {
+                "content": "This has been a shared effort, drawing on knowledge from academia, the private sector and government. From the outset, our working group wanted to create a practical guide that helps people find improvements, large and small.",
+                "tag": "p"
+            },
+            {
+                "content": "Buying and deploying hardware will always be a complex and expensive part of keeping government working. But there are still better ways to do it. My hope is that this Toolkit helps you find a useful starting point - and see where your next decision could save both cash and carbon.",
+                "tag": "p"
+            },
+            {
+                "content": "More information",
+                "tag": "h2"
+            },
+            {
+                "content": "Gerry Hackett is a member of the GDSA circular economy working group and lead Toolkit author.",
+                "tag": "p"
+            },
+            {
+                "content": "If you're interested in finding out more about what we do check out our\u00a0LinkedIn page\u00a0for all the latest news, stories and comment. While you're there, why not give us a follow?",
+                "tag": "p"
+            },
+            {
+                "content": "Like what you read?\u00a0Subscribe to the blog\u00a0for all the latest updates.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://sustainableict.blog.gov.uk/2026/12/04/another-life-for-our-hardware-saving-cash-and-carbon/",
+        "blog": "UK Government Sustainable ICT",
+        "blog_link": "https://sustainableict.blog.gov.uk",
+        "description": "What if we planned for a second life for our IT equipment before we bought it? The Hardware Lifecycle Toolkit shows how public sector teams can keep kit in use for longer, cut costs and reduce carbon emissions."
+    },
+    {
+        "title": "Helping families keep children safe online: designing around parents, not government",
+        "authors": [
+            "Becky Loftus"
+        ],
+        "posted_on": "2026-12-04T10:56:00",
+        "categories": [
+            "Agile",
+            "Cross-government",
+            "design",
+            "digital inclusion",
+            "equity",
+            "multidisciplinary teams",
+            "product management",
+            "Uncategorized",
+            "user research",
+            "User-centred design"
+        ],
+        "content": [
+            {
+                "content": "Parents do not think about which government department is responsible for online safety, media literacy or children\u2019s wellbeing. They want trustworthy advice that helps them keep their children safe.",
+                "tag": "p"
+            },
+            {
+                "content": "Our research showed how difficult that advice could be to find. Information is often spread across organisations and topics, leaving parents overwhelmed, unsure which sources to trust and uncertain where to start.",
+                "tag": "p"
+            },
+            {
+                "content": "Parents and carers are often the first people children turn to when something goes wrong online. They need practical, reliable support when that happens. Better still, more proactive parents want to know what they can do to make sure their children have the right protections in place before they get access to a device or indeed when they should give access to different devices, apps or games, for how long and what they can do to ensure healthy screen use.",
+                "tag": "p"
+            },
+            {
+                "content": "For our Customer Experience & Design team, the challenge was clear: how could we help parents find support without expecting them to understand how government is organised?",
+                "tag": "p"
+            },
+            {
+                "content": "Starting with the problem, not the solution",
+                "tag": "h2"
+            },
+            {
+                "content": "Our Customer Experience & Design team works across the Department for Education (DfE). We use research, data and design to understand people\u2019s whole experience of digital services and information, rather than focusing on individual policies or services.",
+                "tag": "p"
+            },
+            {
+                "content": "For online safety, our aim became creating a single, trusted place where parents could find practical steps to protect the children in their care.",
+                "tag": "p"
+            },
+            {
+                "content": "Colleagues working on media literacy policy in the then Department for Science, Innovation and Technology were exploring similar issues and were planning a communications campaign to parents. Their work has since moved to the Department for Culture, Media and Sport (DCMS).",
+                "tag": "p"
+            },
+            {
+                "content": "We joined forces to solve the problem parents had described, rather than letting departmental boundaries determine the solution.",
+                "tag": "p"
+            },
+            {
+                "content": "Bringing different expertise together",
+                "tag": "h2"
+            },
+            {
+                "content": "Neither team had all the skills and capabilities needed to tackle the problem alone.",
+                "tag": "p"
+            },
+            {
+                "content": "DfE brought user research, service and content design, digital delivery and analytics. DCMS brought policy leadership, media literacy expertise, communications and campaign delivery. The Government Communication Service offered existing technology we could reuse.",
+                "tag": "p"
+            },
+            {
+                "content": "We agreed that evidence, not organisational ownership, should shape the result. We established joint decision-making and approvals, working through differences in departmental priorities and governance so they did not hold up delivery.",
+                "tag": "p"
+            },
+            {
+                "content": "For me, good cross-government working means bringing together the capabilities needed to solve a shared problem, not simply bringing organisations into the same room.",
+                "tag": "p"
+            },
+            {
+                "content": "Designing with parents",
+                "tag": "h2"
+            },
+            {
+                "content": "Research continued throughout, shaping the service as it developed.",
+                "tag": "p"
+            },
+            {
+                "content": "Across 6 rounds of research, quantitative testing gathered around 2,700 responses from multiple surveys and user tests. We also carried out a total of 37 one-to-one interviews with parents from different backgrounds. Prototype testing helped us refine the content and how we organised it.",
+                "tag": "p"
+            },
+            {
+                "content": "We created 17 pages of easy-to-read content, linking to more than 60 trusted and approved external resources. These included help on how to report abuse or child exploitation and to remove nude images published online.",
+                "tag": "p"
+            },
+            {
+                "content": "A trusted destination did not mean keeping parents on a government website. Where another organisation offered suitable advice or specialist support, we helped parents reach it, for example Internet Matters produce hundreds of device-specific step-by-step guides on how to set up parental controls.",
+                "tag": "p"
+            },
+            {
+                "content": "The site helps parents start conversations about online safety, set parental controls, address online bullying, understand online hate and misogyny, and find help when something goes wrong.",
+                "tag": "p"
+            },
+            {
+                "content": "One piece of feedback summed up what we hoped to achieve:",
+                "tag": "p"
+            },
+            {
+                "content": "\u201cEverything I need is there.\u201d",
+                "tag": "p"
+            },
+            {
+                "content": "Reusing what government already had",
+                "tag": "h2"
+            },
+            {
+                "content": "User-centred design does not always mean building something new. Sometimes it means making better use of what already exists.",
+                "tag": "p"
+            },
+            {
+                "content": "We used the Government Communication Service\u2019s existing campaign platform rather than developing a bespoke website. This helped us deliver more quickly and benefited users and taxpayers. A shared destination also reduced the need for separate departmental or campaign websites offering overlapping advice.",
+                "tag": "p"
+            },
+            {
+                "content": "Learning after launch",
+                "tag": "h2"
+            },
+            {
+                "content": "The service launched in February 2026. Since then, research, analytics and feedback have helped us understand how people find and use the site, and where to improve it.",
+                "tag": "p"
+            },
+            {
+                "content": "In our research, 85% of parents said they would be likely or very likely to use the website again. In its first 6 months, the site achieved 195,000 impressions and reached the top 10 in Google search rankings. Its content has also appeared in more than 1 in 10 relevant AI-generated search summaries.",
+                "tag": "p"
+            },
+            {
+                "content": "Government information needs to be easy to find, not just easy to navigate. As search habits change, we need to understand how people seek help, including through AI tools, so authoritative content remains discoverable.",
+                "tag": "p"
+            },
+            {
+                "content": "We have added content on gaming, bullying, online hate and misogyny, children\u2019s online privacy and emerging AI risks. Testing with parents has also informed new navigation, making information easier to find by age, stage and topic as the content grows with new guidance for parents around screen use and the upcoming social media ban.",
+                "tag": "p"
+            },
+            {
+                "content": "Applying what we have learned",
+                "tag": "h2"
+            },
+            {
+                "content": "Online safety is one example of a wider challenge we are exploring at DfE.",
+                "tag": "p"
+            },
+            {
+                "content": "Our wider research with parents and carers suggests a significant amount of government information is fragmented across websites, services and organisations. It often follows government structures rather than parents\u2019 questions or circumstances.",
+                "tag": "p"
+            },
+            {
+                "content": "Our team is exploring how DfE and wider government can make support easier to navigate. This work is still developing, but the online safety project offers lessons: understand the whole problem, work across boundaries and reuse capabilities where they meet the need.",
+                "tag": "p"
+            },
+            {
+                "content": "There is a simple principle behind this: people should not need to understand how government is organised to get help from government.",
+                "tag": "p"
+            },
+            {
+                "content": "What we learned",
+                "tag": "h2"
+            },
+            {
+                "content": "There are 3 lessons I would take from this work.",
+                "tag": "p"
+            },
+            {
+                "content": "Start with the user need, not departmental ownership",
+                "tag": "p"
+            },
+            {
+                "content": "Parents needed trustworthy information to keep their children safe, not another departmental website. Starting there changed the conversation from \u201cwho owns this?\u201d to \u201cwhat do parents need from us?\u201d",
+                "tag": "p"
+            },
+            {
+                "content": "Reuse before you build",
+                "tag": "p"
+            },
+            {
+                "content": "Existing Government Communication Service technology helped us deliver in 5 months, at around one-fifth of the estimated cost of a bespoke website. We built on government capability rather than paying to recreate it.",
+                "tag": "p"
+            },
+            {
+                "content": "Bring different capabilities to the same problem",
+                "tag": "p"
+            },
+            {
+                "content": "Policy, communications, research, design, digital delivery and analytics each contributed different expertise. Combining them around a shared problem made something possible that would have been much harder for either department to deliver alone.",
+                "tag": "p"
+            },
+            {
+                "content": "As our DCMS colleagues reflected:",
+                "tag": "p"
+            },
+            {
+                "content": "\u201cMore than a successful website, this work demonstrates the value of bringing together policy, digital and communications expertise around a shared objective.\u201d",
+                "tag": "p"
+            },
+            {
+                "content": "Success means practical support for parents and a way of working across government that starts with people\u2019s needs, reuses capability and reduces duplication.",
+                "tag": "p"
+            },
+            {
+                "content": "Children\u2019s online lives, technology and parents\u2019 needs will keep changing. This approach gives us a foundation to keep improving.",
+                "tag": "p"
+            },
+            {
+                "content": "Visit Help your child stay safe online to find practical advice and support for helping children navigate the online world safely.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://dfedigital.blog.gov.uk/2026/12/04/helping-families-keep-children-safe-online-designing-around-parents-not-government/",
+        "blog": "DfE Digital, Data and Technology",
+        "blog_link": "https://dfedigital.blog.gov.uk",
+        "description": "Parents do not think about which government department is responsible for online safety, media literacy or children\u2019s wellbeing. They want trustworthy advice that helps them keep their children safe. Our research showed how difficult that advice could be to find. \u2026"
+    },
+    {
         "title": "How video and remote hearings could help boost performance and improve timeliness\u00a0",
         "authors": [
             "Graeme Goldsmith, Deputy Director, North East"
