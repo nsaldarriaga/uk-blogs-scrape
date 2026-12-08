@@ -1,0 +1,748 @@
+[
+    {
+        "title": "How local planning authorities are using Extract:\u202f6 months of real results\u00a0",
+        "authors": [
+            "The Digital Planning team"
+        ],
+        "posted_on": "2026-12-07T13:29:56",
+        "categories": [
+            "Artificial Intelligence",
+            "Data",
+            "Digital Planning"
+        ],
+        "content": [
+            {
+                "content": "It has been 6 months since we launched our artificial intelligence (AI) tool Extract. In that time, local planning authorities (LPAs) across England have used it to turn scanned, decades-old planning documents into data in minutes rather than hours.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What Extract does and why it matters\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "For years, digitising planning records by hand has been too big a job for many LPAs. Decades of Tree Preservation Orders (TPOs), article 4 directions and conservation areas sit in PDFs, on paper or in scans, and each document can take an officer up to 2 hours to process, which can be overwhelming among the other demands officers face.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Extract has taken aim at that problem. It is an AI-powered tool that reads these planning documents and turns the information in them into data, ready for a planning professional or Geographic Information System (GIS) officer to check. Built by the Ministry of Housing, Community and Local Government's Digital Planning programme and the government\u2019s Incubator for Artificial Intelligence (i.AI), it has been free to LPAs in England since June 2026.\u202fYou can read more about why we built it in our launch blog post. \u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Since launch, it has been able to handle 3 document types: conservation areas, article 4 directions and TPOs. All are critical to planning decisions, but are often held on paper or in scans that can take hours to digitise by hand. And in November we added the ability to extract site boundaries from any planning document or map.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "In our initial evaluations, Extract halved the time officers spent digitising records, with savings of up to 80% on less complex documents, helping authorities to work through the backlog.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The time saved for planners is useful in itself. But the bigger prize is what open, standardised planning data makes possible. Once an LPA's data is published openly, residents and applicants can see the constraints on a site before they apply for planning permission, meaning fewer wasted applications and fewer delays. Standardised data also powers innovative digital tools and will be invaluable as LPAs start to use AI and other new technology.\u202f\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Open, standardised data is also becoming a requirement. In the Autumn Budget 2026, the government committed to mandate the digitisation and publication of key planning documents as open data by the end of 2027, removing barriers to wider AI adoption. Extract is designed to help LPAs get there.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "How local planning authorities have been using Extract",
+                "tag": "h2"
+            },
+            {
+                "content": "1. Clearing the archive: Medway Council\u00a0",
+                "tag": "h3"
+            },
+            {
+                "content": "Medway Council has digitised over 651 TPO documents, most of them dating back to the 1960s. Before Extract, its planning data was isolated across separate systems making it hard to search or analyse. Many documents were poorly scanned, distorted, or missing identifiable landmarks. Using Extract to pull out dates, boundaries, trees and text, the team have been able to review and edit the results before saving them to their own databases.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Joanna Johnson, Medway Council\u2019s Digital and Data Officer, said:",
+                "tag": "p"
+            },
+            {
+                "content": "Medway has also played a big part in shaping the product. The team\u2019s feature requests led to a clearer \u2018in progress\u2019 and \u2018complete\u2019 view for document status, and to Google Street View being built into Extract, so that officers can check whether trees are still there.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Richard Hicks, Medway Council\u2019s Chief Executive, said:",
+                "tag": "p"
+            },
+            {
+                "content": "Medway is now moving on to digitise its conservation areas and article 4 directions.\u202f\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "2. Dealing with the toughest documents: South Staffordshire Council\u202f\u00a0",
+                "tag": "h3"
+            },
+            {
+                "content": "We expected Extract to turn clean, well-scanned maps and text into reliable data. What surprised us was how well it handles the ones that are barely legible.",
+                "tag": "p"
+            },
+            {
+                "content": "Many council archives hold faded photocopies, scanned at odd angles, with maps that have nearly disappeared. These documents sit at the bottom of the digitisation pile because they take the most time and patience to work through by hand.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "In several cases, even complicated TPOs, Extract found enough to work with \u2013 a faint boundary line, a partial road name, a local landmark \u2013 to place the order on the map and extract usable data from it.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "South Staffordshire Council sent us a TPO from 1958. It covered 330 trees, had handwritten edits and included a faded map made up of several sheets of paper stuck together.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Jon Allinson, Senior Planning Digital Development Officer at South Staffordshire Council, said:",
+                "tag": "p"
+            },
+            {
+                "content": "Extract is not just speeding up the straightforward cases. It is finding data in the records that take LPAs the longest to deal with.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "3. Improving data accuracy: Royal Borough of Kingston upon Thames\u202f\u00a0",
+                "tag": "h3"
+            },
+            {
+                "content": "Extract is not only for councils starting from scratch. The Royal Borough of Kingston upon Thames is using it to correct data it has already digitised.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Kingston's TPOs were digitised as areas rather than individual points, with each area covering up to 12 trees. Recapturing each tree as its own record, in the right location and with the right details, is a big job by hand. Kingston is using Extract to do it.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Katy Rafietabar, Geographic Information System (GIS) Analyst at the Royal Borough of Kingston upon Thames, said: ",
+                "tag": "p"
+            },
+            {
+                "content": "4. Finding new uses: Swale Borough Council\u202f\u00a0",
+                "tag": "h3"
+            },
+            {
+                "content": "Swale Borough Council found a use for Extract that we had not yet planned for. Its base maps were not yet updated to show new developments going through the planning process, so it uploaded an applicant's site plan as if it were an article 4 direction. Extract plotted the site on a map.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Rachel Drew-Phillips, Customer Focus and Business Support at Swale Borough Council, said: ",
+                "tag": "p"
+            },
+            {
+                "content": "Other councils told us this would be valuable too, because the boundary of a site appears in many of the documents they handle. So we have built it into Extract as a feature you can now choose to use and launched this in November.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Extract captures geographical information from a map, or from a document with an address, and identifies the boundary line that marks the edge of a site on a plan. Geography is common to many planning documents, so you can use it to get the sites from documents that do not yet have a data specification, such as planning applications and assets of community value, and from any maps in them.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Extract cannot capture the other details in these documents, because there are no defined data standards for them yet but the team has enabled LPAs to capture them in a standardised way.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Shaped by local planning authorities\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Thirty-four LPAs took part in user research and testing as we built Extract. Their involvement was essential. Extract recently won the Commonwealth Telecommunications Organisation's Digital Excellence Award for Digital Applications and Innovation and that recognition belongs as much to the LPAs who helped shape the tool as to the team who built it.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We also wanted to recognise some of the LPAs we have been working with directly. At the Open Digital Planning (ODP) event in Norwich on 7 October, we handed out 3 awards of our own. The Extract Awards are less formal, and went to the LPAs that have got the most out of the tool so far. ",
+                "tag": "p"
+            },
+            {
+                "content": "We continue to run user research sessions and regular online drop-in sessions for LPAs, so that we can keep improving the tool. Recent changes include more document statuses, Google Street View, larger batch sizes and more export types.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We are also asking LPAs which document types and data sets would make the biggest difference to their teams, to help decide what Extract works on next.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Get involved\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "If your LPA has not tried Extract yet, start at https://extract.ai.gov.uk/. You will find an introductory video and guidance, and you can sign in directly with your GOV.UK email address. It only takes a few minutes to see what Extract can do with one of your documents.\u202f\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Richard Hicks, Chief Executive of Medway Council, said:",
+                "tag": "p"
+            },
+            {
+                "content": "If you already use Extract, keep sharing your documents, experiences and priorities with us so that we can continue to improve the tool.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "For questions, to get involved in future testing or to join one of our regular online LPA drop-in sessions, email extract@communities.gov.uk.\u00a0",
+                "tag": "p"
+            }
+        ],
+        "link": "https://mhclgdigital.blog.gov.uk/2026/12/07/how-local-planning-authorities-are-using-extract-6-months-of-real-results/",
+        "blog": "MHCLG Digital",
+        "blog_link": "https://mhclgdigital.blog.gov.uk",
+        "description": "Six months on, local planning authorities are showing us what our AI tool, Extract, can do. From clearing a decades-old backlog to correcting existing records and plotting new site boundaries, hear what has worked, what surprised them and how it has benefited their planning services."
+    },
+    {
+        "title": "UK Space Agency funds new space debris research",
+        "authors": [
+            "UK Space Agency"
+        ],
+        "posted_on": "2026-12-07T12:42:40",
+        "categories": [
+            "Space sustainability"
+        ],
+        "content": [
+            {
+                "content": "The UK Space Agency has awarded more than \u00a3350,000 to a new set of technical studies. They will support international research into space debris through the Inter-Agency Space Debris Coordination Committee (IADC).",
+                "tag": "p"
+            },
+            {
+                "content": "Supporting international space debris research",
+                "tag": "h2"
+            },
+            {
+                "content": "The IADC brings together 13 member agencies and three associate members to coordinate scientific and technical research into space debris. Its work has helped inform internationally recognised approaches to reducing the risks from space debris. It also supports the evidence base used by space agencies, regulators and operators around the world.",
+                "tag": "p"
+            },
+            {
+                "content": "The latest studies will contribute to the IADC's working groups by investigating emerging challenges facing the space environment. These range from orbital congestion (too many objects in the same orbits) and debris risk to activity in the cislunar environment (the space between Earth and the Moon).",
+                "tag": "p"
+            },
+            {
+                "content": "Prof Anu Ojha, Chief Technology Officer at the UK Space Agency, said:",
+                "tag": "p"
+            },
+            {
+                "content": "Dr Mamatha Maheshwarappa, Chief Engineer for Research and Development at the UK Space Agency, said:",
+                "tag": "p"
+            },
+            {
+                "content": "UK leadership in space sustainability",
+                "tag": "h2"
+            },
+            {
+                "content": "The UK Space Agency contributes to international efforts to improve the safety and sustainability of the space environment. It does this through its involvement in the IADC and forums such as the United Nations Committee on the Peaceful Uses of Outer Space (UNCOPUOS).",
+                "tag": "p"
+            },
+            {
+                "content": "This forms part of wider UK activity across:",
+                "tag": "p"
+            },
+            {
+                "content": "Funded Studies:",
+                "tag": "h2"
+            },
+            {
+                "content": "Lot 1.1: Space Environment Metrics \u2013 University of Strathclyde: Developing a metric framework to better measure the long-term sustainability and health of the orbital environment.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Lot 1.2: Cis-lunar orbit stability and evolution \u2013 University of Strathclyde: Developing tools to model the stability and long-term evolution of objects orbiting in the region between the Earth and Moon.",
+                "tag": "p"
+            },
+            {
+                "content": "Lot 1.3: Impact of large constellations on launch collision avoidance \u2013 SpaceROC Ltd: Assessing how the growth of large satellite constellations could affect collision avoidance and the availability of safe launch windows.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Lot 2.1: Critical Space Debris Threshold: Vulnerability \u2013 University of Padova: Investigating spacecraft vulnerability to debris to improve understanding of critical thresholds in the orbital environment.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Lot 2.2: Critical Space Debris Threshold: Fragmentation \u2013 University of Padova: Investigating how fragmentation events influence critical debris thresholds and the long-term evolution of the orbital environment.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Lot 3.1: Lunar surface impact ejecta effects \u2013 Space Professionals Partnership Ltd: Assessing how material ejected by impacts on the lunar surface could affect spacecraft and the lunar orbital environment.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Lot 3.2: Space Debris Mitigation Guidelines for RPOD missions \u2013 Space Professionals Partnership Ltd and (independently) SpaceROC Ltd: Two studies exploring how existing space debris mitigation guidelines could be adapted for rendezvous, proximity operations and docking missions.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Together, the studies will strengthen understanding of the evolving space environment, from measuring sustainability and managing orbital congestion to supporting responsible activity as exploration and commercial activity expand towards the Moon.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://space.blog.gov.uk/2026/12/07/uk-space-agency-funds-new-space-debris-research/",
+        "blog": "UK Space Agency blog",
+        "blog_link": "https://space.blog.gov.uk",
+        "description": "The UK Space Agency has awarded more than \u00a3350,000 to a new set of technical studies. They will support international research into space debris through the Inter-Agency Space Debris Coordination Committee (IADC)."
+    },
+    {
+        "title": "Going round in circles \u2013 reducing the complexity of packaging guidance on GOV.UK",
+        "authors": [
+            "Catherine Flack"
+        ],
+        "posted_on": "2026-12-07T10:58:46",
+        "categories": [
+            "Defra content design",
+            "Defra digital",
+            "Defra service design"
+        ],
+        "content": [
+            {
+                "content": "Who we are and what we do",
+                "tag": "h2"
+            },
+            {
+                "content": "As content designers in the extended producer responsibility (EPR) for packaging guidance team, we\u2019re responsible for designing GOV.UK guidance that helps UK businesses understand their responsibilities around managing packaging waste.",
+                "tag": "p"
+            },
+            {
+                "content": "Our job is to make information easy to find, understand, and use.",
+                "tag": "p"
+            },
+            {
+                "content": "The problem our users faced",
+                "tag": "h2"
+            },
+            {
+                "content": "While setting up the EPR for packaging scheme, lots of information was published at pace and to very tight deadlines. There was little opportunity to really think about how all the information worked together.",
+                "tag": "p"
+            },
+            {
+                "content": "Feedback from users showed they struggled to find information, understand what they needed to do, and how to do it. Businesses also found it difficult to report their packaging data accurately.",
+                "tag": "p"
+            },
+            {
+                "content": "The scheme content is very technical and combines input from multiple stakeholders including Defra policy, PackUK (the EPR for packaging scheme administrator) and the environmental regulators. As a result, language and terminology are not always consistent, and guidance reflects internal business structures and requirements rather than user needs.",
+                "tag": "p"
+            },
+            {
+                "content": "Finding the starting point",
+                "tag": "h2"
+            },
+            {
+                "content": "It was a challenge to identify where we should start improving the user journey because all the content (over 80 pages) was connected in some way.",
+                "tag": "p"
+            },
+            {
+                "content": "Defra's Guidance Transformation team did a detailed content analysis to help us identify which pages we should prioritise for improvement.",
+                "tag": "p"
+            },
+            {
+                "content": "We discovered our users were going round in circles in an attempt to find the information they needed. They also struggled to understand how different pieces of content related to each other. We found that the structure of the information did not match how users approached assessing and reporting their packaging.",
+                "tag": "p"
+            },
+            {
+                "content": "Our approach",
+                "tag": "h2"
+            },
+            {
+                "content": "We identified 13 webpages as priorities for the first phase of improvement work.",
+                "tag": "p"
+            },
+            {
+                "content": "These pages are central to helping users understand:",
+                "tag": "p"
+            },
+            {
+                "content": "As there were several stakeholders involved, we spent time early on agreeing on the scope of the work with colleagues from across each part of the organisation. This included colleagues from service and operations teams, policy, and communications. Their support was essential in helping us make these improvements on time.",
+                "tag": "p"
+            },
+            {
+                "content": "We agreed a timeline for drafting, reviewing, sign off and publishing. Importantly, we made sure we included enough time for at least one round of user research for each guide we worked on because we wanted the changes to be truly user-led.",
+                "tag": "p"
+            },
+            {
+                "content": "Throughout the project we ran regular \u2018show and tells' to demonstrate how the insights from user research were informing the content design process.",
+                "tag": "p"
+            },
+            {
+                "content": "Outcome",
+                "tag": "h2"
+            },
+            {
+                "content": "We published seven new or improved guides to replace the original 13 pages. Each guide:",
+                "tag": "p"
+            },
+            {
+                "content": "We reduced the wordcount of the 2 most viewed guidance pages from 9,500 words to just over 4,000, and reduced guidance pages on registering and reporting from 9 to 3.",
+                "tag": "p"
+            },
+            {
+                "content": "This is a significant improvement for users who will need to consume less information and spend less time reading and understanding what they need to do.",
+                "tag": "p"
+            },
+            {
+                "content": "What worked well",
+                "tag": "h2"
+            },
+            {
+                "content": "Designing content with a large number of stakeholders who have different priorities can be challenging. Agreeing the drafting and review process upfront and everyone\u2019s roles and responsibilities ensured the improvement process went smoothly and delays were kept to a minimum.",
+                "tag": "p"
+            },
+            {
+                "content": "There was also a real willingness and support from all stakeholders to improve the content and work with us to put users at the heart of this process. Their engagement was really the key to our success.",
+                "tag": "p"
+            },
+            {
+                "content": "Next steps",
+                "tag": "h2"
+            },
+            {
+                "content": "We're currently collecting data to understand how this work has affected users\u2019 experience. Our expectation is that the improvements we\u2019ve made will help people find what they need more easily and lead to better understanding and compliance with EPR for packaging.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019ve also started working on phase 2 of the project where we\u2019ll be following the same approach to improve more pages ahead of the next set of reporting deadlines in April 2027.",
+                "tag": "p"
+            },
+            {
+                "content": "More information",
+                "tag": "h2"
+            },
+            {
+                "content": "Catherine Flack is a content designer in Defra Digital, Data, Technology and Security.",
+                "tag": "p"
+            },
+            {
+                "content": "If you're interested in finding out more about what we do in Defra Digital Data Technology and Security\u00a0check out our\u00a0LinkedIn page\u00a0for all the latest news, stories and job openings. While you're there, why not give us a follow?",
+                "tag": "p"
+            },
+            {
+                "content": "Like what you read?\u00a0Subscribe to the blog\u00a0for all the latest updates. ",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defradigital.blog.gov.uk/2026/12/07/going-round-in-circles-reducing-the-complexity-of-packaging-guidance-on-gov-uk/",
+        "blog": "Defra digital, data, technology and security",
+        "blog_link": "https://defradigital.blog.gov.uk",
+        "description": "Businesses told us they were going round in circles trying to find out what they needed to do about packaging waste. Here\u2019s how we used their feedback to turn 13 GOV.UK pages into 7 clearer guides, with practical steps for registering and reporting."
+    },
+    {
+        "title": "Consultation on the draft East Marine Plan",
+        "authors": [
+            "Coco Dietz, Marine Planner"
+        ],
+        "posted_on": "2026-12-07T09:35:41",
+        "categories": [
+            "marine planning"
+        ],
+        "content": [
+            {
+                "content": "The MMO would like to inform you that the public consultation on the draft East Marine Plan will run from 8 January 2027 until 7 March 2027, for a period of 8 weeks.",
+                "tag": "p"
+            },
+            {
+                "content": "To support the consultation, the MMO will host an online session on Tuesday 19 January 2027, from 13:00 to 14:00, via Microsoft Teams.",
+                "tag": "p"
+            },
+            {
+                "content": "The online session will provide an overview of the draft East Marine Plan, explain the consultation process and show you how to use the Smart Survey tool. There will be an opportunity to ask questions about the draft plan and consultation process.",
+                "tag": "p"
+            },
+            {
+                "content": "Register for the East Marine Plan consultation online session on MS Teams",
+                "tag": "p"
+            },
+            {
+                "content": "The online session will be recorded. If you are unable to attend, please reserve a place, as the recording will be made available to all registered participants.",
+                "tag": "p"
+            },
+            {
+                "content": "More information on the draft East Marine Plan and the upcoming consultation can be found on our GOV.UK East Marine Plan page.",
+                "tag": "p"
+            },
+            {
+                "content": "Upcoming workshops on using the draft East Marine Plan",
+                "tag": "p"
+            },
+            {
+                "content": "The MMO is hosting online and in-person workshops for anyone who wants to learn how to use the draft East Marine Plan. The workshops will help you understand how to use the draft East Marine Plan alongside the current East Inshore and East Offshore Marine Plans when making decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "The workshops may be useful for:",
+                "tag": "p"
+            },
+            {
+                "content": "Choose a workshop from the options below and use the relevant registration link to book your place.",
+                "tag": "p"
+            },
+            {
+                "content": "In-person workshop: York morning workshop10 February 2027, 10:00 to 12:00, check-in from 9:30Foss House, 1-2 Peasholme Green, York, YO1 7PX",
+                "tag": "p"
+            },
+            {
+                "content": "In-person workshop: York afternoon workshop10 February 2027, 13:30 to 15:30, check-in from 13:00Foss House,1-2 Peasholme Green, York, YO1 7PX",
+                "tag": "p"
+            },
+            {
+                "content": "In-person workshop: Norwich morning workshop11 February 2027, 10:00 to 12:00, check-in from 9:30Dragonfly House, 2 Gilders Way, Norwich, NR3 1UB",
+                "tag": "p"
+            },
+            {
+                "content": "In-person workshop: Norwich afternoon workshop11 February 2027, 13:30 to 15:30, check-in from 13:00Dragonfly House, 2 Gilders Way, Norwich, NR3 1UB",
+                "tag": "p"
+            },
+            {
+                "content": "Online workshop 11 February 2027, 10:30 to 12:00",
+                "tag": "p"
+            },
+            {
+                "content": "Online workshop 225 February 2027, 10:30 to 12:00",
+                "tag": "p"
+            },
+            {
+                "content": "These workshops focus on applying the draft East Marine Plan and do not cover the basics of marine planning. Before attending, please read the guidance and watch the training video on Using Marine Plans. The guidance also covers the North East, North West, South East, South and South West Marine Plans.",
+                "tag": "p"
+            },
+            {
+                "content": "If you have any questions about the consultation or workshops, please contact the Marine Planning team at Planning@marinemanagement.org.uk.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://marinedevelopments.blog.gov.uk/2026/12/07/consultation-on-the-draft-east-marine-plan/",
+        "blog": "Marine Development Blog",
+        "blog_link": "https://marinedevelopments.blog.gov.uk",
+        "description": "The MMO would like to inform you that the public consultation on the draft East Marine Plan will run from 8 January 2027 until 7 March 2027, for a period of 8 weeks. To support the consultation, the MMO will \u2026"
+    },
+    {
+        "title": "UK NSC consults on screening for alcohol misuse in adults",
+        "authors": [
+            "UK NSC Secretariat team"
+        ],
+        "posted_on": "2026-12-07T09:10:45",
+        "categories": [
+            "Adult screening",
+            "Public consultation"
+        ],
+        "content": [
+            {
+                "content": "The UK National Screening Committee (UK NSC) has today opened a public consultation on evidence relating to systematic national population screening for alcohol misuse in adults. The term 'alcohol misuse' is used to refer to higher-risk alcohol consumption. Future UK NSC work will reflect updated terminology relating to harmful drinking practices.",
+                "tag": "p"
+            },
+            {
+                "content": "In 2022 the UK NSC consulted on an evidence map for this topic. An evidence map is an evaluation of the volume and type of evidence available. At that time, the map that was produced did not identify evidence to support recommending a national population screening programme for alcohol misuse.",
+                "tag": "p"
+            },
+            {
+                "content": "The current consultation is on a new evidence map, commissioned to look at evidence published since the 2022 review. The 2026 evidence map looks at 2 important questions.",
+                "tag": "p"
+            },
+            {
+                "content": "This consultation gives individuals and organisations an opportunity to let the UK NSC know if they believe the new evidence map has:",
+                "tag": "p"
+            },
+            {
+                "content": "How to submit your comments",
+                "tag": "h2"
+            },
+            {
+                "content": "To take part in the consultation, download the consultation documents by clicking on the grey \u2018View documents\u2019 button on the UK NSC\u2019s alcohol misuse recommendation page.\u00a0Then submit your response by clicking on the green \u2018Submit comments\u2019 button.",
+                "tag": "p"
+            },
+            {
+                "content": "The deadline for responses is 11.59pm on 1 March 2027.",
+                "tag": "p"
+            },
+            {
+                "content": "About alcohol misuse",
+                "tag": "h2"
+            },
+            {
+                "content": "The term 'alcohol misuse' is used to refer to when someone drinks in a way that is harmful or when they are dependent on alcohol. The UK NSC will use updated terminology related to harmful drinking practices in future work.The World Health Organisation states that alcohol consumption plays a causal role in more than 200 diseases, injuries and other health conditions. The cost of alcohol to UK society is estimated to be over \u00a327bn per year (2021 to 2022 prices) (see the Institute of Alcohol Studies 2024 report on The costs of alcohol to society). Deaths that are a direct consequence of alcohol remain at historically high levels, rising during the Covid-19 pandemic and peaking in 2023 at 10,473 deaths, before decreasing in 2024 to 9,809 deaths (see the 2026 Office for National Statistics report Alcohol-specific deaths in the UK) \u2013 still much higher than pre-COVID levels",
+                "tag": "p"
+            },
+            {
+                "content": "The impact of alcohol consumption on chronic and acute health outcomes is largely determined by the total volume of alcohol consumed and the pattern of drinking. Most alcohol-related harms come from heavy episodic or heavy sustained alcohol consumption.",
+                "tag": "p"
+            },
+            {
+                "content": "Short-term risks include accidents and injuries. Long-term health risks include heart disease, stroke, liver disease, pancreatitis and various types of cancer.",
+                "tag": "p"
+            },
+            {
+                "content": "A screening programme for alcohol misuse",
+                "tag": "h3"
+            },
+            {
+                "content": "The aim of a systematic national population screening programme for alcohol misuse would be to identify people with higher-risk alcohol consumption using information held in health service databases. They would then be offered an accurate test and, where appropriate, an evidence-based intervention that is effective at reducing adverse health impacts.",
+                "tag": "p"
+            },
+            {
+                "content": "A national screening programme would need to be more effective than current care. Current care would include locally-implemented use of tools such as the AUDIT (Alcohol Use Disorders Identification Test) questionnaire to assess levels of alcohol use. A national programme would also need to show that its benefits outweigh any harms and that it represents an appropriate use of NHS resources, in line with NHS and National Institute of Health and Care Excellence (NICE) benchmarks.",
+                "tag": "p"
+            },
+            {
+                "content": "The UK NSC uses a triage approach to reviewing and assessing evidence. This process focuses first on a small number of important questions. If these questions cannot be answered with good quality evidence, the UK NSC is unable to recommend a screening programme. Further evidence searching and analysis on other questions would not change this.",
+                "tag": "p"
+            },
+            {
+                "content": "Evidence base",
+                "tag": "h2"
+            },
+            {
+                "content": "The UK NSC does not currently recommend population screening for alcohol misuse.",
+                "tag": "p"
+            },
+            {
+                "content": "The 2026 evidence map has identified a very low volume of evidence published since 2022. It found:",
+                "tag": "p"
+            },
+            {
+                "content": "Based on the findings of the 2026 evidence map, the UK NSC proposes that no further evidence work should be commissioned on this topic at the present time. The draft UK NSC recommendation remains against population screening for this condition.",
+                "tag": "p"
+            },
+            {
+                "content": "Keep up to date",
+                "tag": "h2"
+            },
+            {
+                "content": "The UK NSC blog provides up to date news from the UK NSC. You can\u00a0register to receive updates\u00a0direct to your inbox, so there is no need to keep checking for new articles. If you have any questions about this blog article, or about the work of the UK NSC, please email\u00a0uknsc@dhsc.gov.uk.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://nationalscreening.blog.gov.uk/2026/12/07/uk-nsc-consults-on-screening-for-alcohol-misuse-in-adults/",
+        "blog": "UK National Screening Committee",
+        "blog_link": "https://nationalscreening.blog.gov.uk",
+        "description": "The UK NSC is consulting on evidence relating to screening for higher risk alcohol use in adults"
+    },
+    {
+        "title": "Helping farms to plan for a changing climate",
+        "authors": [
+            "Glyn Bradbury"
+        ],
+        "posted_on": "2026-12-07T08:00:00",
+        "categories": [
+            "Agroforestry",
+            "Climate change and resilience"
+        ],
+        "content": [
+            {
+                "content": "Farm businesses are operating in an increasingly challenging environment. Rising costs and pressure to provide environmental benefits are all influencing business decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "In my role as a Land Use Advisor, I spend a great deal of time talking with farmers and landowners about the challenges facing their businesses. Increasingly, those conversations turn to the weather. Many have experienced first-hand the impact of prolonged drought, flooding, delayed cultivations and difficult harvest conditions over recent years.",
+                "tag": "p"
+            },
+            {
+                "content": "In this blog, I will explain how the woodland creation opportunity report can help you to plan for a changing climate.",
+                "tag": "p"
+            },
+            {
+                "content": "Looking ahead",
+                "tag": "h2"
+            },
+            {
+                "content": "Many landowners are reviewing their holdings due to these challenges and asking themselves some fundamental questions:",
+                "tag": "p"
+            },
+            {
+                "content": "To help answer these questions, the Forestry Commission has developed a free woodland creation opportunity report. The report is not a commitment to plant trees. Instead, it gives you evidence-based information about where trees could support your business, the environment and resilience objectives.",
+                "tag": "p"
+            },
+            {
+                "content": "A view of the whole farm business",
+                "tag": "h2"
+            },
+            {
+                "content": "Woodland creation is often viewed purely as an environmental initiative. In reality, trees can provide a range of practical and commercial benefits when integrated into a wider land management strategy.",
+                "tag": "p"
+            },
+            {
+                "content": "The free report combines mapping, environmental information and local expertise to identify opportunities that are specific to your individual holding. It considers both the opportunities and constraints associated with woodland creation and helps you to understand how trees might fit alongside existing enterprises.",
+                "tag": "p"
+            },
+            {
+                "content": "I find that for many farms and estates, the exercise highlights opportunities that may not previously have been considered.",
+                "tag": "p"
+            },
+            {
+                "content": "In some cases, these are areas of lower-performing land. In others, the benefits come from strategically placing trees to address wider management challenges.",
+                "tag": "p"
+            },
+            {
+                "content": "A strong case for woodland creation",
+                "tag": "h2"
+            },
+            {
+                "content": "I recently worked with a landowner of a 30-hectare field parcel in Essex. They were reviewing options for their grade 3 (good to moderate quality) arable land, which had produced increasingly disappointing yields in recent years.",
+                "tag": "p"
+            },
+            {
+                "content": "The report showed that woodland creation that could provide nature recovery, flood risk reduction, improvements to water quality and new public access. As a result, the proposal qualified for most of the available additional contributions in the England Woodland Creation Offer. The additional contributions came to \u00a310,200 per hectare, or about \u00a3306,000 across the site. Together with capital and maintenance payments, the overall package compared very favourably with the returns from the existing agricultural use.",
+                "tag": "p"
+            },
+            {
+                "content": "Not every site will attract grant support at this level. But this example shows how identifying and measuring wider environmental benefits can strengthen the case for woodland creation on your land.",
+                "tag": "p"
+            },
+            {
+                "content": "Integrating woodland creation",
+                "tag": "h2"
+            },
+            {
+                "content": "In my experience, many people think woodland creation always means turning large areas of farmland into woodland.",
+                "tag": "p"
+            },
+            {
+                "content": "In practice, there are many ways trees can be integrated into productive landscapes.",
+                "tag": "p"
+            },
+            {
+                "content": "Opportunities may include:",
+                "tag": "p"
+            },
+            {
+                "content": "These approaches can often support existing farming while helping you cope with increasingly unpredictable weather conditions.",
+                "tag": "p"
+            },
+            {
+                "content": "Practical information to inform decisions",
+                "tag": "h2"
+            },
+            {
+                "content": "Each report is tailored to an individual holding and typically includes:",
+                "tag": "p"
+            },
+            {
+                "content": "My aim as a Land Use Advisor is simple: to provide landowners with the information they need to make informed decisions about the future of their land.",
+                "tag": "p"
+            },
+            {
+                "content": "The service is impartial. It does not aim to encourage woodland creation at any cost. It aims to help identify where trees could provide genuine value to your business and the environment.",
+                "tag": "p"
+            },
+            {
+                "content": "Supporting future resilience",
+                "tag": "h2"
+            },
+            {
+                "content": "Working with a wide range of holdings, I\u2019ve learnt that trees will not be the right solution for every parcel of land. However, many landowners increasingly see that trees can improve resilience, diversify income streams and help businesses adapt to a changing climate.",
+                "tag": "p"
+            },
+            {
+                "content": "You might want to shelter livestock, manage water better, improve the environment or explore future funding opportunities. Whatever your objective, understanding the options is a sensible first step.",
+                "tag": "p"
+            },
+            {
+                "content": "The challenges facing agriculture are unlikely to become any simpler over the coming decades. It has never been more important to look at how your whole holding can support your business.",
+                "tag": "p"
+            },
+            {
+                "content": "Arrange a woodland creation opportunity report assessment",
+                "tag": "h2"
+            },
+            {
+                "content": "If you are thinking about diversification, long-term estate planning or improving your resilience to climate change, the Forestry Commission's free woodland creation opportunity report can be a good place to start.",
+                "tag": "p"
+            },
+            {
+                "content": "To arrange a woodland creation opportunity report assessment, contact your local team through our online enquiry form.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://forestrycommission.blog.gov.uk/2026/12/07/helping-farms-to-plan-for-a-changing-climate/",
+        "blog": "Forestry Commission",
+        "blog_link": "https://forestrycommission.blog.gov.uk",
+        "description": "Glyn Bradbury, Land Use Advisor at the Forestry Commission, talks about the Forestry Commission\u2019s free Woodland Creation Opportunity Report that helps farms plan for a changing climate."
+    }
+]
