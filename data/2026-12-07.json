@@ -1,5 +1,530 @@
 [
     {
+        "title": "Building Content Club: a community for content designers",
+        "authors": [
+            "Tom Hebbert \u2013 Content Designer, DWP"
+        ],
+        "posted_on": "2026-12-10T09:00:00",
+        "categories": [
+            "Community",
+            "Content Design"
+        ],
+        "content": [
+            {
+                "content": "Content designers in search of a community",
+                "tag": "h2"
+            },
+            {
+                "content": "For several years, there was a popular annual conference for UK public sector content designers called ConCon. This content conference was a highlight of the content design year and a place to learn about industry trends, share best practice, and network. Those who attended have fond memories of these events. The last ConCon ran as an online only event during the pandemic.",
+                "tag": "p"
+            },
+            {
+                "content": "Content teams have grown and the larger departments now have content design communities of practice. There\u2019s still immense value in coming together across government to learn, share, and reuse. Events allow us to build community and develop our practice together.",
+                "tag": "p"
+            },
+            {
+                "content": "Content Club",
+                "tag": "h2"
+            },
+            {
+                "content": "The cross-government Content Club aims to fill the void left by the ending of ConCon. Content Clubs are quarterly online talks on a specific topic, open to anyone with an interest in content across the public sector. Each Content Club lasts for one hour and recordings are shared after the live event.",
+                "tag": "p"
+            },
+            {
+                "content": "The idea of Content Club began as an initiative of the Home Office content design community. It evolved out of a successful series of content meetups on the topic of style guides that ran during 2024 and 2025. Surveys from attendees at the style guide meetups revealed a strong desire for a cross-government event covering a much wider range of content design topics.",
+                "tag": "p"
+            },
+            {
+                "content": "Volunteers assemble!",
+                "tag": "h2"
+            },
+            {
+                "content": "Content Club is run by a working group of volunteers from across central and local government. This working group meets every month to discuss possible topics and speakers for future talks. We bring our ideas to the table and review feedback from previous events.",
+                "tag": "p"
+            },
+            {
+                "content": "The key voluntary role for each talk is the theme lead. The theme lead works with the guest speaker to build out the theme of the talk. Volunteering for the different aspects of event management, including hosting and promoting the events, is a great professional development opportunity for everyone in the working group. Volunteering has connected us with content design colleagues beyond our own departments and introduced us to some of the thought leaders in content design.",
+                "tag": "p"
+            },
+            {
+                "content": "Working as a team across government has its challenges. The most significant challenge has been finding the right collaborative tools for everyone in the working group to access.",
+                "tag": "p"
+            },
+            {
+                "content": "Building momentum",
+                "tag": "h2"
+            },
+            {
+                "content": "Content Club launched in April 2025 when over 300 attendees joined for a talk and interactive activity led by form design specialist Caroline Jarrett. Attendee numbers for subsequent live events have maintained this momentum and audience engagement is high. Themes covered so far include:",
+                "tag": "p"
+            },
+            {
+                "content": "Content Club is now well into its second year. Feedback from attendees for the October 2026 talk told us that 64% of attendees are finding the Content Club talks \u2018extremely useful\u2019. The Halloween theme gave this popular session a distinctive identity. We\u2019re exploring how future events could use themes to create a similarly strong identity.",
+                "tag": "p"
+            },
+            {
+                "content": "We think Content Club can serve as a model for other Government Digital and Data professions who are interested in creating a cross-government community. It involves work, but finding a group of committed volunteers lessens the load and turns it into a shared task. Reach out to us through the UK Government Digital Slack if you want to find out more.",
+                "tag": "p"
+            },
+            {
+                "content": "Content club is an expanding online community bringing content designers together to learn, connect and strengthen our profession. We\u2019re just getting started.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://designnotes.blog.gov.uk/2026/12/10/building-content-club-a-community-for-content-designers/",
+        "blog": "Design in government",
+        "blog_link": "https://designnotes.blog.gov.uk",
+        "description": "Now in it's second year, Content Club is a volunteer-run cross-government community for content designers to learn and share."
+    },
+    {
+        "title": "Less than one in five Options Assessments quantitatively assesses a genuinely different policy option",
+        "authors": [
+            "Stephen Gibson, RPC Chair"
+        ],
+        "posted_on": "2026-12-09T14:40:12",
+        "categories": [
+            "Uncategorized"
+        ],
+        "content": [
+            {
+                "content": "Options Assessments (OAs) sit at the heart of the Better Regulation Framework. They are meant to show how the department has considered a range of genuinely different (regulatory and non-regulatory) policy options to inform their preferred approach. We wanted to see if this was actually being achieved.",
+                "tag": "p"
+            },
+            {
+                "content": "We therefore reviewed 31 OAs produced over the last year and asked: Did the OA shortlist include genuinely different options (apart from the \u2018do nothing\u2019 and preferred option)? We counted an option as genuinely different where it used a different mechanism, delivery model or regulatory regime.",
+                "tag": "p"
+            },
+            {
+                "content": "Our findings were very concerning: \u2022\t5 OAs (16%) only compared the preferred option with the \u2018do nothing\u2019 option\u2022\t14 OAs (45%) included alternative options, but these were different settings of the same measure\u2022\t6 OAs (19%) assessed at least one genuinely different option, but only qualitatively\u2022\tOnly 6 OAs (19%) quantitatively assessed at least one genuinely different option.The best examples of quantitatively assessing genuinely different alternatives came from the tobacco and vapes assessments and from the weddings law reform, which set out and quantified distinct regimes side by side, so that decision-makers and consultees could see the trade-offs.  However, many OAs simply used different settings of the same measure \u2013 a higher or lower threshold, a longer or shorter timetable, or a wider or narrower scope.",
+                "tag": "p"
+            },
+            {
+                "content": "What Departments should be doing",
+                "tag": "p"
+            },
+            {
+                "content": "Departments should follow the Green Book, which sets out expectations for the shortlist to generally include around five options. A good shortlist should include genuinely different ways of meeting the objective \u2013 including a non-regulatory option where viable \u2013 and compare them proportionately with the preferred option. When alternatives are dismissed, the OA must explain why, and why the chosen option is preferred. ",
+                "tag": "p"
+            },
+            {
+                "content": "This is where OAs add most value \u2013 and they cannot do that if they do not include a range of genuinely different policy options to compare.",
+                "tag": "p"
+            },
+            {
+                "content": "About our analysis ",
+                "tag": "p"
+            },
+            {
+                "content": "We reviewed the shortlisted options of all 31 OAs scrutinised by the RPC which had opinions published on GOV.UK between 23 October 2025 and 23 October 2026. \u2018Do nothing\u2019 or \u2018Business as usual\u2019 was treated as the baseline rather than an option. Classifying options as \u2018genuinely different\u2019, rather than \u2018different settings of the same measure\u2019 involves some judgement, and others may draw the line slightly differently.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://rpc.blog.gov.uk/2026/12/09/less-than-one-in-five-options-assessments-quantitatively-assesses-a-genuinely-different-policy-option/",
+        "blog": "Regulatory Policy Committee",
+        "blog_link": "https://rpc.blog.gov.uk",
+        "description": "Options Assessments (OAs) sit at the heart of the Better Regulation Framework. They are meant to show how the department has considered a range of genuinely different (regulatory and non-regulatory) policy options to inform their preferred approach. We wanted to \u2026"
+    },
+    {
+        "title": "What we learned from starting discovery reviews\u00a0",
+        "authors": [
+            "Sree Sharma"
+        ],
+        "posted_on": "2026-12-09T13:46:08",
+        "categories": [
+            "Assurance",
+            "Discovery"
+        ],
+        "content": [
+            {
+                "content": "One of the most useful things assurance teams can do to support colleagues is start the conversation about service assessments early.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Too often, teams consider a service assessment as something that only matters towards the end of an alpha phase but, by then, many important decisions may already have been made.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "When the Department of Social Care (DHSC) introduced discovery reviews in April 2026, we wanted to change that.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The idea was straightforward:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Discovery reviews give teams space to step back from research and test their approach with an independent panel, they are not another hurdle to pass. A discovery review panel will apply constructive challenge, share learnings from other projects, and make recommendations for further phases of work.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What is a discovery review?\u00a0\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "A discovery review is a supportive, independent peer review held towards the end of the discovery phase. During these reviews, a panel will test whether a team has defined problems, identified a comprehensive list of users and user needs, thought about risks, and planned how to move into the alpha phase.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The conversation focuses primarily on the first seven points of the service standard, together with other relevant assurance considerations.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Importantly, this is not a pass or fail exercise.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The purpose is to provide teams with useful and practical recommendations to ensure compliance with the service standard. This is particularly valuable for large or complex digital and technology services.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Getting the right expertise around the table",
+                "tag": "h2"
+            },
+            {
+                "content": "The strength of a discovery review is the people sitting on the panel. Different digital, data and technology professionals work together to share insight and experiences. A panel usually includes a lead assessor alongside user research and design expertise. Technical architects, artificial intelligence (AI) or other digital specialists can be brought in if the service team wants to test its thinking in a particular field.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "An experienced panel will listen, ask probing questions and constructively challenge assumptions.\u00a0\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "For service teams, that gives access to experienced colleagues who understand the realities of delivering Government and NHS digital services.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "That experience becomes an additional source of support for delivery teams.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What the data is telling us?\u00a0\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Between April to September 2026, DHSC ran 38 service assessments and discovery reviews, matching the total of 38 recorded across the whole of 2025\u201326. This reflects a significant increase in activity.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The full-year forecast is 80 assessments and reviews, representing a projected 111% increase compared with the previous financial year. This growth reflects both demand for formal service assessments and the introduction of additional assurance approaches, including discovery reviews, which support service teams earlier in their development.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Of the 38 assessments and reviews carried out so far in 2026\u201327, the largest proportion were alpha assessments (15), followed by discovery reviews (8), Beta assessments (6), reassessments (4), non-standard reviews (4) and live assessments (1). Alpha assessments accounted for approximately 39% of total activity, while discovery reviews represented 21%.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "With a further 9 discovery reviews already scheduled, this demonstrates the growing role of early engagement and preventative assurance alongside formal assessments.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Discovery reviews cover a range of service types, including:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "That breadth is important. Discovery reviews are not designed around one type of technology or one type of service, the approach needs to work across very different levels of scale, complexity and risk.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The data also helps us look beyond individual assessments. It allows us to identify recurring themes across disparate services and spot trends.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Not another gateway\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "We have been very deliberate about the culture we want to create when delivering discovery reviews. Teams should be able to talk openly about what they know and, just as importantly, what they do not know yet or need to explore further.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Discovery is supposed to uncover uncertainty. The best review is a conversation between an experienced panel and service team exploring the evidence and the research findings together.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Good assurance should help delivery\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The earlier a service is understood, the better the assurance conversations that can be had and support and guidance targeted. Discovery reviews help us to build that relationship earlier.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "And there is another benefit: every single discovery review teaches us something too!\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "As we bring together findings from different services and organisations, we can see patterns that would be difficult to spot from one assessment alone and that intelligence helps us improve our own assurance service.\u00a0\u00a0",
+                "tag": "p"
+            }
+        ],
+        "link": "https://digitalhealth.blog.gov.uk/2026/12/09/what-we-learned-from-starting-discovery-reviews/",
+        "blog": "Digital health and social care",
+        "blog_link": "https://digitalhealth.blog.gov.uk",
+        "description": "The Department of Health and Social Care (DHSC) has recently started doing discovery reviews. Sree Sharma, Service Assessment Lead in DHSC Digital, talks about what the assurance team have learned."
+    },
+    {
+        "title": "Check you're paying a fair price for devices",
+        "authors": [
+            "Communications Team"
+        ],
+        "posted_on": "2026-12-09T09:55:48",
+        "categories": [
+            "Advice and support",
+            "Get Help Buying for Schools",
+            "Technology and Digital"
+        ],
+        "content": [
+            {
+                "content": "When buying devices, schools and trusts should consider their requirements, compare options and follow appropriate procurement processes to help achieve value for money.",
+                "tag": "p"
+            },
+            {
+                "content": "To support this, the Department for Education (DfE) is publishing supplier-provided education pricing information for selected Apple devices. This can be used as a benchmark by schools and trusts that have already identified Apple devices as potentially suitable for their needs.",
+                "tag": "p"
+            },
+            {
+                "content": "Provided by Apple these prices indicate the maximum schools would typically expect to pay for the listed products through education pricing. They may be lower than prices available through consumer retail channels.",
+                "tag": "p"
+            },
+            {
+                "content": "Publishing this information does not constitute an endorsement or recommendation by DfE of Apple, its products, or any particular supplier or manufacturer.",
+                "tag": "p"
+            },
+            {
+                "content": "Why we've published this information",
+                "tag": "p"
+            },
+            {
+                "content": "DfE wants to help schools and trusts make informed purchasing decisions and achieve value for money when buying technology.",
+                "tag": "p"
+            },
+            {
+                "content": "Apple has provided DfE with education pricing information for a selection of its devices commonly used in education. DfE is publishing this information so that schools considering these products have an additional reference point when assessing the prices they are quoted.",
+                "tag": "p"
+            },
+            {
+                "content": "DfE has not independently set these prices, and their publication should not be taken as an assessment of Apple products relative to devices from other manufacturers.",
+                "tag": "p"
+            },
+            {
+                "content": "How to use the pricing information",
+                "tag": "p"
+            },
+            {
+                "content": "This information is for schools and trusts in England, including school business professionals, IT leads, finance teams and trust procurement staff. It covers device prices only*.",
+                "tag": "p"
+            },
+            {
+                "content": "If you've identified Apple devices as potentially suitable:",
+                "tag": "p"
+            },
+            {
+                "content": "Consider the listed prices alongside other factors, such as warranty, delivery timescales, deployment services, device management, support and training, and any extra products or services included in a quote.",
+                "tag": "p"
+            },
+            {
+                "content": "Important information",
+                "tag": "p"
+            },
+            {
+                "content": "DfE is not recommending that schools purchase Apple products, nor is this a procurement route or an approved supplier list.",
+                "tag": "p"
+            },
+            {
+                "content": "Schools and trusts should consider the range of products and suppliers available and select technology that best meets their educational, technical and financial requirements.",
+                "tag": "p"
+            },
+            {
+                "content": "You remain responsible for making sure all purchases comply with your own financial procedures, the Procurement Act 2023 and any other applicable requirements. This pricing information is not a substitute for obtaining quotations or carrying out any procurement activity your organisation's rules require.",
+                "tag": "p"
+            },
+            {
+                "content": "Other buying options",
+                "tag": "p"
+            },
+            {
+                "content": "Apple devices are one of many options available to schools and trusts. Get help buying for schools lists DfE-approved buying options, including frameworks, for a wide range of ICT goods and services. These offer pre-checked suppliers and pre-agreed terms and conditions and can help you meet procurement requirements.",
+                "tag": "p"
+            },
+            {
+                "content": "*Apple prices correct at time of publication. Make sure to check the Apple website for the latest price information.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://buyingforschools.blog.gov.uk/2026/12/09/check-youre-paying-a-fair-price-for-devices/",
+        "blog": "Maximising Value for Pupils (Max VP)",
+        "blog_link": "https://buyingforschools.blog.gov.uk",
+        "description": "When buying devices, schools and trusts should consider their requirements, compare options and follow appropriate procurement processes to help achieve value for money. To support this, the Department for Education (DfE) is publishing supplier-provided education pricing information for selected Apple \u2026"
+    },
+    {
+        "title": "Working with stakeholders in the Caribbean and the South Atlantic: how the festive season shapes our delivery\u00a0",
+        "authors": [
+            "Leanne Cassidy"
+        ],
+        "posted_on": "2026-12-09T09:47:07",
+        "categories": [
+            "Crown Dependencies",
+            "Overseas Territories"
+        ],
+        "content": [
+            {
+                "content": "The Overseas Support Programme team explain their role and how work is affected during the festive period.",
+                "tag": "p"
+            },
+            {
+                "content": "Keeping people safe at sea, protecting marine environments and strengthening the maritime services of the UK\u2019s Overseas Territories (OTs) and Crown Dependencies (CDs) is the priority for those in the overseas team.",
+                "tag": "p"
+            },
+            {
+                "content": "With partners in the Caribbean and South Atlantic, the team operates across different time zones, which adds another layer of complexity to what they do.",
+                "tag": "p"
+            },
+            {
+                "content": "Like many of us, they have a period of winding down over Christmas. While the break is welcome, it is partly down to the team's partners across the Atlantic who take an extended time off, meaning the UK team get a quieter few weeks too. ",
+                "tag": "p"
+            },
+            {
+                "content": "Elise Carlo, Overseas Strategic Programme Manager, said:",
+                "tag": "p"
+            },
+            {
+                "content": "Working across time zones",
+                "tag": "h2"
+            },
+            {
+                "content": "Even in the quieter weeks, working with territories spread across the globe takes careful planning. Most of the team's overseas colleagues are several hours behind the UK, so meetings with UK colleagues tend to happen in the morning and calls with partners on the other side of the Atlantic, later in the day.",
+                "tag": "p"
+            },
+            {
+                "content": "Today\u2019s technology has helped improve communication, meaning that remote islands such as Ascension and Tristan da Cunha are now just a video call away.",
+                "tag": "p"
+            },
+            {
+                "content": "Chris Doherty-Ingram, Overseas Programme Manager, said:",
+                "tag": "p"
+            },
+            {
+                "content": "\"It's always better to meet in person, but it\u2019s really helpful to be able to meet virtually more easily now.",
+                "tag": "p"
+            },
+            {
+                "content": "\"We visit the territories through programme work, audits and the Red Ensign Group (REG) Conference. The team also run annual search and rescue, and counter pollution workshops in Miami, which is a good regional hub for everyone.\"",
+                "tag": "p"
+            },
+            {
+                "content": "Why the team\u2019s work matters year-round",
+                "tag": "h2"
+            },
+            {
+                "content": "The OTs and CDs are small, but they have the same responsibilities as better-resourced countries while still covering enormous areas of sea. Fishing and tourism are a huge part of their island economies, so preventing and reducing the effects of maritime disasters protects livelihoods as well as lives.",
+                "tag": "p"
+            },
+            {
+                "content": "The programme began in 2016 and has grown since the UK's successful International Maritime Organization (IMO) audit in 2021. It is funded by the Foreign, Commonwealth and Development Office (FCDO) and the Department for Transport (DfT).",
+                "tag": "p"
+            },
+            {
+                "content": "Back to business in January",
+                "tag": "h3"
+            },
+            {
+                "content": "The final three months of the financial year are the team\u2019s busiest, with forums, workshops and training activities to complete before the end of March.",
+                "tag": "p"
+            },
+            {
+                "content": "Elise said:",
+                "tag": "p"
+            },
+            {
+                "content": "\"Once the Christmas shutdown is over, things ramp up really quickly, all the way until the end of March.\"",
+                "tag": "p"
+            },
+            {
+                "content": "The team is hoping to recruit an Overseas Programme Officer soon to help with the workload. You can find current opportunities at the MCA on Civil Service Jobs.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://insidemca.blog.gov.uk/2026/12/09/working-with-stakeholders-in-the-caribbean-and-the-south-atlantic-how-the-festive-season-shapes-our-delivery/",
+        "blog": "Inside MCA",
+        "blog_link": "https://insidemca.blog.gov.uk",
+        "description": "For the Overseas team, Christmas means few quieter weeks followed by their busiest months at the start of the year."
+    },
+    {
+        "title": "Supporting customers, connecting industry: Suzanne Landolfi and the UK Shipping Concierge",
+        "authors": [
+            "Jonathan Beal"
+        ],
+        "posted_on": "2026-12-09T09:31:23",
+        "categories": [
+            "UK Flag"
+        ],
+        "content": [
+            {
+                "content": "With more than 30 years\u2019 maritime experience, Suzanne Landolfi brings commercial perspective to her role as Commercial Manager for the UK Shipping Concierge, helping businesses navigate government, overcome barriers and identify opportunities.",
+                "tag": "p"
+            },
+            {
+                "content": "Before joining the Maritime and Coastguard Agency (MCA), Suzanne worked with shipowners, charterers and port agents. Her MCA career has spanned seafarer training, inspection operations and the UK Flag, giving her insight into the pressures facing maritime businesses and the importance of timely decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "Maritime is also part of family life as her son is a marine engineer cadet, having recently joined an LPG tanker for his final five months of sea time.",
+                "tag": "p"
+            },
+            {
+                "content": "Strong customer relationships have led to invitations to act as godmother to several vessels, including the Trafalgar Sentinel and Mainprize Offshore\u2019s MO10 and MO11. ",
+                "tag": "p"
+            },
+            {
+                "content": "The UK Maritime Offer",
+                "tag": "p"
+            },
+            {
+                "content": "Following her recent promotion to Commercial Manager within the UK Shipping Concierge team, Suzanne now looks beyond individual vessels and registration to the wider UK maritime offer. But she also continues to manage the UK Flag Key Account team, maintaining customer relationships alongside broader commercial responsibilities.",
+                "tag": "p"
+            },
+            {
+                "content": "Her work brings her into contact with shipowners, operators, legal and financial firms, research organisations, industry bodies and the maritime supply chain. Understanding their priorities helps identify opportunities, barriers and strengthen connections across government and industry.",
+                "tag": "p"
+            },
+            {
+                "content": "Taxation, employment, operating costs, regulation and ease of doing business all influence commercial decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "Competitiveness, innovation and customer experience",
+                "tag": "p"
+            },
+            {
+                "content": "Suzanne sees electronic certification, digital logbooks and streamlined administration as opportunities to improve efficiency, simplify processes and keep the UK competitive. These are services that must evolve with the industry.",
+                "tag": "p"
+            },
+            {
+                "content": "Suzanne also values the MCA\u2019s extensive technical expertise, including surveyors\u2019 experience, and understanding of the practical challenges facing shipowners and seafarers. ",
+                "tag": "p"
+            },
+            {
+                "content": "For Suzanne, competitiveness means creating conditions that encourage existing customers to remain, invest and grow, as well as attracting new business.",
+                "tag": "p"
+            },
+            {
+                "content": "Leadership and service",
+                "tag": "p"
+            },
+            {
+                "content": "Suzanne recently completed a two-year Level 7 Senior Leader programme at Henley Business School, University of Reading, developing her expertise in strategy, leadership, innovation and organisational change.",
+                "tag": "p"
+            },
+            {
+                "content": "The programme explored challenges central to her work: leading change, engaging employees and translating customer feedback into meaningful improvements. These themes reflect the UK Shipping Concierge\u2019s ambition to bring government and industry together.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://insidemca.blog.gov.uk/2026/12/09/supporting-customers-connecting-industry-suzanne-landolfi-and-the-uk-shipping-concierge/",
+        "blog": "Inside MCA",
+        "blog_link": "https://insidemca.blog.gov.uk",
+        "description": "Identifying opportunities and overcoming barriers, an insight into the world of Commercial Manager, Suzanne Landolfi."
+    },
+    {
         "title": "4 things you can do to help protect yourself and others from flu and COVID-19 this winter\u00a0",
         "authors": [
             "Blog Editor"
