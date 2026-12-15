@@ -1,5 +1,2219 @@
 [
     {
+        "title": "UKHSA Request A Lab Test Alpha Assessment",
+        "authors": [
+            "sreedevisharma"
+        ],
+        "posted_on": "2026-12-15T15:13:57",
+        "categories": [
+            "Alpha",
+            "Service assessments"
+        ],
+        "content": [
+            {
+                "content": "From: DHSCAssessment date: 03/12/2026Stage: Alpha assessmentResult: GreenService provider: UKHSA",
+                "tag": "p"
+            },
+            {
+                "content": "Service description",
+                "tag": "h2"
+            },
+            {
+                "content": "This service aims to solve the problem of:",
+                "tag": "p"
+            },
+            {
+                "content": "Service users",
+                "tag": "h2"
+            },
+            {
+                "content": "This service is for:",
+                "tag": "p"
+            },
+            {
+                "content": "The plan also identifies Results viewers and recipients. Secondary groups include Governance stakeholders, Information governance contacts and Laboratory managers.Within these groups, the service distinguishes clinical test selection, request form completion and send-away work; specimen reception, administrative Data Entry and detailed Biomedical Scientist book-in; and clinical Results use versus operational Results retrieval and transfer.The wider service includes public-health and surveillance users, customer/portal administration, support and system-to-system requesting. Their inclusion in a particular Alpha task or future release must be stated explicitly. Listing a group does not establish that it has participated in research or tested the prototype.",
+                "tag": "p"
+            },
+            {
+                "content": "Things the service team has done well:",
+                "tag": "h2"
+            },
+            {
+                "content": "Report contents",
+                "tag": "h2"
+            },
+            {
+                "content": "1. Understand users and their needs",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 1 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "2. Solve a whole problem for users",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 2 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "3. Provide a joined-up experience across all channels",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 3 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "4. Make the service simple to use",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 4 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "5. Make sure everyone can use the service",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 5 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "6. Have a multidisciplinary team",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 6 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "7. Use agile ways of working",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 7 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "8. Iterate and improve frequently",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 8 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "9. Create a secure service which protects users\u2019 privacy",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 9 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "10. Define what success looks like and publish performance data",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 10 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "11. Choose the right tools and technology",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 11 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "12. Make new source code open",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 12 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "13. Use and contribute to open standards, common components and patterns",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 13 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "14. Operate a reliable service",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 14 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://digitalhealth.blog.gov.uk/2026/12/15/ukhsa-request-a-lab-test-alpha-assessment/",
+        "blog": "Digital health and social care",
+        "blog_link": "https://digitalhealth.blog.gov.uk",
+        "description": "Read the alpha report for the Request A Lab Test From UKHSA"
+    },
+    {
+        "title": "Advancing autonomous technology in the maritime sector",
+        "authors": [
+            "Leanne Cassidy"
+        ],
+        "posted_on": "2026-12-15T15:02:07",
+        "categories": [
+            "UK Maritime Innovation Hub"
+        ],
+        "content": [
+            {
+                "content": "Developments in maritime autonomy and remote operations were the focus of a recent MCA event bringing together maritime innovators, industry specialists and the regulator.",
+                "tag": "p"
+            },
+            {
+                "content": "Organised by the Maritime and Coastguard Agency\u2019s (MCA) UK Maritime Innovation Hub, the event explored developments in autonomous vessel technology and regulations, and the importance of collaboration in supporting innovation across the maritime industry.",
+                "tag": "p"
+            },
+            {
+                "content": "Formally introduced in April 2026, the UK Maritime Innovation Hub helps organisations developing new maritime technologies, including autonomous and remotely operated vessels engage with the MCA on regulatory matters.",
+                "tag": "p"
+            },
+            {
+                "content": "Among the 40 attendees were those working on maritime autonomous surface ships (MASS). The event provided an opportunity to network and discuss remote operations from both regulatory and industry perspectives.",
+                "tag": "p"
+            },
+            {
+                "content": "The event was co-hosted at the National Oceanography Centre (NOC) in Southampton, a leading oceanographic institution. It has its own Innovation Hub which supports collaboration between researchers, industry and organisations developing marine technologies. A focus of the event was to encourage businesses developing new technologies to engage with the MCA early in the innovation process, helping the MCA identify relevant regulatory issues, evidence needs and suitable routes for trials, survey, approval or certification as the technology develops.",
+                "tag": "p"
+            },
+            {
+                "content": "Jonty Slater, Assistant Director of the MCA\u2019s UK Maritime Innovation Hub, said:",
+                "tag": "p"
+            },
+            {
+                "content": "Stuart Baker, Chief Executive of Maritime Solent and Chair of the UK Maritime Regions Network, attended the event. He said:",
+                "tag": "p"
+            },
+            {
+                "content": "Representatives from MSE International also attended, with an interest in exploring the future of maritime autonomy.",
+                "tag": "p"
+            },
+            {
+                "content": "Andr\u00e9 Cocuccio, Commercial Director of MSE International, said:",
+                "tag": "p"
+            },
+            {
+                "content": "The UK Maritime Innovation Hub is exploring opportunities for further events across the UK to continue these conversations and strengthen engagement with the maritime sector.",
+                "tag": "p"
+            },
+            {
+                "content": "Find out more about the UK Maritime Innovation Hub.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://insidemca.blog.gov.uk/2026/12/15/advancing-autonomous-technology-in-the-maritime-sector/",
+        "blog": "Inside MCA",
+        "blog_link": "https://insidemca.blog.gov.uk",
+        "description": "Maritime innovators, industry specialists and the regulator came together to discuss maritime autonomy."
+    },
+    {
+        "title": "New videos: practical tips to help complete SFI actions successfully",
+        "authors": [
+            "Graham Higgins"
+        ],
+        "posted_on": "2026-12-15T14:51:05",
+        "categories": [
+            "Farming and Countryside Team",
+            "Sustainable Farming Incentive",
+            "Things we're doing",
+            "Ways to get involved"
+        ],
+        "content": [
+            {
+                "content": "Understanding your responsibilities for a Sustainable Farming Incentive (SFI) action - and how to implement it on your farm - is important.",
+                "tag": "p"
+            },
+            {
+                "content": "To help, we\u2019ve made three new videos offering practical advice on how to successfully establish and manage:",
+                "tag": "p"
+            },
+            {
+                "content": "These are the three SFI actions where farmers have commonly experienced issues when completing the action.",
+                "tag": "p"
+            },
+            {
+                "content": "The videos take you out onto farm to look at what successful delivery can look like in practice, including choosing the right location, establishing and managing the actions, and keeping appropriate evidence.",
+                "tag": "p"
+            },
+            {
+                "content": "They apply for any farmer, grower or land manager completing these actions through SFI24 or SFI26.",
+                "tag": "p"
+            },
+            {
+                "content": "The videos complement the full SFI guidance and provide visual information and advice on establishing and managing these actions. It's important to check and comply with the full SFI guidance on GOV.UK before carrying out work and consider how best to implement\u00a0actions on your farm.",
+                "tag": "p"
+            },
+            {
+                "content": "Scroll down this post for a quick overview of what each video covers, and to watch the full YouTube videos.",
+                "tag": "p"
+            },
+            {
+                "content": "Please do share the videos with your colleagues and neighbours - we hope that other farmers, advisers and agents will benefit from seeing how actions can be implemented on farm.",
+                "tag": "p"
+            },
+            {
+                "content": "How to manage winter bird food (CAHL2)",
+                "tag": "h2"
+            },
+            {
+                "content": "Winter bird food plots provide a supply of small seeds for farmland birds from late autumn into the winter.",
+                "tag": "p"
+            },
+            {
+                "content": "In the first video, Natural England adviser Will Pratt visits a well-established winter bird food plot in Shropshire and talks through some of the things to consider.",
+                "tag": "p"
+            },
+            {
+                "content": "Getting the location right is an important first step. Will explains that fertile areas with lower weed pressure can give a winter bird food mix the best chance of establishing successfully, rather than automatically using areas where conventional crops already struggle.",
+                "tag": "p"
+            },
+            {
+                "content": "He also looks at choosing a suitable seed mix. Under SFI26, the mix must contain at least 6 eligible small seed-bearing crops. The video shows how species can be selected to suit factors such as soil type, weed pressure and rotation, while providing seed at different points during the winter.",
+                "tag": "p"
+            },
+            {
+                "content": "Preparing a firm, fine, level and weed-free seedbed and sowing when soil temperature and moisture conditions are suitable can help the mixture get off to a strong start.",
+                "tag": "p"
+            },
+            {
+                "content": "Finally, Will looks at how the plot develops through winter and the value of keeping photographic evidence showing successful establishment and how your winter bird food develops over time.",
+                "tag": "p"
+            },
+            {
+                "content": "Read the specific requirements foror winter bird food (CAHL2) in the full SFI guidance on GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "How to manage legume fallow (CNUM3)",
+                "tag": "h2"
+            },
+            {
+                "content": "The second video looks at legume fallow and how it can be used within a farm rotation.",
+                "tag": "p"
+            },
+            {
+                "content": "A well-established legume fallow will provide flowering plants for pollinators and other insects. It also provides green cover over winter and helping to improve soil condition.",
+                "tag": "p"
+            },
+            {
+                "content": "Will talks through how to choose an appropriate field and seed mix. This includes considering soil type, existing weeds, the performance of previous crops and what you plan to grow afterwards.",
+                "tag": "p"
+            },
+            {
+                "content": "The mix needs at least 6 flowering species, including legumes, and should be suited to the particular conditions on your farm.",
+                "tag": "p"
+            },
+            {
+                "content": "Timing is also important. The video explains how prioritising establishment soon after harvest can give plants time to develop before winter. Legume fallow needs to be established by the autumn within 12-months of the action's start date and then maintained long enough to achieve the action\u2019s aim.",
+                "tag": "p"
+            },
+            {
+                "content": "Will also explains some of the management restrictions that apply. For example, the fallow cannot be grazed with livestock or used for forage, and fertilisers and manures cannot be applied.",
+                "tag": "p"
+            },
+            {
+                "content": "As with winter bird food, keeping evidence is important. Photographs at different times of year can demonstrate successful establishment, winter green cover and flowering during spring and summer.",
+                "tag": "p"
+            },
+            {
+                "content": "Check out the specific requirements for legume fallow (CNUM3) in the full SFI guidance on GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "How to manage grassland with very low nutrient inputs (CLIG3)",
+                "tag": "h2"
+            },
+            {
+                "content": "Our third video visits low input grassland with Wayne Davies, a farmer and Catchment Sensitive Farming Officer.",
+                "tag": "p"
+            },
+            {
+                "content": "Wayne explains how this type of permanent grassland can form an important part of sheep and beef farming systems while also benefiting wildlife, soils and water quality.",
+                "tag": "p"
+            },
+            {
+                "content": "For this action, farmers need to maintain an intact grass sward throughout the year. The sward needs a varied structure, allowing grasses and wildflowers to flower and some to go to seed.",
+                "tag": "p"
+            },
+            {
+                "content": "The video shows how grazing patterns can be adjusted to avoid keeping grass too tightly grazed, while also reducing the risk of poaching and bare ground.",
+                "tag": "p"
+            },
+            {
+                "content": "Wayne also covers managing the action where fields are cut for hay or silage. This includes leaving the grass ungrazed and uncut for at least 7 continuous weeks during spring and summer and leaving an uncut margin around the action area when cutting.",
+                "tag": "p"
+            },
+            {
+                "content": "The film also looks below ground, showing how diverse rooting and good soil structure can help water move down through the soil rather than running off the surface.",
+                "tag": "p"
+            },
+            {
+                "content": "Ensure your compliant with the specific requirements for managing grassland with very low nutrient inputs (CLIG3) in the full guidance on GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "Keeping evidence",
+                "tag": "h2"
+            },
+            {
+                "content": "To check you are complying with the requirements of this action, the Rural Payments Agency (RPA) will use site visits, checks of documentary evidence and regular monitoring with satellite imagery.",
+                "tag": "p"
+            },
+            {
+                "content": "You must keep evidence that you\u2019ve met the requirements of each SFI action. This includes pictures to demonstrate establishment and seed receipts showing you used the right mix.",
+                "tag": "p"
+            },
+            {
+                "content": "If you cannot show that you\u2019ve met the requirements, the RPA may find you non-compliant and ask you to repay money you\u2019ve already received.",
+                "tag": "p"
+            },
+            {
+                "content": "Taking part in future films",
+                "tag": "h2"
+            },
+            {
+                "content": "Would you like to help us make future films?",
+                "tag": "p"
+            },
+            {
+                "content": "Are you a farmer, adviser, agronomist or someone with experience and knowledge who would be willing to volunteer to appear in one of our films and share your expertise?",
+                "tag": "p"
+            },
+            {
+                "content": "Or perhaps you'd be happy for us to film on your farm?",
+                "tag": "p"
+            },
+            {
+                "content": "We're always looking for people with practical farming knowledge to help explain farming and environmental land management best practice.",
+                "tag": "p"
+            },
+            {
+                "content": "If you're interested, please email farmingengagement@defra.gov.uk. Tell us a little about yourself, your expertise and how you'd like to get involved.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defrafarming.blog.gov.uk/2026/12/15/new-videos-practical-tips-to-help-complete-sfi-actions-successfully/",
+        "blog": "Farming",
+        "blog_link": "https://defrafarming.blog.gov.uk",
+        "description": "Three new videos share practical advice to help you complete 3 SFI actions: winter bird food, legume fallow and grassland with very low nutrient inputs."
+    },
+    {
+        "title": "Infrastructure operators and key public bodies to report on how they\u2019re adapting to climate change",
+        "authors": [
+            "Katie Jenkins"
+        ],
+        "posted_on": "2026-12-15T14:11:53",
+        "categories": [
+            "Climate change",
+            "Research and data analysis"
+        ],
+        "content": [
+            {
+                "content": "What is adaptation reporting and why is it important?",
+                "tag": "p"
+            },
+            {
+                "content": "Whether it's a flooded railway, damaged telecoms infrastructure or disruption to essential services like water supply, the impacts of climate change can affect our everyday lives.",
+                "tag": "p"
+            },
+            {
+                "content": "For the organisations supplying these services, preparing for these impacts is critical. Understanding the risks early can help avoid expensive disruption, protect their operations and make better investment decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "The Government can require infrastructure operators and certain types of public body to report on how they are adapting to climate change impacts.",
+                "tag": "p"
+            },
+            {
+                "content": "The Adaptation Reporting Power was established under the Climate Change Act 2008. It enables the Government to require certain public authorities, statutory bodies, and other organisations that carry out public functions to report regularly on how they are adapting to the impacts of climate change.",
+                "tag": "p"
+            },
+            {
+                "content": "The benefits of reporting go beyond the individual organisations and are felt across society. If the organisations delivering essential services are better prepared for the impacts of climate change, then so are the communities and businesses that rely on them.",
+                "tag": "p"
+            },
+            {
+                "content": "We know that reporting helps. In the previous round of reporting, nearly three-quarters of organisations responding to our evaluation said that the requirement to report had increased their awareness of climate risks.",
+                "tag": "p"
+            },
+            {
+                "content": "Many also reported improvements in their strategic planning, ability to prepare for climate change, and collaboration with other organisations.",
+                "tag": "p"
+            },
+            {
+                "content": "Today we have published our approach to the fifth round of adaptation reporting. Participating organisations will need to complete their reports by December 2029.",
+                "tag": "p"
+            },
+            {
+                "content": "Like the fourth round before it, this will help us understand what progress is being made, and where more action is needed. The information is also used by the Climate Change Committee in their independent advice to government on climate risk.",
+                "tag": "p"
+            },
+            {
+                "content": "What\u2019s new in this round of reporting?",
+                "tag": "p"
+            },
+            {
+                "content": "For the fifth round, we\u2019re making some important changes to strengthen reporting and get a more complete picture of adaptation activities in the UK. We consulted on our proposals earlier in the year, and received strong support for them.",
+                "tag": "p"
+            },
+            {
+                "content": "For the first time, we\u2019re bringing Strategic Authorities in England into the reporting process. These organisations bring local councils across a region together to drive growth and prosperity, often under the leadership of a Mayor. They oversee 10-year growth plans, spatial development strategies, adult skills funding and more.",
+                "tag": "p"
+            },
+            {
+                "content": "Their involvement in this round will help build a clearer picture of how climate risks differ across communities and support better planning at a regional level.",
+                "tag": "p"
+            },
+            {
+                "content": "We're also taking a targeted approach to requiring organisations to report. The last three round of reporting have been completely voluntary, which has left some gaps. We will fill them by using directions to require selected organisations to report, so we build a more complete picture of climate readiness in key sectors and places.",
+                "tag": "p"
+            },
+            {
+                "content": "Another priority of this round is examining interdependencies (understanding how disruption to one service can affect others).",
+                "tag": "p"
+            },
+            {
+                "content": "For example, extreme weather affecting electricity supply could also disrupt water services or transport. By encouraging organisations to consider these connections, we can help them work together to manage risks more effectively.",
+                "tag": "p"
+            },
+            {
+                "content": "How will Defra support the organisations that are required to report?",
+                "tag": "p"
+            },
+            {
+                "content": "Alongside the strategy, we\u2019ve published updated statutory guidance to help organisations assess and manage the risks they face from climate change.",
+                "tag": "p"
+            },
+            {
+                "content": "The guidance sets out how organisations can approach their risk assessments, develop practical plans to address the risks, and track their progress, as well as how they can assess and work with others on interdependencies.",
+                "tag": "p"
+            },
+            {
+                "content": "We've made reporting more flexible, allowing organisations to draw on existing reports where these already provide the information needed. This will help reduce unnecessary duplication and allow organisations to focus their efforts on delivery.",
+                "tag": "p"
+            },
+            {
+                "content": "We know there is no one-size-fits-all approach to adaptation, and challenges vary across sectors and regions. We will work with industry, regulators, and other partners to develop additional tailored guidance and support, focusing on sectors where many organisations will be required to report. For example, we will set up a dedicated support hub for Strategic Authorities.",
+                "tag": "p"
+            },
+            {
+                "content": "This tailored support will improve the quality of the information that organisations provide, and the value they get from the process. Ultimately, this gives us a richer, more useful evidence base on UK climate readiness, and leads to better adapted infrastructure and services. You can find out more in our strategy and statutory guidance.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defraenvironment.blog.gov.uk/2026/12/15/infrastructure-operators-and-key-public-bodies-to-report-on-how-theyre-adapting-to-climate-change/",
+        "blog": "Environment",
+        "blog_link": "https://defraenvironment.blog.gov.uk",
+        "description": "Reporting like this helps us understand what progress is being made and where more action is needed to help avoid disruption to services."
+    },
+    {
+        "title": "What are PFAS, and are they harmful to human health?",
+        "authors": [
+            "Blog Editor"
+        ],
+        "posted_on": "2026-12-15T13:22:21",
+        "categories": [
+            "Chemical and environmental hazards"
+        ],
+        "content": [
+            {
+                "content": "Authored by: Greg Hodgson, Head of Unit, Environmental Hazards & Emergencies Department, UKHSA",
+                "tag": "p"
+            },
+            {
+                "content": "What does PFAS stand for?",
+                "tag": "h2"
+            },
+            {
+                "content": "PFAS stands for per- and polyfluoroalkyl substances. They are a group of thousands of man-made chemicals. They have been used widely since the 1950s.",
+                "tag": "p"
+            },
+            {
+                "content": "Why do people call PFAS 'forever chemicals'?",
+                "tag": "h2"
+            },
+            {
+                "content": "People call PFAS 'forever chemicals' because they can stay in the environment for a very long time. They contain strong bonds between carbon and fluorine atoms. These bonds do not break down easily.",
+                "tag": "p"
+            },
+            {
+                "content": "Where are PFAS found?",
+                "tag": "h2"
+            },
+            {
+                "content": "PFAS can resist water, oil and stains, and they can withstand high temperatures. This makes them useful in many industries and everyday products, including:",
+                "tag": "p"
+            },
+            {
+                "content": "How might I be exposed to PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "PFAS can be found in food, drinking water, air, dust and soil. For most people, food and drinking water are thought to be the main ways PFAS get into the body. Other possible routes are breathing in dust and skin contact with products that contain PFAS.",
+                "tag": "p"
+            },
+            {
+                "content": "Higher levels of PFAS have been found in the land in some areas, for example around industrial sites where PFAS were made or used. Even if there are high levels of PFAS in soil or water in these areas, this does not always mean that people living nearby have been exposed.",
+                "tag": "p"
+            },
+            {
+                "content": "If you are worried about PFAS exposure through your work, speak to your employer or contact the appropriate enforcing authority (such as the Health and Safety Executive).",
+                "tag": "p"
+            },
+            {
+                "content": "Do PFAS stay in my body?",
+                "tag": "h2"
+            },
+            {
+                "content": "Some PFAS can build up in your body gradually if you are exposed to them regularly. This does not mean they stay in your body forever. Different PFAS behave differently. Some leave the body within days to months, and others can stay for years.",
+                "tag": "p"
+            },
+            {
+                "content": "Are PFAS harmful to health?",
+                "tag": "h2"
+            },
+            {
+                "content": "The evidence is mixed, and the long-term effects of most PFAS are not well understood. Researchers in the UK and around the world are still studying them.",
+                "tag": "p"
+            },
+            {
+                "content": "Only a small number of PFAS have been well studied. The most researched are perfluorooctanoic acid (PFOA), perfluorooctane sulfonic acid (PFOS) and perfluorohexane sulphonate (PFHxS). The UK has banned or restricted these chemicals, but they are still in the environment because they were made and used in the past.",
+                "tag": "p"
+            },
+            {
+                "content": "Studies have linked exposure to PFOA or PFOS to:",
+                "tag": "p"
+            },
+            {
+                "content": "More research is needed to understand whether these changes lead to health problems",
+                "tag": "p"
+            },
+            {
+                "content": "Some studies suggest that PFOA and PFOS may be linked to certain cancers, such as kidney and testicular cancer. The overall evidence is mixed.",
+                "tag": "p"
+            },
+            {
+                "content": "At present, it is hard to say for certain whether any PFAS cause specific health conditions in humans.",
+                "tag": "p"
+            },
+            {
+                "content": "Do I need a blood test for PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "No. Blood testing for PFAS is not recommended for individuals, either through the NHS or privately.",
+                "tag": "p"
+            },
+            {
+                "content": "Many people in the UK are likely to have some PFAS in their blood. A test result cannot tell you where the PFAS came from, because PFAS are in food, drinking water, air and everyday products. It also cannot predict future health problems or prove that any illness you have now is due to PFAS exposure. Results can sometimes cause worry without giving useful answers.",
+                "tag": "p"
+            },
+            {
+                "content": "Do I need any health checks or treatment for PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "No. At present, the evidence does not show a need for PFAS testing, extra health monitoring or medical treatment. There is also no evidence that lowering the amount of PFAS in your body would improve your health.",
+                "tag": "p"
+            },
+            {
+                "content": "Take up the routine health checks, vaccinations and screening the NHS offers. Follow the advice of your doctor or other healthcare professional.",
+                "tag": "p"
+            },
+            {
+                "content": "What if there are high levels of PFAS in my area?",
+                "tag": "h2"
+            },
+            {
+                "content": "If there is a managed PFAS situation near you, you may have been given specific local advice through your local council, the NHS, or from a public health professional. In this case you should follow the specific local advice you have been provided with.",
+                "tag": "p"
+            },
+            {
+                "content": "Are PFAS safe in pregnancy?",
+                "tag": "h2"
+            },
+            {
+                "content": "Some studies have found that some PFAS can cross the placenta, so a baby may be exposed during pregnancy. Higher lifetime exposure in a mother may be linked to a small drop in the baby's birth weight.",
+                "tag": "p"
+            },
+            {
+                "content": "Doctors and midwives check a baby's growth as part of routine NHS care. No extra checks or tests are recommended for women who may have been exposed to PFAS. You are encouraged to attend the routine appointments that the NHS offers during pregnancy and after your baby is born.",
+                "tag": "p"
+            },
+            {
+                "content": "Can I breastfeed if I have been exposed to PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "Yes. While some studies have shown that a small amount of PFAS can pass from mother to baby through breastfeeding,",
+                "tag": "p"
+            },
+            {
+                "content": "Breast milk is the best source of nutrition for most babies. The benefits of breastfeeding outweigh any possible risks from PFAS. Breastfeeding or giving breast milk is recommended where possible.",
+                "tag": "p"
+            },
+            {
+                "content": "Where can I get further advice and support?",
+                "tag": "h2"
+            },
+            {
+                "content": "The UK Health Security Agency (UKHSA) has published information for the public on PFAS, along with clinical guidance for health professionals and a public fact sheet.",
+                "tag": "p"
+            },
+            {
+                "content": "There is information available online from the NHS to help you manage any health or wellbeing concerns you have.",
+                "tag": "p"
+            },
+            {
+                "content": "You can read about The Environment Agency's role in PFAS on their website.",
+                "tag": "p"
+            },
+            {
+                "content": "What is the UK government doing about PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "The government has published a cross-government, science-led PFAS Plan to improve understanding of how PFAS affect public health and the environment, and to coordinate action to reduce the risks. It sets out the overall approach and includes actions to understand the sources of PFAS and how people are exposed, tackle the ways PFAS enter and move through the environment, and reduce ongoing exposure.",
+                "tag": "p"
+            },
+            {
+                "content": "UKHSA gives risk assessment advice on environmental incidents involving PFAS. It also supports work across government to build the evidence on the long-term health risks of PFAS. This helps to shape government policy.",
+                "tag": "p"
+            },
+            {
+                "content": "What action has been taken to restrict PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "Some PFAS are restricted in the UK and internationally through a number of laws and agreements. The UK has signed the Stockholm Convention on Persistent Organic Pollutants, a global treaty that came into force on 17 May 2004.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://ukhsa.blog.gov.uk/2026/12/15/what-are-pfas-and-are-they-harmful-to-human-health/",
+        "blog": "UK Health Security Agency",
+        "blog_link": "https://ukhsa.blog.gov.uk",
+        "description": "Authored by: Greg Hodgson, Head of Unit, Environmental Hazards & Emergencies Department, UKHSA What does PFAS stand for? PFAS stands for per- and polyfluoroalkyl substances. They are a group of thousands of man-made chemicals. They have been used widely since \u2026"
+    },
+    {
+        "title": "Updated driving instructor code of practice and ADI part 2 test: webinar recap",
+        "authors": [
+            "Darren Russell"
+        ],
+        "posted_on": "2026-12-15T11:51:09",
+        "categories": [
+            "Driving instructors",
+            "Resources for instructors"
+        ],
+        "content": [
+            {
+                "content": "On 25 November 2026, we hosted a joint webinar with the National Associations Strategic Partnership (NASP) for approved driving instructors (ADIs) and potential driving instructors (PDIs).",
+                "tag": "p"
+            },
+            {
+                "content": "Together, we talked about 2 pieces of work we're doing to progress and protect the driving instructor profession: the updated code of practice for driving instructors, and our work on reviewing the ADI part 2 test.",
+                "tag": "p"
+            },
+            {
+                "content": "Thank you to everyone who joined the webinar and asked questions.",
+                "tag": "p"
+            },
+            {
+                "content": "If you couldn't join us, this post gives you a recap of what we covered and a link to the recording.",
+                "tag": "p"
+            },
+            {
+                "content": "Watch the webinar recording",
+                "tag": "h3"
+            },
+            {
+                "content": "The recording of the webinar is available to watch using the link below.",
+                "tag": "p"
+            },
+            {
+                "content": "It includes an overview of the updated code, how associations will support driving instructors, and the changes to the ADI part 2 test.",
+                "tag": "p"
+            },
+            {
+                "content": "Some of the questions we answered during the session were about:",
+                "tag": "p"
+            },
+            {
+                "content": "DVSA webinar \u2013 Driver training industry updates: December 2026 - YouTube",
+                "tag": "p"
+            },
+            {
+                "content": "To make navigation easier, we've added timestamps in the video description. You can select a relevant timestamp to jump to a particular section, or to go to the question and answer session.",
+                "tag": "p"
+            },
+            {
+                "content": "Questions we could not get to during the webinar",
+                "tag": "h3"
+            },
+            {
+                "content": "We were not able to get to all of the questions within the session, so we\u2019d like to give a quick overview of some important areas where you asked questions.",
+                "tag": "p"
+            },
+            {
+                "content": "Updated code of practice questions",
+                "tag": "h3"
+            },
+            {
+                "content": "Q. When does the code take effect, who does it apply to, and do instructors need to sign it now or only at their next application or registration renewal?",
+                "tag": "p"
+            },
+            {
+                "content": "A. The exact date of when the code will take effect is to be confirmed. New instructors will agree to the code through their application. Existing ADIs will be required to complete the declaration at their next renewal or other application, with an earlier voluntary sign-up opportunity planned when they next log in.The revised code of practice will apply to all ADIs and PDIs across England, Scotland and Wales. The only additional requirement for those working in Scotland is the requirement imposed by Disclosure Scotland to be PVG registered.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What counts as an allegation or other matter that must be reported to DVSA, including whether a speed-awareness course is reportable, and what starts the 7-day notification period?",
+                "tag": "p"
+            },
+            {
+                "content": "A. Concerning information that might bring into question an instructor's fit and proper status and should be reported within 7 days of being made aware of this information. A breach of the code does not automatically mean someone is no longer fit and proper.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What form of consent is needed to take and publish pupil photographs, when should it be obtained, and what information should pupils be given about how and where their images will be used?",
+                "tag": "p"
+            },
+            {
+                "content": "A. Instructors must comply with GDPR and should familiarise themselves with these requirements. The revised code sets out getting written consent so instructors have a record should any concerns be raised regarding the sharing of data.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What data-protection requirements apply when instructors use pupil information or images, including privacy notices and ICO registration, and will DVSA provide a consent template or example wording?",
+                "tag": "p"
+            },
+            {
+                "content": "A. No, DVSA will not provide a template for gaining consent. The instructor is responsible for ensuring they comply with GDPR and the requirements will vary depending on how information is processed. Instructors could consider discussing this with their driving school or association.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. How will DVSA communicate the code to learners and the wider public, and will instructors be given a standard summary or materials they can share with pupils?",
+                "tag": "p"
+            },
+            {
+                "content": "A. All information, resources and material are available to the public via the relevant pages on GOV.UK. DVSA will update the 'Find a driving instructor' page to reflect the revised code of practice and what it means for all instructors.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What checks are expected before using AI-generated learning or marketing material, and is any formal approval required?",
+                "tag": "p"
+            },
+            {
+                "content": "A. There is no formal approval required. However, instructors are required to ensure that any AI generated material is technically accurate and in line with official learning materials.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. Is safeguarding training compulsory to comply with the code, and if not, why not?",
+                "tag": "p"
+            },
+            {
+                "content": "A. No, safeguarding training is not compulsory. However, DVSA does recommend completing a safeguarding course. While there are no plans to mandate safeguarding training, DVSA will continue to monitor the statutory requirements to become an ADI and engage with industry stakeholders.",
+                "tag": "p"
+            },
+            {
+                "content": "Changes to the ADI part 2 test",
+                "tag": "h3"
+            },
+            {
+                "content": "Q. When will the revised part 2 test start, and how much notice will candidates and trainers receive?",
+                "tag": "p"
+            },
+            {
+                "content": "A. The current aim is spring 2027, subject to implementation and final decisions. DVSA has committed to giving at least 3 months\u2019 notice before the revised test takes effect. The confirmed date and final requirements will be provided through formal DVSA communications.",
+                "tag": "p"
+            },
+            {
+                "content": "We will be publishing the guidance and test requirements as soon as possible. DVSA is committed to providing information to all stakeholders openly and consistently. Key information, guidance and implementation materials will be published through DVSA and GOV.UK channels, ensuring they are available to sole traders, independent trainers and larger training organisations at the same time.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What happens to candidates already training, waiting for a test or part-way through their permitted attempts when the new test begins?",
+                "tag": "p"
+            },
+            {
+                "content": "A. DVSA normally releases ADI part 2 test appointments around 12 weeks in advance. We intend to give at least 12 weeks' notice before introducing the revised test. This means that when a PDI receives a test date, they will know whether they are taking the current part 2 test or the revised part 2 test.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. Why has reverse around a corner been selected, particularly if it is not part of the learner driving test?",
+                "tag": "p"
+            },
+            {
+                "content": "A. The manoeuvre sits within the current part 2 legislative framework and tests accurate vehicle position and control while reversing through a changing road environment. It also provides opportunities to assess observation, planning and responses to other road users.",
+                "tag": "p"
+            },
+            {
+                "content": "The ADI part 2 test is a separate assessment from the learner driving test and has different objectives. The inclusion of a manoeuvre in part 2 does not depend on whether it forms part of the learner driving test.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What training, briefing and standardisation will DVSA provide before implementation?",
+                "tag": "p"
+            },
+            {
+                "content": "A. DVSA recognises that consistency is critical to fair and effective assessment. Before implementation, examiners will receive training and standardisation to ensure assessments are conducted and marked consistently against the required standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Externally, we will publish a comprehensive guide to the assessment and marking approach, alongside supporting guidance and implementation materials for PDIs and trainers.",
+                "tag": "p"
+            },
+            {
+                "content": "Further details will be shared as soon as they are available. We will set out exactly what is expected, giving PDIs, trainers and other stakeholders sufficient information and time to understand the requirements and prepare effectively for implementation.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. Will existing ADIs be required to demonstrate the revised standard?",
+                "tag": "p"
+            },
+            {
+                "content": "A. Existing ADIs are already subject to the ADI standards check, which assesses their ability to deliver effective instruction and maintain the standards expected of a qualified instructor.",
+                "tag": "p"
+            },
+            {
+                "content": "Under the current ADI qualification framework, there is no requirement for qualified ADIs to take additional tests of driving ability. The revised part 2 assessment is intended for those seeking to enter the profession and does not create a requirement for existing ADIs to be reassessed against the new test.",
+                "tag": "p"
+            },
+            {
+                "content": "Qualified ADIs remain responsible for maintaining their professional competence and keeping their knowledge and skills up to date throughout their careers.",
+                "tag": "p"
+            },
+            {
+                "content": "Stay updated",
+                "tag": "h3"
+            },
+            {
+                "content": "You can read more about the updated code of practice on the Driving instructor code of practice page on GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "DVSA will be publishing the guidance and test requirements for the part 2 test in the new year.",
+                "tag": "p"
+            },
+            {
+                "content": "Thank you to everyone who joined the webinar, watched the recording or sent in questions.",
+                "tag": "p"
+            },
+            {
+                "content": "Your feedback is important to us, so if you attended or watched the webinar, please take a few minutes to complete our short feedback survey to help us improve future events.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://despatch.blog.gov.uk/2026/12/15/updated-driving-instructor-code-of-practice-and-adi-part-2-test-webinar-recap/",
+        "blog": "Despatch for driver and rider trainers",
+        "blog_link": "https://despatch.blog.gov.uk",
+        "description": "Familiarise yourself with the joint webinar we held with the National Associations Strategic Partnership and read answers to questions we did not have time to cover during the session."
+    },
+    {
+        "title": "Looking ahead: how the Food Standards Agency is preparing for a changing food system",
+        "authors": [
+            "Emily Antcliffe, Director of Strategy, Trade and Food Systems Policy"
+        ],
+        "posted_on": "2026-12-15T10:05:07",
+        "categories": [
+            "Our mission",
+            "Science"
+        ],
+        "content": [
+            {
+                "content": "Cymraeg",
+                "tag": "p"
+            },
+            {
+                "content": "Climate change is disrupting growing seasons at home and abroad. For English and Welsh winemakers, 2025 was exceptional, with production up 55% thanks to the warmer summer. For other parts of farming, the same warming is far less kind. Heat and drought gave the UK its second-worst harvest on record, and in Spain, an important source of our fruit and vegetables, drought has cost 51,000 agricultural jobs.",
+                "tag": "p"
+            },
+            {
+                "content": "Climate is just one pressure. Conflict and trade tensions are pushing up the cost of fertiliser, feed and energy. A cyberattack on one retailer in 2025 affected the availability of goods for consumers. A poor harvest, a conflict and a cyberattack can compound one another, and a problem in one place can spread quickly across supply chains.",
+                "tag": "p"
+            },
+            {
+                "content": "This is the picture our latest Strategic Assessment paints, as it looks at how the food system could change over the next 10 to 15 years. The risks are not new. What has changed is the system around them, and the way those pressures now interact.",
+                "tag": "p"
+            },
+            {
+                "content": "The assessment is not a prediction. It provides a longer-term perspective on how the food system might change, helping inform our future strategy and wider work to understand and strengthen our contribution to the resilience of the food system.",
+                "tag": "p"
+            },
+            {
+                "content": "Why food safety can't be looked at in isolation",
+                "tag": "h2"
+            },
+            {
+                "content": "With 42% of our food and feed imported, we are exposed to what happens upstream. When supply falls and prices rise sharply, some people are tempted into fraud, and high-value products are most at risk. Changes in technology, trade, consumer behaviour, geopolitics and the wider economy all influence food safety risks and regulatory challenges.",
+                "tag": "p"
+            },
+            {
+                "content": "None of this means we should expect the worst. The food system has repeatedly shown its resilience, continuing to provide safe food through major disruptions including the UK leaving the EU and the COVID-19 pandemic, thanks to farmers, manufacturers, retailers and local authorities. But understanding the bigger picture and how it impacts that resilience is key to sustaining it.",
+                "tag": "p"
+            },
+            {
+                "content": "From foresight to action",
+                "tag": "h2"
+            },
+            {
+                "content": "Foresight is most valuable when it helps inform future decisions. Alongside this longer-term perspective, our new System Resilience Directorate is developing a more joined-up approach to understanding risks across the food system, helping the Food Standards Agency (FSA) anticipate and prevent those risks alongside preparing for disruption from risks we cannot stop. All whilst maintaining our ability to respond effectively when incidents occur.",
+                "tag": "p"
+            },
+            {
+                "content": "Across the FSA, we already have examples of how intelligence helps us identify and respond to emerging risks. Last year, our team processed 12,700 signals of emerging risk, from international alerts to import data. When salmonella outbreaks linked to pistachios appeared abroad, we spotted that existing import controls only checked for aflatoxins, and arranged targeted sampling at UK ports.",
+                "tag": "p"
+            },
+            {
+                "content": "When conflict, climate change and rising costs left the olive oil market vulnerable to fraud, early detection, working with partners and engagement with industry helped us provide assurances for food businesses and consumers.",
+                "tag": "p"
+            },
+            {
+                "content": "Grounds for confidence, and opportunities ahead",
+                "tag": "h2"
+            },
+            {
+                "content": "The UK has some of the safest and most authentic food in the world. 94% of people trust that the food they buy is safe to eat, and 71% feel positive about British agriculture, the highest since tracking began in 2019.",
+                "tag": "p"
+            },
+            {
+                "content": "The assessment also points to opportunities. Whole genome sequencing can help trace the source of foodborne illness faster, and smart QR codes could give people clearer information about what they buy. AI and data tools can help find contamination risks before food reaches shops, with research suggesting they could cut contamination risks in processing plants by up to 30%.",
+                "tag": "p"
+            },
+            {
+                "content": "New ways of making food, from precision fermentation to cell-cultivated products, could help the UK produce food more sustainably. We are supporting safe innovation through a regulatory sandbox for cell-cultivated products and a \u00a31.4 million innovation hub for precision fermentation. The aim is simple: clear routes for innovators and continued confidence for consumers.",
+                "tag": "p"
+            },
+            {
+                "content": "What this means for your business",
+                "tag": "h2"
+            },
+            {
+                "content": "A food system this interconnected needs regulators, industry, researchers and government to work together. The assessment contributes to our understanding of the longer-term challenges and opportunities we need to address together. It will provide longer-term evidence to inform our future strategy, research priorities and policy development, so that regulation keeps pace with a changing system and supports the food businesses working within it.",
+                "tag": "p"
+            },
+            {
+                "content": "For industry, our wider approach means you can expect earlier insight into the pressures likely to affect your supply chains, a regulator that engages with industry before problems materialise or escalate, and clear routes for innovation, with safety and confidence built in from the start.",
+                "tag": "p"
+            },
+            {
+                "content": "Shocks to the food system will keep coming, but a system that looks ahead will be better placed to protect people and the food businesses that serve them and we are optimistic that the FSA and partners can get therethrough strong partnerships.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae newid hinsawdd yn tarfu ar dymhorau tyfu, yma a thramor. I wneuthurwyr gwin yng Nghymru a Lloegr, roedd 2025 yn flwyddyn eithriadol \u2013 gwnaethon nhw gynhyrchu 55% yn fwy, diolch i\u2019r haf cynhesach. Yn achos agweddau eraill ar ffermio, roedd tymereddau\u2019r haf yn llai caredig o lawer. Arweiniodd y gwres a\u2019r sychder at yr ail gynhaeaf gwaethaf erioed yn y DU, tra bo sychder yn Sbaen \u2013 sy\u2019n ffynhonnell bwysig o\u2019n ffrwythau a\u2019n llysiau \u2013 wedi golygu bod 51,000 o swyddi amaethyddol wedi\u2019u colli.",
+                "tag": "p"
+            },
+            {
+                "content": "Dim ond un o\u2019r heriau yw\u2019r hinsawdd. Mae gwrthdaro a thensiynau masnachu\u2019n gwthio costau gwrtaith (\u2018fertiliser\u2019), bwyd anifeiliaid ac ynni i fyny. Yn 2025, gwnaeth seiberymosodiad ar un manwerthwr effeithio ar argaeledd nwyddau i ddefnyddwyr. Mae cynhaeaf gwael, gwrthdaro a seiberymosodiad yn gallu dwys\u00e1u effeithiau ei gilydd, ac mae problem mewn un lle yn gallu lledaenu\u2019n gyflym ar draws cadwyni cyflenwi.",
+                "tag": "p"
+            },
+            {
+                "content": "Dyma\u2019r darlun yn \u00f4l ein Asesiad Strategol diweddaraf, wrth iddo edrych ar sut y gallai\u2019r system fwyd newid dros y 10 i 15 mlynedd nesaf. Nid risgiau newydd yw\u2019r rhain. Yr hyn sydd wedi newid yw\u2019r system o\u2019u cwmpas, a\u2019r ffordd y mae\u2019r pwysau hyn bellach yn effeithio ar ei gilydd.",
+                "tag": "p"
+            },
+            {
+                "content": "Nid rhagfynegiad yw\u2019r asesiad. Mae\u2019n rhoi persbectif hirdymor ar sut y gallai\u2019r system fwyd newid, gan helpu i lywio ein strategaeth at y dyfodol a\u2019n gwaith ehangach i ddeall a chryfhau ein cyfraniad at wydnwch y system fwyd.",
+                "tag": "p"
+            },
+            {
+                "content": "Pam nad oes modd edrych ar ddiogelwch bwyd ar ei ben ei hun",
+                "tag": "h2"
+            },
+            {
+                "content": "Gan ein bod ni\u2019n mewnforio 42% o\u2019n bwyd a\u2019n bwyd anifeiliaid, mae beth sy\u2019n digwydd yn gynharach yn y gadwyn yn effeithio arnon ni. Pan fo\u2019r cyflenwad yn gostwng a phrisiau\u2019n codi\u2019n sydyn, mae rhai pobl yn cael eu temtio i dwyllo, a chynhyrchion drud sy\u2019n wynebu\u2019r perygl mwyaf. Mae newidiadau i dechnoleg, masnach, ymddygiad defnyddwyr, geowleidyddiaeth, a\u2019r economi ehangach i gyd yn dylanwadu ar risgiau diogelwch bwyd a heriau rheoleiddiol.",
+                "tag": "p"
+            },
+            {
+                "content": "Nid yw hyn yn awgrymu am eiliad y dylen ni ddisgwyl y gwaethaf. Mae\u2019r system fwyd wedi dangos ei gwydnwch dro ar \u00f4l tro. Diolch i ffermwyr, gweithgynhyrchwyr, manwerthwyr ac awdurdodau lleol, mae\u2019r system wedi dal ati i ddarparu bwyd diogel yn ystod adegau o darfu mawr \u2013 gan gynnwys ymadawiad y DU \u00e2\u2019r UE, a phandemig COVID-19. Ond mae gweld y darlun cyflawn, a sut mae\u2019n effeithio ar wydnwch y system, yn hanfodol er mwyn gallu cynnal y gwydnwch hwnnw.",
+                "tag": "p"
+            },
+            {
+                "content": "O ragweld i weithredu",
+                "tag": "h2"
+            },
+            {
+                "content": "Mae gallu rhagweld y dyfodol yn arbennig o werthfawr pan mae\u2019n helpu i lywio penderfyniadau yn y dyfodol. Ochr yn ochr \u00e2\u2019r persbectif hirdymor hwn, mae ein Cyfarwyddiaeth Gwydnwch Systemau newydd yn datblygu dull mwy cydgysylltiedig o ddeall risgiau ar draws y system fwyd. Bydd yn helpu\u2019r ASB i ragweld ac atal y risgiau hynny, ond hefyd i fod yn barod pan fo risgiau na allwn ni eu hatal \u2013 a hyn oll ar yr un pryd \u00e2 chynnal ein gallu i ymateb yn effeithiol pan fo digwyddiadau\u2019n codi.",
+                "tag": "p"
+            },
+            {
+                "content": "Ar draws yr ASB, mae eisoes gennym enghreifftiau o sut mae cudd-wybodaeth yn ein helpu i nodi ac ymateb i risgiau sy\u2019n dod i\u2019r amlwg. Y llynedd, prosesodd ein t\u00eem 12,700 o signalau o risg sy\u2019n dod i\u2019r amlwg, o rybuddion rhyngwladol i ddata mewnforio. Pan wnaeth brigiadau o achosion o salmonela, mewn perthynas \u00e2 chnau pistasio, ymddangos dramor, gwelon ni fod y rheolaethau mewnforio presennol yn gwirio am afflatocsinau\u2019n unig, ac felly gwnaethon ni drefnu gwaith samplu wedi\u2019i dargedu mewn porthladdoedd yn y DU.",
+                "tag": "p"
+            },
+            {
+                "content": "Pan wnaeth gwrthdaro, newid hinsawdd, a chostau cynyddol adael y farchnad olew olewydd yn agored i dwyll, y pethau a wnaeth ein helpu i roi sicrwydd i fusnesau bwyd a defnyddwyr oedd gwaith canfod cynnar, gweithio gyda phartneriaid, ac ymgysylltu \u00e2\u2019r diwydiant.",
+                "tag": "p"
+            },
+            {
+                "content": "Rhesymau dros fod yn hyderus, a\u2019r cyfleoedd o\u2019n blaenau",
+                "tag": "h2"
+            },
+            {
+                "content": "Mae bwyd y DU gyda\u2019r mwyaf diogel a dilys yn y byd. Mae 94% o bobl yn ymddiried bod y bwyd maen nhw\u2019n ei brynu\u2019n ddiogel i\u2019w fwyta, ac mae 71% yn teimlo\u2019n gadarnhaol am amaethyddiaeth Prydain, y ganran uchaf ers i waith olrhain ddechrau yn 2019.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae\u2019r asesiad hefyd yn tynnu sylw at ambell gyfle. Mae dilyniannu genom cyfan yn gallu cyflymu ein gwaith o olrhain ffynhonnell salwch a gludir gan fwyd, a gallai codau QR clyfar roi gwybodaeth gliriach i bobl am yr hyn maen nhw\u2019n ei brynu. Gall Deallusrwydd Artiffisial (AI) ac offer data helpu i ddod o hyd i risgiau halogi cyn i fwyd gyrraedd siopau, ac mae ymchwil yn awgrymu y gallai\u2019r rhain leihau\u2019r risgiau halogi mewn ffatr\u00efoedd prosesu hyd at 30%.",
+                "tag": "p"
+            },
+            {
+                "content": "Gallai ffyrdd newydd o wneud bwyd \u2013 o gynhyrchion wedi\u2019u heplesu\u2019n fanwl i gynhyrchion a wneir drwy feithrin celloedd \u2013 helpu\u2019r DU i fod yn fwy cynaliadwy wrth gynhyrchu bwyd. Rydyn ni\u2019n cefnogi arloesedd diogel drwy flwch tywod rheoleiddiol ar gyfer cynhyrchion a wneir drwy feithrin celloedd a thrwy hyb arloesi, gwerth \u00a31.4 miliwn, ar gyfer gwaith eplesu manwl. Mae\u2019r nod yn syml: llwybrau clir i arloeswyr a hyder parhaus i ddefnyddwyr.",
+                "tag": "p"
+            },
+            {
+                "content": "Beth mae hyn yn ei olygu i\u2019ch busnes",
+                "tag": "h2"
+            },
+            {
+                "content": "Ar gyfer system fwyd sydd mor ryng-gysylltiedig \u00e2 hyn, mae angen i reoleiddwyr, y diwydiant, ymchwilwyr, a\u2019r llywodraeth weithio gyda\u2019i gilydd. Mae\u2019r asesiad yn gwella ein",
+                "tag": "p"
+            },
+            {
+                "content": "dealltwriaeth o\u2019r heriau a\u2019r cyfleoedd hirdymor y mae angen i ni fynd i\u2019r afael \u00e2 nhw gyda\u2019n gilydd. Bydd yn rhoi tystiolaeth hirdymor i lywio ein strategaeth at y dyfodol, ein blaenoriaethau ymchwil, a\u2019n gwaith datblygu polis\u00efau, fel bod gwaith rheoleiddio\u2019n cydsymud \u00e2 system sy\u2019n newid a\u2019i fod yn cefnogi\u2019r busnesau bwyd sy\u2019n gweithio tu mewn i\u2019r system honno.",
+                "tag": "p"
+            },
+            {
+                "content": "Ar gyfer y diwydiant, mae ein dull ehangach yn golygu y gallwch chi ddisgwyl cael gwybod yn gynt am y pwysau sy\u2019n debygol o effeithio ar eich cadwyni cyflenwi, gweithio gyda rheoleiddiwr sy\u2019n ymgysylltu \u00e2\u2019r diwydiant cyn i broblemau godi neu waethygu, a gweld llwybrau clir ar gyfer arloesi, a hynny oll \u00e2 diogelwch a hyder wrth wraidd y cyfan o\u2019r cychwyn cyntaf.",
+                "tag": "p"
+            },
+            {
+                "content": "Bydd y system fwyd yn parhau i wynebu siociau, ond bydd system sy\u2019n edrych tua\u2019r dyfodol mewn sefyllfa well i ddiogelu pobl a\u2019r busnesau bwyd sy\u2019n eu gwasanaethu, a thrwy bartneriaethau cadarn rydyn ni\u2019n ffyddiog y gall yr ASB a\u2019n partneriaid gyrraedd y nod hwnnw.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://food.blog.gov.uk/2026/12/15/looking-ahead-how-the-food-standards-agency-is-preparing-for-a-changing-food-system/",
+        "blog": "Food Standards Agency",
+        "blog_link": "https://food.blog.gov.uk",
+        "description": "A longer-term perspective on how the food system might change, and how that feeds into the Food Standards Agency's future strategy and wider work to understand and strengthen our contribution to the resilience of the food system."
+    },
+    {
+        "title": "The road to \u00a33 billion \u2013 the story behind DVLA\u2019s record-breaking personalised registration sales\u00a0\u00a0",
+        "authors": [
+            "Jody Davies, Head of DVLA Personalised Registrations Sales"
+        ],
+        "posted_on": "2026-12-14T16:51:58",
+        "categories": [
+            "Features",
+            "Personalised registrations"
+        ],
+        "content": [
+            {
+                "content": "Earlier this year, DVLA personalised registrations reached an incredible milestone: \u00a33 billion in sales since we first began selling registrations in 1989.",
+                "tag": "p"
+            },
+            {
+                "content": "What makes that figure even more remarkable is the pace of growth. It took almost 30 years to reach \u00a32 billion, but just 7 years to add the next \u00a31 billion.",
+                "tag": "p"
+            },
+            {
+                "content": "But behind those numbers are millions of individual choices. Every registration has its own story and, having worked in personalised registrations for many years, I\u2019ve seen first-hand what finding the right one can mean to our customers.",
+                "tag": "p"
+            },
+            {
+                "content": "As we celebrate reaching \u00a33 billion, I wanted to look back at some of the moments that got us here and what comes next.",
+                "tag": "p"
+            },
+            {
+                "content": "More than just a number",
+                "tag": "h2"
+            },
+            {
+                "content": "The success of personalised registrations has always been driven by customer demand. Whether it's marking a birthday or wedding, promoting a business or adding the finishing touch to a cherished vehicle, I've seen first-hand the many ways people use personalised registrations. While customer tastes and trends have evolved over the years, the enthusiasm for finding the right registration has not.",
+                "tag": "p"
+            },
+            {
+                "content": "Some customers spend months, or even years, searching for the perfect registration. Seeing how excited they are when they finally find it is one of the things I\u2019ve enjoyed most about working in personalised registrations.",
+                "tag": "p"
+            },
+            {
+                "content": "A sale I\u2019ll always remember was the registration \u201825 O\u2019, which sold for \u00a3400,000 in 2014. Part of what made the registration so special was its connection to the Ferrari 250 GTO, one of the most iconic cars ever made. It\u2019s a great example of how a personalised registration can reflect something someone is genuinely passionate about.",
+                "tag": "p"
+            },
+            {
+                "content": "Of course, sales like that are exceptional. Prices start from \u00a3250 and, for many people, what matters most is finding a registration that means something to them.",
+                "tag": "p"
+            },
+            {
+                "content": "The road to \u00a33 billion",
+                "tag": "h2"
+            },
+            {
+                "content": "Over the years, I\u2019ve seen the service change enormously, particularly as we\u2019ve made it easier for customers to take part. We launched our sales website in 2008, followed by online auctions 2 years later. This gave customers more ways to browse, buy and manage personalised registrations.",
+                "tag": "p"
+            },
+            {
+                "content": "Meeting customers at events such as the Goodwood Festival of Speed, one of the UK's largest motoring events, has shown me how varied our customers are. I've met everyone from lifelong collectors to people buying their very first personalised registration as a gift.",
+                "tag": "p"
+            },
+            {
+                "content": "One of my most memorable experiences came ahead of the London 2012 Olympic and Paralympic Games. I was part of the small team responsible for securing the licensing agreement to offer official London 2012-themed registrations, as well as selecting the registrations and helping to coordinate the auction.",
+                "tag": "p"
+            },
+            {
+                "content": "Being involved in the 3-day auction was a fantastic experience. There was a real sense of anticipation across London as the Games approached, and it was incredible to see the excitement and interest the registrations generated.",
+                "tag": "p"
+            },
+            {
+                "content": "One moment that stands out for me was having the opportunity to hold the Olympic torch. It's not something I ever expected to do, and it's a memory that has stayed with me ever since.",
+                "tag": "p"
+            },
+            {
+                "content": "Looking to the future",
+                "tag": "h2"
+            },
+            {
+                "content": "Reaching \u00a33 billion is an important milestone, but it's not the end of the journey.",
+                "tag": "p"
+            },
+            {
+                "content": "What makes this achievement particularly satisfying for me is that it has been delivered by a relatively small and close-knit team, supported by colleagues across DVLA. Throughout my time in personalised registrations, I've consistently been impressed by the commitment and professionalism of the people involved.",
+                "tag": "p"
+            },
+            {
+                "content": "We're always looking for ways to make it easier for customers to find the right registration and buy with confidence. New technology, including AI, will help us understand what customers want and how we can improve the service in the future.",
+                "tag": "p"
+            },
+            {
+                "content": "While technology continues to evolve, the reason people buy personalised registrations has changed very little over the years. People still want something that means something to them.",
+                "tag": "p"
+            },
+            {
+                "content": "Find out more",
+                "tag": "h2"
+            },
+            {
+                "content": "If you're considering a personalised registration for yourself or as a Christmas gift, you can explore what's available through the DVLA personalised registrations service.",
+                "tag": "p"
+            },
+            {
+                "content": "You can also keep up to date with the latest releases and auctions by following DVLA Personalised Registrations on Facebook, X, and Instagram.",
+                "tag": "p"
+            },
+            {
+                "content": "If you\u2019d like updates straight to your inbox, you can sign up for email alerts to hear about upcoming sales, new stock and special releases as soon as they become available.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://insidedvla.blog.gov.uk/2026/12/14/the-road-to-3-billion-the-story-behind-dvlas-record-breaking-personalised-registration-sales/",
+        "blog": "Inside DVLA",
+        "blog_link": "https://insidedvla.blog.gov.uk",
+        "description": "Jody Davies reflects on DVLA's journey to \u00a33 billion in personalised registration sales and the milestones that helped make it happen."
+    },
+    {
+        "title": "How Biodiversity Net Gain Is Helping Transform Landscapes in North Yorkshire",
+        "authors": [
+            "Richard Morkill"
+        ],
+        "posted_on": "2026-12-14T16:43:21",
+        "categories": [
+            "Biodiversity",
+            "Biodiversity Net Gain",
+            "Development",
+            "Growth",
+            "Habitat",
+            "wildlife and farming"
+        ],
+        "content": [
+            {
+                "content": "By Richard Morkill, Senior Officer - Strategic Solutions & Biodiversity Net Gain, Natural England",
+                "tag": "p"
+            },
+            {
+                "content": "A visit to Ripon Habitat Bank at Grewelthorpe, North Yorkshire, shows how Biodiversity Net Gain (BNG) is helping turn policy into practical action for nature recovery. The project is transforming agricultural land into a thriving landscape for wildlife through stream restoration, new ponds, wetlands and wildflower meadows. Working with natural processes, these improvements will help boost biodiversity, support wildlife and make the landscape more resilient to flooding and drought. Importantly, the site remains a working farm, demonstrating how sustainable farming and nature recovery can go hand in hand to deliver long-term environmental benefits.",
+                "tag": "p"
+            },
+            {
+                "content": "Recently, I was lucky enough to visit the Ripon Habitat Bank at Grewelthorpe, near Ripon, a project being delivered by the Environment Bank team. The visit was a valuable opportunity to see how Biodiversity Net Gain (BNG) is moving from policy into practical habitat creation on the ground. BNG requires most new developments in England to leave the natural environment in a measurably better state than before development, delivering at least a 10% increase in biodiversity value.",
+                "tag": "p"
+            },
+            {
+                "content": "One of the most impressive aspects of the site was the scale of change that has already been achieved. What was once agricultural land is being transformed into a diverse landscape designed to support wildlife, improve ecological connectivity and create long-term environmental benefits.",
+                "tag": "p"
+            },
+            {
+                "content": "A particular highlight was seeing the work that has been undertaken to de-culvert and \u201crewiggle\u201d a stream. Across many parts of the country, streams and rivers have historically been confined to pipes or artificial channels, disconnecting them from the wider landscape and reducing their ecological value. At Grewelthorpe, the stream has been brought back into a more natural form, allowing water to move more naturally through the site and creating habitat opportunities that would not otherwise exist. It was a powerful reminder of how working with natural processes plays a central role in nature recovery.",
+                "tag": "p"
+            },
+            {
+                "content": "The site also includes the creation of a substantial pond and a network of scrapes (shallow wetland features designed to collect and retain water, creating valuable habitat for wildlife). These features have multiple benefits. They provide habitat for aquatic plants, invertebrates, amphibians and birds, while also increasing the site's resilience to both heavy rainfall and periods of drought. Standing beside the newly created water features, it was easy to imagine how quickly they will become valuable ecological assets as vegetation establishes and wildlife colonises the area.",
+                "tag": "p"
+            },
+            {
+                "content": "Another striking feature of the project is the establishment of a wildflower meadow using locally sourced seed. This approach helps ensure that the plant communities are suited to local conditions and supports the character of the surrounding landscape. While newly created meadows can initially appear sparse, experience shows that patience is rewarded. Over time, these areas can develop into species-rich habitats that support a wide range of pollinating insects and other wildlife.",
+                "tag": "p"
+            },
+            {
+                "content": "Another important aspect of the project is that it remains an active farm enthusiastically owned and run by Tim and Hebe Easby. The site is grazed by a herd of traditional Shorthorn cattle, a hardy breed well suited to the conditions of North Yorkshire, alongside Hebridean sheep, which are known for their ability to thrive in varied and often challenging environments. Both breeds are particularly well adapted to the conditions found on and around the North Yorkshire Moors. As well as maintaining the agricultural character of the landscape, carefully managed grazing plays an important role in habitat management, helping to maintain species-rich grasslands and supporting the long-term success of the biodiversity enhancements being created across the site.",
+                "tag": "p"
+            },
+            {
+                "content": "What made the visit particularly interesting was seeing how different habitat measures have been integrated into a single scheme. The restored stream, wetland features, wildflower meadow and grazing management are not being delivered as isolated interventions. Instead, they form part of a connected landscape that is intended to provide benefits for biodiversity over the long term. This landscape-scale approach reflects the growing recognition that successful nature recovery depends on creating bigger, better and more connected habitats.",
+                "tag": "p"
+            },
+            {
+                "content": "The visit also highlighted the importance of organisations such as Environment Bank in helping deliver habitat creation at scale. BNG has introduced new opportunities to attract investment into nature recovery, but the success of the policy ultimately depends on high-quality habitat creation and management. Seeing the work underway at Grewelthorpe demonstrated how those ambitions can be turned into action in practice, while contributing to wider environmental goals set out in Natural England's strategy.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://naturalengland.blog.gov.uk/2026/12/14/how-biodiversity-net-gain-is-helping-transform-landscapes-in-north-yorkshire/",
+        "blog": "Natural England",
+        "blog_link": "https://naturalengland.blog.gov.uk",
+        "description": "Natural England visited the Ripon Habitat Bank in North Yorkshire to see how Biodiversity Net Gain is creating connected, long-term habitats for wildlife on a working farm."
+    },
+    {
+        "title": "How can we help foresight to travel into policy? Reflections from the OECD GFC annual meeting 2026",
+        "authors": [
+            "Karen Folkes"
+        ],
+        "posted_on": "2026-12-14T16:33:21",
+        "categories": [
+            "AI 2030 Scenarios",
+            "Foresight projects",
+            "Methodologies"
+        ],
+        "content": [
+            {
+                "content": "Q: What do the UK Government Office for Science (GOS) and the OECD have in common?",
+                "tag": "p"
+            },
+            {
+                "content": "A: Futures & Foresight!",
+                "tag": "p"
+            },
+            {
+                "content": "Foresight rarely fails because of poor analysis. It fails when insights cannot travel into policy. Our main takeaway from two days in Paris at the OECD Government Foresight Community annual meeting: governments are better placed to act when they involve the right people early, time insights for real decision windows, understand their own culture, make futures felt rather than read, and prepare for several plausible futures instead of betting on one.",
+                "tag": "p"
+            },
+            {
+                "content": "As the centre for Futures in the UK Government, GOS represented the UK, with MOD and AI Economics Institute colleagues, collaborating with OECD\u2019s Strategic Foresight Team to shape and deliver parts of the event. Futures experts from 32 countries discussed challenges around landing futures work in policy and the implications of AI, where we led a workshop using the GOS AI 2030 Scenarios.",
+                "tag": "p"
+            },
+            {
+                "content": "The first \u2018methods\u2019 day focused on communicating strategic foresight within governments, exploring tension between empirical and qualitative evidence and the value of participatory methods. Challenges facing governments acting on foresight are rarely to do with analysis quality. To quote an OECD colleague, it has more to do with whether insights can travel: out of one head, into a form someone else can grasp, through machinery of government, and into action. Complementary panel discussions and breakouts revealed four themes with practical lessons for futures teams.",
+                "tag": "p"
+            },
+            {
+                "content": "We led a community exchange session on that 4th theme \u2018playing\u2019 with our new Drivers of Change cards, 16 key global drivers for 2030 and beyond, as a common context for thinking about the future.",
+                "tag": "p"
+            },
+            {
+                "content": "Another asked the question \u201cCan We Quantify Uncertainty?\" using the Global Supply Chains Foresight report.",
+                "tag": "p"
+            },
+            {
+                "content": "If day one was about helping foresight travel into action, day two applied that to a live challenge: preparing for AI futures and its role in labour markets. The morning focused on data and evidence on how advances in AI may translate into labour market outcomes and job categories. It wouldn\u2019t be a futures meeting without using one of our tools, so we took part in uncertainty laboratories using a futures wheel exercise.",
+                "tag": "p"
+            },
+            {
+                "content": "The afternoon opened with a panel on institutional preparedness for AI-related changes in work. It also considered coordination across government and how policy can adapt as evidence develops. GOS introduced a workshop using our four AI Scenarios 2030 \u2013 Slow Burn, Open Frontier, Augmented Growth and Transformation Economy. Three themes emerged, along with a need for more focus on skills and education:",
+                "tag": "p"
+            },
+            {
+                "content": "Events like this help us realise that across the world we\u2019re grappling with similar challenges, and we can share, debate and learn from each other.",
+                "tag": "p"
+            },
+            {
+                "content": "So, over to you: have you used participation, timing, culture or experiential methods to land futures work in policy? We would love to hear your examples. Email futures@go-science.gov.uk to share your work.",
+                "tag": "p"
+            },
+            {
+                "content": "Check out the new AI Scenarios 2030 Toolkit or email foresight@go-science.gov.uk for support to use them with your own team to test your plans against several plausible futures.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://foresightprojects.blog.gov.uk/2026/12/14/how-can-we-get-foresight-to-travel-into-policy-reflections-from-the-oecd-gfc-annual-meeting-2026/",
+        "blog": "Futures, Foresight and Horizon Scanning",
+        "blog_link": "https://foresightprojects.blog.gov.uk",
+        "description": "Q: What do the Government Office for Science (GOS) and the OECD have in common? A: Futures & Foresight! Main takeaway from the 2026 annual meeting of the OECD Government Foresight Community: Foresight rarely fails because of poor analysis. It fails when insights cannot travel into policy."
+    },
+    {
+        "title": "How schools can mark Holocaust Memorial Day",
+        "authors": [
+            "Olivia Marks-Woldman OBE"
+        ],
+        "posted_on": "2026-12-14T14:33:48",
+        "categories": [
+            "Enrichment",
+            "Pupil Belonging and Engagement"
+        ],
+        "content": [
+            {
+                "content": "Every child deserves to feel safe, respected, and proud of who they are. Schools play an important role in creating an environment where young people learn to understand, respect differences, and recognise the consequences of prejudice.",
+                "tag": "p"
+            },
+            {
+                "content": "On 27 January each year, Holocaust Memorial Day provides an opportunity for schools to come together to remember the six million Jewish men, women, and children murdered during the Holocaust, and the millions more murdered under the Nazi persecution of other communities. It was also founded to support learning and remembrance of where persecution led in Cambodia, Rwanda, Bosnia, and Darfur.",
+                "tag": "p"
+            },
+            {
+                "content": "At a time of rising antisemitism and other forms of prejudice, encouraging young people to learn from the past is more important than ever.",
+                "tag": "p"
+            },
+            {
+                "content": "I welcomed Sir David Bell\u2019s recommendation that every school should mark Holocaust Memorial Day. I know how many competing demands teachers and school leaders face, but marking the day can be both straightforward and meaningful.",
+                "tag": "p"
+            },
+            {
+                "content": "Start with the 2027 theme",
+                "tag": "h2"
+            },
+            {
+                "content": "The theme for Holocaust Memorial Day 2027 is No Place for Prejudice.",
+                "tag": "p"
+            },
+            {
+                "content": "The theme explores how prejudice became normalised, the consequences when it was unchallenged, and the role we can all play in challenging it. It highlights why remembering and learning about the Holocaust remains so important today and the role we all play in shaping a future built on empathy, understanding, and respect.",
+                "tag": "p"
+            },
+            {
+                "content": "It provides an opportunity to explore how language, stereotypes, and assumptions can influence the way we treat others, while ensuring that learning is grounded in an understanding of the Holocaust and its historical context.",
+                "tag": "p"
+            },
+            {
+                "content": "Put individual lives at the heart of remembrance",
+                "tag": "h2"
+            },
+            {
+                "content": "One of the most meaningful ways to engage young people is through the life stories of those who experienced the Holocaust and persecution.",
+                "tag": "p"
+            },
+            {
+                "content": "Exploring an individual\u2019s life before, during, and after persecution helps pupils understand the people behind the statistics, their identities, families, ambitions, and experiences.",
+                "tag": "p"
+            },
+            {
+                "content": "As we have fewer Holocaust survivors able to share their testimony in person, recorded testimony and educational resources have an increasingly important role in helping future generations learn about the past.",
+                "tag": "p"
+            },
+            {
+                "content": "Make remembrance part of school life",
+                "tag": "h2"
+            },
+            {
+                "content": "There is no single way to mark Holocaust Memorial Day. Every year, we see schools across the UK taking different approaches.",
+                "tag": "p"
+            },
+            {
+                "content": "You could:",
+                "tag": "p"
+            },
+            {
+                "content": "It is important to choose age-appropriate resources and create a supportive environment where pupils feel comfortable asking questions.",
+                "tag": "p"
+            },
+            {
+                "content": "Be part of a national moment of remembrance",
+                "tag": "h2"
+            },
+            {
+                "content": "At 8pm on 27 January, we encourage people across the UK to take part in Light the Darkness by lighting a candle and placing it safely in their window.",
+                "tag": "p"
+            },
+            {
+                "content": "Schools can encourage pupils, staff, and families to participate at home, bringing their wider school community together in remembrance and standing united against antisemitism and all forms of prejudice.",
+                "tag": "p"
+            },
+            {
+                "content": "There is help",
+                "tag": "h2"
+            },
+            {
+                "content": "Many organisations provide free resources to support schools mark Holocaust Memorial Day, and some are suggested below.",
+                "tag": "p"
+            },
+            {
+                "content": "I hope every school will take the opportunity this January to remember the past and help young people understand their role in protecting the future.",
+                "tag": "p"
+            },
+            {
+                "content": "Together, we can work towards a future in which there is No Place for Prejudice.",
+                "tag": "p"
+            },
+            {
+                "content": "Resources for schools",
+                "tag": "h2"
+            }
+        ],
+        "link": "https://teaching.blog.gov.uk/2026/12/14/holocaust-memorial-day-schools/",
+        "blog": "Teaching",
+        "blog_link": "https://teaching.blog.gov.uk",
+        "description": "Olivia Marks-Woldman shares how schools can mark Holocaust Memorial Day, with ideas for teaching pupils about the Holocaust, remembrance, and the importance of learning from history."
+    },
+    {
+        "title": "UK\u2013US cooperation on sanctions compliance",
+        "authors": [
+            "OFSI"
+        ],
+        "posted_on": "2026-12-14T14:01:08",
+        "categories": [
+            "OFSI Blog"
+        ],
+        "content": [
+            {
+                "content": "In September 2026, as part of the continuing Enhanced Partnership, His Majesty\u2019s Treasury\u2019s Office of Financial Sanctions Implementation (OFSI) and the U.S. Department of the Treasury\u2019s Office of Foreign Assets Control (OFAC) met for the latest in-person exchange in Washington, DC. Over three days, sanctions officials strengthened U.S.-UK cooperation on sanctions policy implementation, licensing, enforcement, and operational best practices. The exchange is an annual forum for technical collaboration between OFAC and OFSI.",
+                "tag": "p"
+            },
+            {
+                "content": "Strengthening sanctions effectiveness",
+                "tag": "p"
+            },
+            {
+                "content": "As we continue to modernize our respective sanctions architecture, OFAC and OFSI used the exchange to share experiences and approaches across a range of common challenges, with a continued focus on ensuring that sanctions remain effective with clear objectives.",
+                "tag": "p"
+            },
+            {
+                "content": "Discussions covered a range of topics, including recent U.S. and UK actions relating to Iran sanctions policy and the impact of sanctions across a broad range of regimes. Participants compared how OFAC and OFSI work with their respective law enforcement partners to support coordinated action. On cyber and digital assets, attendees considered how sanctions apply to evolving financial infrastructure and compared approaches to compliance to help ensure sanctions obligations are understood. Officials also shared experiences in the use of artificial intelligence and other technologies to support sanctions implementation. The exchange provided an opportunity for sanctions counsel supporting OFAC and OFSI, respectively, to compare aspects of the U.S. and UK legal frameworks, and discussions on guidance and compliance enabled both sides to explore different approaches to providing clear and practical support for those implementing sanctions.",
+                "tag": "p"
+            },
+            {
+                "content": "Working with industry",
+                "tag": "p"
+            },
+            {
+                "content": "Regular engagement with industry is a valued tool for understanding how sanctions operate in practice and identifying areas where further guidance may support better compliance. During the exchange, OFAC and OFSI participated in a joint industry roundtable with several financial institutions. The discussion touched on the similarities and differences in sanctions policy and implementation, including how firms navigate sanctions requirements across jurisdictions and the respective approaches to sanctions enforcement in the United States and UK. Industry representatives from the financial sector also shared their experiences and highlighted some of the challenges that they face.",
+                "tag": "p"
+            },
+            {
+                "content": "Looking ahead",
+                "tag": "p"
+            },
+            {
+                "content": "Building on the exchange, OFAC and OFSI identified several opportunities to deepen our cooperation, including:\u2022 Sharing best practices on mitigating unintended consequences of sanctions, including in relation to vessels.\u2022 Sharing approaches for supporting industry compliance, building on OFSI\u2019s commitment in its 2026-2029 Strategy to provide more direct, practical compliance advice on complex scenarios.\u2022 Evaluating further opportunities for joint industry engagements or guidance, particularly related to digital assets.\u2022 Expanding bilateral cooperation on sanctions enforcement and maximizing opportunities for information sharing and collaboration under the OFSI-OFAC Memorandum of Understanding.\u2022 Sharing experiences on modernizing sanctions tools and strengthening approaches to assessing sanctions effectiveness, including usage of data management systems, artificial intelligence, and economic modelling.",
+                "tag": "p"
+            },
+            {
+                "content": "These outcomes build on the well-established partnership between OFAC and OFSI. This exchange brought together the largest number of U.S. participants and UK delegates to date, deepening the strong links across both governments.",
+                "tag": "p"
+            },
+            {
+                "content": "Beth Davies, Co-Head, The Office of Financial Sanctions Implementation, HM TreasuryBradley Smith, Director, Office of Foreign Assets Control, U.S. Department of the Treasury",
+                "tag": "p"
+            }
+        ],
+        "link": "https://ofsi.blog.gov.uk/2026/12/14/uk-us-cooperation-on-sanctions-compliance/",
+        "blog": "Office of Financial Sanctions Implementation",
+        "blog_link": "https://ofsi.blog.gov.uk",
+        "description": "In September 2026, as part of the continuing Enhanced Partnership, His Majesty\u2019s Treasury\u2019s Office of Financial Sanctions Implementation (OFSI) and the U.S. Department of the Treasury\u2019s Office of Foreign Assets Control (OFAC) met for the latest in-person exchange in Washington, \u2026"
+    },
+    {
+        "title": "More funded vet visits for sheep, cattle and pigs",
+        "authors": [
+            "Chris Maxwell"
+        ],
+        "posted_on": "2026-12-14T12:40:51",
+        "categories": [
+            "Animal Health and Welfare",
+            "Payments to support animal health and welfare"
+        ],
+        "content": [
+            {
+                "content": "From 14 December 2026, eligible livestock farmers can receive an additional free vet visit and endemic disease follow-up for each eligible herd or flock under the \u2018Get funding to improve animal health and welfare\u2019 agreement. The previous limit was three per herd or flock; you can now access funding for a fourth.",
+                "tag": "p"
+            },
+            {
+                "content": "This change will help you get advice from a vet of your choice sooner. A visit from a vet can help you manage disease risks and help prevent outbreaks.",
+                "tag": "p"
+            },
+            {
+                "content": "From today until 19 June 2027, we are relaxing the 10 months waiting period between reviews or follow-ups for the same herd or flock.",
+                "tag": "p"
+            },
+            {
+                "content": "In this post, we explain what\u2019s changing, what happens at each visit, who can get funding and how much you can claim. We also explain how to apply, book a visit and claim funding.",
+                "tag": "p"
+            },
+            {
+                "content": "Overview",
+                "tag": "h2"
+            },
+            {
+                "content": "The 'Improve Animal Health and Welfare\u2019 offer funds two types of vet visit:",
+                "tag": "p"
+            },
+            {
+                "content": "The changes we\u2019ve introduced apply to both types of visit. You can apply for funding for more than one eligible species and for every eligible herd or flock you have.",
+                "tag": "p"
+            },
+            {
+                "content": "An 'animal health and welfare review' helps you and a vet of your choice agree practical improvements for your farm. Your vet will assess your animals\u2019 health, welfare and living conditions. They\u2019ll look at disease risks and biosecurity and carry out the required tests for your livestock. You can discuss what matters most on your farm, such as housing or how you use medicines. Your vet will advise on improving health, welfare and productivity and give you a written summary of their recommendations and the actions you\u2019ve agreed.",
+                "tag": "p"
+            },
+            {
+                "content": "In an independent evaluation of the scheme, a farmer explained:",
+                "tag": "p"
+            },
+            {
+                "content": "Following your review, you can book a separate funded visit called an \u2018endemic disease follow-up'. This will help put disease control measures in place on your farm. Your vet can help you develop a plan to manage disease in your herd or flock. You can ask about bluetongue risks, vaccination where relevant, and practical steps to improve biosecurity and prevent disease on your farm.",
+                "tag": "p"
+            },
+            {
+                "content": "How to apply, book and claim",
+                "tag": "h2"
+            },
+            {
+                "content": "Your next step depends on whether you already have an Improve Animal Health and Welfare agreement. If you\u2019re applying for one, check the minimum number of animals you need in the sheep, cattle or pigs section below.",
+                "tag": "p"
+            },
+            {
+                "content": "You need an agreement in place before your vet visits.",
+                "tag": "p"
+            },
+            {
+                "content": "Whether you already have an agreement or are applying for one, you must:",
+                "tag": "p"
+            },
+            {
+                "content": "After your visit, use the details in your vet\u2019s written summary to claim funding for the visit. Wait until the Rural Payments Agency (RPA) approves your review claim before you claim for the follow-up to that review.",
+                "tag": "p"
+            },
+            {
+                "content": "If you already have an agreement",
+                "tag": "h4"
+            },
+            {
+                "content": "The Rural Payments Agency (RPA) will email you about the changes. You do not need to reply to accept the change to your agreement.",
+                "tag": "p"
+            },
+            {
+                "content": "Read the updated terms and conditions and the changes to your agreement before you book a review or follow-up with your chosen vet under the updated rules.",
+                "tag": "p"
+            },
+            {
+                "content": "If you want to keep your existing terms or end your agreement, write to the RPA by 31 December 2026. If the RPA does not hear from you by that date, it will treat this as acceptance of the change, which takes effect from 14 December 2026.",
+                "tag": "p"
+            },
+            {
+                "content": "For questions about the changes, reply to the RPA email or call 03000 200 301, Monday to Friday, 8.30am to 5pm. Have your Single Business Identifier (SBI) and agreement number ready when you get in touch.",
+                "tag": "p"
+            },
+            {
+                "content": "If you need to apply for an agreement",
+                "tag": "h4"
+            },
+            {
+                "content": "To qualify, you must be legally responsible for the livestock\u2019s care. Your business must have a Single Business Identifier (SBI) linked to a county parish holding (CPH) number registered in England.",
+                "tag": "p"
+            },
+            {
+                "content": "Check your eligibility and apply for funded vet visits on GOV.UK",
+                "tag": "p"
+            },
+            {
+                "content": "To sign in, you\u2019ll need your Rural Payments service customer reference number (CRN) and password. If you cannot apply online or have a question about applying, call the RPA on 03000 200 301.",
+                "tag": "p"
+            },
+            {
+                "content": "Once your agreement is in place, contact a vet of your choice to arrange your first review. If you want an optional follow-up, you can have one after the review for the same herd or flock.",
+                "tag": "p"
+            },
+            {
+                "content": "Watch the video on how to apply:",
+                "tag": "p"
+            },
+            {
+                "content": "Eligibility requirements & how to claim",
+                "tag": "h2"
+            },
+            {
+                "content": "For sheep, cattle and pigs, the sections below explain how many animals you need to qualify, what your vet will check during the review and how much you can claim for each visit.",
+                "tag": "p"
+            },
+            {
+                "content": "Sheep",
+                "tag": "h3"
+            },
+            {
+                "content": "You need at least 21 sheep to qualify.",
+                "tag": "p"
+            },
+            {
+                "content": "Your vet will check how well your worm treatments are working. You can use the results to discuss parasite control and ask about bluetongue risk and vaccination for your flock.",
+                "tag": "p"
+            },
+            {
+                "content": "The review pays \u00a3574.",
+                "tag": "p"
+            },
+            {
+                "content": "The following video shows you how to claim for an initial review, for sheep:",
+                "tag": "p"
+            },
+            {
+                "content": "The following video shows you how to claim for an endemic disease follow-up, for sheep:",
+                "tag": "p"
+            },
+            {
+                "content": "Cattle",
+                "tag": "h3"
+            },
+            {
+                "content": "You need at least 11 beef cattle or 11 dairy cattle to qualify.",
+                "tag": "p"
+            },
+            {
+                "content": "The review pays \u00a3647 for beef cattle or \u00a3447 for dairy cattle.",
+                "tag": "p"
+            },
+            {
+                "content": "Your vet will test for bovine viral diarrhoea (BVD). The visit is also a chance to discuss bluetongue vaccination and how to reduce the risk of bringing disease into the herd, for example when buying in cattle.",
+                "tag": "p"
+            },
+            {
+                "content": "The following video shows you how to claim for an initial review, for cattle:",
+                "tag": "p"
+            },
+            {
+                "content": "A \u2018PI hunt\u2019 is when your vet looks for cattle that are persistently infected with bovine viral diarrhoea (BVD). The payment for an optional endemic disease follow-up depends on whether the visit includes a PI hunt:",
+                "tag": "p"
+            },
+            {
+                "content": "The following video shows you how to claim for an endemic disease follow-up, for cattle:",
+                "tag": "p"
+            },
+            {
+                "content": "Pigs",
+                "tag": "h3"
+            },
+            {
+                "content": "You need at least 51 pigs to qualify.",
+                "tag": "p"
+            },
+            {
+                "content": "The review pays \u00a3648.",
+                "tag": "p"
+            },
+            {
+                "content": "Your vet will test for porcine reproductive and respiratory syndrome (PRRS). You can discuss what the results mean for your herd and agree practical steps to improve biosecurity, such as reviewing how people and equipment move between groups of pigs.",
+                "tag": "p"
+            },
+            {
+                "content": "The following video shows you how to claim for an initial review, for pigs:",
+                "tag": "p"
+            },
+            {
+                "content": "The optional endemic disease follow-up pays \u00a31,087.",
+                "tag": "p"
+            },
+            {
+                "content": "The following video shows you how to claim for an endemic disease follow-up, for pigs:",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defrafarming.blog.gov.uk/2026/12/14/more-funded-vet-visits-for-sheep-cattle-and-pigs/",
+        "blog": "Farming",
+        "blog_link": "https://defrafarming.blog.gov.uk",
+        "description": "Keep sheep, cattle or pigs in England? You can get an extra funded vet visit and optional follow-up for each eligible herd or flock. In this post, we explain what\u2019s changing, what happens at each visit, who can get funding and how to apply."
+    },
+    {
+        "title": "Promoting oral health in your setting: supervised toothbrushing",
+        "authors": [
+            "Caroline Hearn, Senior HMI, Early Years Regulatory Policy"
+        ],
+        "posted_on": "2026-12-14T11:15:00",
+        "categories": [
+            "Early years"
+        ],
+        "content": [
+            {
+                "content": "Good oral health is an important part of giving children the best start in life.",
+                "tag": "p"
+            },
+            {
+                "content": "In March 2025, the government launched a national supervised toothbrushing programme to help improve children's oral health and reduce inequalities. The programme is expected to reach up to 600,000 children each year and is primarily aimed at 3- to 5-year-olds living in the most deprived areas of England.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re working with the Department for Health and Social Care to help spread this message.",
+                "tag": "p"
+            },
+            {
+                "content": "Why oral health matters for early years children",
+                "tag": "h2"
+            },
+            {
+                "content": "Poor oral health can affect children's ability to eat, sleep, play, socialise and learn. It can cause pain and infection, and in some cases results in children missing education. Tooth decay is also the most common reason for hospital admissions among children aged 5 to 9 years.",
+                "tag": "p"
+            },
+            {
+                "content": "Research and evidence consistently show that good oral health supports children's overall development. In fact, our own best start in life research review found that children with good oral health benefit from better speech and language development and experience less pain from toothache and infections.",
+                "tag": "p"
+            },
+            {
+                "content": "Other recent research based on the \u2018Born in Bradford\u2019 cohort study linked data on school readiness and dental health. It identified a strong association between tooth decay and school readiness, showing how important it is to avoid tooth decay early, especially for children from disadvantaged backgrounds. Simple measures like supervised toothbrushing can help, alongside wider support for children\u2019s health.",
+                "tag": "p"
+            },
+            {
+                "content": "Supervised toothbrushing is also one of the ways you can meet the EYFS requirement that \u2018providers must promote the good health, including oral health, of the children they look after\u2019.",
+                "tag": "p"
+            },
+            {
+                "content": "You can find out more about this in the Department for Education\u2019s supervised toothbrushing programme video.",
+                "tag": "p"
+            },
+            {
+                "content": "How the programme reduces inequalities",
+                "tag": "h2"
+            },
+            {
+                "content": "Evidence shows that children living in disadvantaged communities are more likely to have preventable tooth decay. The supervised toothbrushing programme is designed to help address this by targeting the areas that need it most. The programme has a strong evidence base on improving outcomes and narrowing inequalities.",
+                "tag": "p"
+            },
+            {
+                "content": "The programme can also support children with special educational needs and disabilities (SEND), as well as other children who may be at greater risk of poor oral health. Local approaches can be tailored to ensure support reaches these children.",
+                "tag": "p"
+            },
+            {
+                "content": "What this could look like on inspection",
+                "tag": "h2"
+            },
+            {
+                "content": "Inspectors will consider how your setting supports children's physical health. The \u2018children\u2019s welfare and wellbeing\u2019 evaluation area in our early years toolkit specifies things like healthy food choices, rest, and oral health.",
+                "tag": "p"
+            },
+            {
+                "content": "When planning an inspection, inspectors use the Ofsted: explore an area tool, which includes local information about health inequalities. This helps them understand the context of your setting. During the planning call, inspectors will discuss with you whether the data reflects your community. The data is just a starting point for conversation on inspection.",
+                "tag": "p"
+            },
+            {
+                "content": "Supervised toothbrushing in practice",
+                "tag": "h2"
+            },
+            {
+                "content": "The supervised toothbrushing programme has been designed to be flexible and adaptable to local circumstances. Training is provided through oral health teams and providers, and you can get support on delivery, infection prevention and control procedures.",
+                "tag": "p"
+            },
+            {
+                "content": "In practice, supervised toothbrushing sessions can take as little as 6 or 7 minutes. Sessions can be incorporated into your existing routines, such as at the start of the day or after breaks. Local oral health teams can help set things up with you.",
+                "tag": "p"
+            },
+            {
+                "content": "Different approaches will work for different types of early years settings. If you\u2019re a childminder, you may deliver toothbrushing in a more informal, home-based routine. If you have a larger nursery, you may include it as part of a structured group activity. The main thing is that your arrangements work well for the children and context of your setting.",
+                "tag": "p"
+            },
+            {
+                "content": "Find out more about the supervised toothbrushing programme",
+                "tag": "h2"
+            },
+            {
+                "content": "The Department of Health and Social Care has published guidance on supervised toothbrushing schemes.",
+                "tag": "p"
+            },
+            {
+                "content": "If you\u2019re interested in finding out more, contact your local authority public health team or the Department of Health and Social Care's supervised toothbrushing programme team at supervisedtoothbrushing@dhsc.gov.uk.",
+                "tag": "p"
+            },
+            {
+                "content": "This programme provides an opportunity for you to support children's health, help them establish lifelong healthy habits and ensure every child gets the best possible start in life.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://earlyyears.blog.gov.uk/2026/12/14/promoting-oral-health-in-your-setting-supervised-toothbrushing/",
+        "blog": "Ofsted: early years",
+        "blog_link": "https://earlyyears.blog.gov.uk",
+        "description": "Good oral health is an important part of giving children the best start in life. In March 2025, the government launched a national supervised toothbrushing programme to help improve children's oral health and reduce inequalities. The programme is expected to \u2026"
+    },
+    {
+        "title": "Major milestone: Final four Defra led FMPs published today",
+        "authors": [
+            "FMP policy team, Defra"
+        ],
+        "posted_on": "2026-12-14T10:08:05",
+        "categories": [
+            "- Defra led FMPs",
+            "Publication"
+        ],
+        "content": [
+            {
+                "content": "Defra has published its final four fisheries management plans (FMPs), helping to protect and recover fish stocks.",
+                "tag": "p"
+            },
+            {
+                "content": "With all fifteen Defra-led FMPs now published, it completes the development stage of this large, complex and ambitious programme of work.",
+                "tag": "p"
+            },
+            {
+                "content": "Importantly, it is a significant step in meeting our obligations under the Fisheries Act 2020 and the Joint Fisheries Statement.",
+                "tag": "p"
+            },
+            {
+                "content": "Continued collaboration",
+                "tag": "h2"
+            },
+            {
+                "content": "These plans have been built on collaboration, evidence and expertise.",
+                "tag": "p"
+            },
+            {
+                "content": "Developed with the fishing industry and others, the plans reflect the reality on the ground. They help secure the future of our fisheries and the businesses that rely on them. Thank you to everyone who was involved.",
+                "tag": "p"
+            },
+            {
+                "content": "What has changed",
+                "tag": "h2"
+            },
+            {
+                "content": "We consulted on these plans earlier this year. You can now read the final versions.",
+                "tag": "p"
+            },
+            {
+                "content": "You can also read what people said in the consultation and the government response to their feedback - which covers what\u2019s changed in the plans since the consultations.",
+                "tag": "p"
+            },
+            {
+                "content": "What happens next",
+                "tag": "h2"
+            },
+            {
+                "content": "We'll work with the fishing industry and others to put these plans into action.",
+                "tag": "p"
+            },
+            {
+                "content": "Key actions over the short term will be:",
+                "tag": "p"
+            },
+            {
+                "content": "The FMP pages linked above also explain what happens next for each FMP.",
+                "tag": "p"
+            },
+            {
+                "content": "Looking ahead",
+                "tag": "h2"
+            },
+            {
+                "content": "The latest FMPs will become part of our wider implementation programme, building on the progress already made with published plans.",
+                "tag": "p"
+            },
+            {
+                "content": "As we work toward delivering the actions in the published plans over the coming years, getting delivery right will be key to making the FMP policies a success.",
+                "tag": "p"
+            },
+            {
+                "content": "We will share more updates as the work moves forward. Subscribe to the blog to get the latest posts first.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defrafmp.blog.gov.uk/2026/12/14/major-milestone-final-four-defra-led-fmps-published-today/",
+        "blog": "Fisheries Management Plans",
+        "blog_link": "https://defrafmp.blog.gov.uk",
+        "description": "Find out about the newly published plans: Celtic Sea and Western Channel demersal, Celtic Sea and Western Channel pelagic, seabream, and wrasses complex."
+    },
+    {
+        "title": "Start thinking about curriculum change with Oak",
+        "authors": [
+            "Tom Rose"
+        ],
+        "posted_on": "2026-12-14T09:51:11",
+        "categories": [
+            "National curriculum"
+        ],
+        "content": [
+            {
+                "content": "Now that the draft programmes of study have arrived, you may have questions about what the proposed changes mean for your classroom. While there's no need to rush into making changes, now is a good time to start exploring the proposals and engaging with the Department for Education\u2019s (DfE) consultation process to have your say.",
+                "tag": "p"
+            },
+            {
+                "content": "Oak National Academy will be with you every step of the way. We\u2019ll share guidance, tools, and updated curriculum sequences, followed by teaching resources so you can prepare with confidence.",
+                "tag": "p"
+            },
+            {
+                "content": "You can start preparing for 2028 without rushing into curriculum changes. Explore our free, adaptable curriculum-aligned sequences and resources for Key Stages 1-4 to see how they could support any improvements you already have planned. Along the way, you'll get to know them and how to adapt them for your pupils. So when bigger changes come, you'll have a strong starting point to build on.",
+                "tag": "p"
+            },
+            {
+                "content": "Once the new national curriculum is finalised later this academic year, we\u2019ll share:",
+                "tag": "p"
+            },
+            {
+                "content": "Sign up to be the first to receive our expert guidance.",
+                "tag": "p"
+            },
+            {
+                "content": "Practical tips for approaching curriculum change",
+                "tag": "h2"
+            },
+            {
+                "content": "We've been asking school leaders and trust CEOs for their advice about approaching curriculum change. Here are their top tips:",
+                "tag": "p"
+            },
+            {
+                "content": "1. Take your time",
+                "tag": "h3"
+            },
+            {
+                "content": "The DfE is sharing the draft curriculum in a digital form for the first time, which will make it even easier to navigate and understand what\u2019s proposed to change. You have the opportunity over the coming months to engage with this and have your say in this national conversation.",
+                "tag": "p"
+            },
+            {
+                "content": "Tilly Browne, CEO of Reach Schools, reminds us that \u201cyou can't build a curriculum while you're flying it\u201d. With time between now and September 2028, there's an opportunity to make thoughtful decisions rather than rush into changes.",
+                "tag": "p"
+            },
+            {
+                "content": "Her advice is to take the time to develop a well-understood, embedded curriculum, with the right training and support to deliver it effectively.",
+                "tag": "p"
+            },
+            {
+                "content": "2. Collaborate with and learn from subject experts",
+                "tag": "h3"
+            },
+            {
+                "content": "Cassie Buchanan, CEO of Charter Schools Education Trust, highlights the importance of working together. Schools aren't islands, and subject networks can play a valuable role in supporting curriculum thinking and design.",
+                "tag": "p"
+            },
+            {
+                "content": "She encourages leaders to create the conditions for teachers and subject leads to work together, evaluate ideas and think collectively.",
+                "tag": "p"
+            },
+            {
+                "content": "Make time for professional conversations. Connect with subject networks, share thinking with colleagues in other schools and explore the proposals together. You don't need to work everything out alone.",
+                "tag": "p"
+            },
+            {
+                "content": "3. Reconnect with the joy of teaching",
+                "tag": "h3"
+            },
+            {
+                "content": "Becks Boomer-Clark, CEO of Lift Schools, encourages you to imagine you have a blank sheet of paper and anything is possible. What would be the most important thing you'd want to secure for children in your class when the new curriculum comes in?",
+                "tag": "p"
+            },
+            {
+                "content": "It's an opportunity to return to your first principles: what matters most for your pupils, what you want them to experience and what makes teaching such a rewarding job.",
+                "tag": "p"
+            },
+            {
+                "content": "Don't let curriculum change become purely a technical exercise. Use it as an opportunity to revisit your educational priorities.",
+                "tag": "p"
+            },
+            {
+                "content": "Have your say, then plan with purpose",
+                "tag": "h2"
+            },
+            {
+                "content": "Curriculum change takes time, but it also presents an opportunity to reflect, collaborate and make thoughtful decisions about what you want your pupils to learn and experience. Make sure you have your say on the proposed changes in the Department for Education\u2019s consultation. This is your opportunity to shape the final curriculum.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re here to support you every step of the way. Make sure you sign up to be the first to get our subject-by-subject guidance to help you quickly understand the changes to the national curriculum - what\u2019s changing, what\u2019s staying the same and what you should do next.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://teaching.blog.gov.uk/2026/12/14/preparing-for-curriculum-change-with-oak-academy/",
+        "blog": "Teaching",
+        "blog_link": "https://teaching.blog.gov.uk",
+        "description": "Tom Rose explores how Oak National Academy's teaching resources, subject guidance and planning tools can support schools preparing for national curriculum changes."
+    },
+    {
+        "title": "Bringing more clarity to teaching writing",
+        "authors": [
+            "Tim Mills"
+        ],
+        "posted_on": "2026-12-14T09:43:10",
+        "categories": [
+            "National curriculum"
+        ],
+        "content": [
+            {
+                "content": "Approaching the curriculum review",
+                "tag": "h2"
+            },
+            {
+                "content": "We all have our own opinions about what a national curriculum should look like, particularly in the subject area where we feel we have the greatest expertise. So, when I was charged with supporting the drafting of the KS1 and 2 national curriculum in that area, how did I approach it? I initially felt trepidation and a sense of responsibility, but the brief of making it as useful, manageable, and coherent for schools and teachers helped subvert those feelings \u2013 although they never fully disappeared.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Putting sentences at the heart of writing",
+                "tag": "h2"
+            },
+            {
+                "content": "Having been involved in the drafting of the Writing Framework, the opportunity to link this and all of the research within it to the national curriculum was a golden opportunity to support an area of English where there always seemed to be some lack of clarity, specificity and at times confusion \u2013 I remember experiencing this confusion as a new teacher.",
+                "tag": "p"
+            },
+            {
+                "content": "This is where the structure of the revised national curriculum really helps. By having strands and sub-strands that extend across all Key Stages, crucial elements like transcription can be highlighted, separated, and then stitched all the way through to KS4 \u2013 and not drop out at the end of KS2.",
+                "tag": "p"
+            },
+            {
+                "content": "Making grammar work for writing",
+                "tag": "h2"
+            },
+            {
+                "content": "Perhaps more importantly, it means that we can refine the Language and Grammar in Use sub-strand, emphasise sentences as the building blocks for writing, and reduce some of the grammar expectations. I don\u2019t see this as lowering expectations but clarifying and focusing on the essence of what supports writing development (the most complex activity humans routinely engage in).",
+                "tag": "p"
+            },
+            {
+                "content": "Accentuating the importance of the noun and the verb in a sentence enables the revised national curriculum to link other aspects of grammar to their effect on these \u2013 so no more fronted adverbials, just the clarity that adverbials are useful when we want to give some more information about the verb. Where you want to put them is up to you.",
+                "tag": "p"
+            },
+            {
+                "content": "Relative clauses are taught to clarify information about the noun and not as a discrete grammar activity. Our hope is to emphasise the importance of children becoming confident with the sentence as the key to building paragraphs and, thereby, texts.",
+                "tag": "p"
+            },
+            {
+                "content": "Making the writing process clearer",
+                "tag": "h2"
+            },
+            {
+                "content": "The composition sub-strand is one of the most exciting adaptations and may be the most helpful for schools when designing their writing curricula and teaching writing as a process (but not a linear process). By following the model of the writing process (planning, drafting, revising, editing, and publishing) it is intended to be much cleaner and clearer, and focus more attention (and time) on redrafting and refining texts.",
+                "tag": "p"
+            },
+            {
+                "content": "All writing, from a quick shopping list to a great novel, involves this process in some form. It therefore makes sense to use this model in our teaching and explain it to pupils. The stages don\u2019t follow a fixed order, and several activities shape what writers produce (as explained in the Writing Framework). However, the model shows pupils how writing works, rather than presenting it as some mysterious concoction. It is secure enough to help build stronger mental models that support pupils\u2019 progress as writers.",
+                "tag": "p"
+            },
+            {
+                "content": "As pupils progress through the Key Stages, the complexity of texts required grows and they are required to write with more disciplinary expertise. An awareness of this process can prove invaluable.",
+                "tag": "p"
+            },
+            {
+                "content": "Have your say",
+                "tag": "h2"
+            },
+            {
+                "content": "Has it all been worth it? Do the revisions make it clearer, more manageable and more coherent for teachers? It is certainly the intention. There is ultimately, at this stage, one jury that counts, and that is the teaching profession. So please let us know what you think and give us your feedback \u2013 there is still time for more drafting.",
+                "tag": "p"
+            },
+            {
+                "content": "Drafts/content have been developed by the government with input from a range of experts, including teachers, subject experts, and curriculum specialists from across the education sector.",
+                "tag": "p"
+            },
+            {
+                "content": "Have your say on the curriculum consultation.",
+                "tag": "p"
+            },
+            {
+                "content": "About the author",
+                "tag": "p"
+            },
+            {
+                "content": "Tim Mills led the expert panel and was lead drafter of the DfE\u2019s Writing Framework and is currently drafting the revised NPQLL.",
+                "tag": "p"
+            },
+            {
+                "content": "Now a DfE RISE Advisor, he was previously Executive Director of Primary Education for STEP Academy Trust.",
+                "tag": "p"
+            },
+            {
+                "content": "His academic research has added to the growing understanding of how \u2018decoding thresholds\u2019 relate to reading fluency. A visiting professor at the University of Coventry, he has published a book and peer-reviewed papers.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://teaching.blog.gov.uk/2026/12/14/primary-english-curriculum-teaching-writing/",
+        "blog": "Teaching",
+        "blog_link": "https://teaching.blog.gov.uk",
+        "description": "Tim Mills explores how proposed changes to the national curriculum in England aim to provide clearer guidance on teaching writing in primary schools, supporting teachers with English lessons."
+    },
+    {
         "title": "Making a success of curriculum reform in the arts",
         "authors": [
             "Dr Steven Berryman"
