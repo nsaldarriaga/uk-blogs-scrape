@@ -1,5 +1,907 @@
 [
     {
+        "title": "Travelodge decision does not undermine progress on the Rough Sleeping Programme",
+        "authors": [
+            "mhclgpress"
+        ],
+        "posted_on": "2026-12-16T17:22:33",
+        "categories": [
+            "Homelessness"
+        ],
+        "content": [
+            {
+                "content": "There has been reports concerning Travelodge announcing it will no longer accept new bookings for people experiencing long-term, street-based homelessness.The Government has received concerns from charities and councils about broader changes to Travelodge\u2019s terms and conditions, which could result in vulnerable people being excluded from the hotel chain. We have asked Travelodge for an urgent meeting to discuss these concerns.Travelodge has said it will honour existing bookings and work with local authorities and charities to find alternative accommodation for those currently staying in its hotels.However, the Rough Sleeping Programme is not dependent on any single provider or type of accommodation. Local areas have flexibility to provide safe, good-quality accommodation and tailored support based on individual needs. This can include shared housing, supported accommodation and short-term hostel placements, alongside specialist support to help people move away from the streets.There is significant progress being made on the Prime Minister\u2019s pledge.Government figures show that 3,276 people had received at least one offer of a route off the streets by the end of October, with 4,251 offers made and almost 2,000 additional bedspaces funded.These figures cover just the first month of the programme, with funding only reaching local areas on 30 September. Councils and their partners have continued working to identify people sleeping rough and make offers of accommodation and support. We expect to see further progress reflected in the next published statistics.The Government is also investing in longer-term solutions to prevent people returning to the streets.Of the \u00a3874 million being provided through the Rough Sleeping Programme, \u00a3382 million has been allocated to local areas to continue providing routes off the streets in 2027/28 and 2028/29.The Programmes will also help fund more than 1,000 longer-term settled accommodation units, alongside the intensive support needed by people with the most complex and long-term experiences of rough sleeping.This takes the Government\u2019s total investment in homelessness and rough sleeping services to over \u00a34.4 billion over the next three years, building on the actions set out in A National Plan to End Homelessness.The Christmas pledge is the first step in a longer-term effort to ensure everyone sleeping rough has a genuine route off the streets, with the accommodation and support they need to leave homelessness behind for good.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "An MHCLG spokesperson said:\"We have had concerns raised to us from a number of charities and councils about broader changes to its terms and conditions that could result in those who are vulnerable to homelessness being excluded from the hotel chain. We have asked Travelodge for a meeting to discuss this as soon as possible.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://mhclgmedia.blog.gov.uk/2026/12/16/travelodge-decision-does-not-undermine-progress-on-the-rough-sleeping-programme/",
+        "blog": "MHCLG in the Media",
+        "blog_link": "https://mhclgmedia.blog.gov.uk",
+        "description": "There has been reports concerning Travelodge announcing it will no longer accept new bookings for people experiencing long-term, street-based homelessness. The Government has received concerns from charities and councils about broader changes to Travelodge\u2019s terms and conditions, which could result \u2026"
+    },
+    {
+        "title": "Testing digital driving licences with verification providers",
+        "authors": [
+            "Carrie Hartnell-Grundy, Engagement Lead"
+        ],
+        "posted_on": "2026-12-16T16:52:08",
+        "categories": [
+            "Digital Centre",
+            "GOV.UK One Login",
+            "GOV.UK Wallet"
+        ],
+        "content": [
+            {
+                "content": "The Government Digital Service (GDS) is developing the digital driving licence in partnership with the Driver and Vehicle Licensing Agency (DVLA). We will start to introduce it from next year.",
+                "tag": "p"
+            },
+            {
+                "content": "Creating a digital driving licence is not enough on its own. Our vision is that people will be able to use it confidently and conveniently when they choose to, whether that\u2019s to confirm their driving entitlements or to prove their identity or their age. This means making sure businesses are ready to accept digital documents as evidence.",
+                "tag": "p"
+            },
+            {
+                "content": "To do this, we need to work closely with digital verification services (DVS) providers. Only providers on the UK digital verification services register will be able to check a digital driving licence. Their technology will allow businesses and other organisations to securely check information shared from a digital driving licence. Digital credentials cannot be visually checked in the same way as physical ones, as there is no reliable way to confirm a digital credential is authentic just by looking at it. The digital check is a much more robust way to be sure the digital driving licence is genuine.",
+                "tag": "p"
+            },
+            {
+                "content": "On 9 December GDS brought together some of these registered providers to test how digital driving licences could be shared and verified in practice.",
+                "tag": "p"
+            },
+            {
+                "content": "The test event builds on the GOV.UK Wallet sandbox launched in October 2026 and marks an important step towards helping people use digital driving licences in everyday situations.",
+                "tag": "p"
+            },
+            {
+                "content": "Chris Bellamy, Interim Director General for Digital Products, welcomed DVS providers at the beginning of the day. She said:",
+                "tag": "p"
+            },
+            {
+                "content": "Why the test event mattered",
+                "tag": "h2"
+            },
+            {
+                "content": "The test event gave the DVS providers a chance to test how their technology will interact with a digital driving licence held in a government digital wallet.",
+                "tag": "p"
+            },
+            {
+                "content": "Providers used test digital driving licences and test data, not real personal information. They explored how information could be shared, received and verified securely. This took place in a secure environment, separate from live services and user data.",
+                "tag": "p"
+            },
+            {
+                "content": "While we are still undertaking a more detailed analysis of the findings from the test event, there are already several lessons we can share.",
+                "tag": "p"
+            },
+            {
+                "content": "Overall, the event demonstrated the value of the close working relationship that GDS and DVS providers have established. Bringing technical teams from government and industry together in person helped us discuss challenges, test scenarios and explore potential solutions in real time.",
+                "tag": "p"
+            },
+            {
+                "content": "Bryn Robinson-Morgan from iProov attended the event. He shared his feedback on the day:",
+                "tag": "p"
+            },
+            {
+                "content": "Testing with a range of providers showed us how DVS services and user journeys differ. This helps us make sure digital driving licences will work consistently across a range of services, devices and users. Working with DVS providers in this way will help us prepare for the digital driving licence being used in the real world.",
+                "tag": "p"
+            },
+            {
+                "content": "Through the testing we gathered constructive feedback from DVS providers on the technical guidance, range of test data and scenarios available, and how we communicate with providers as we move towards launch. We will give DVS providers brand guidance, to support a consistent approach to how the digital driving licence is described, communicated and presented to users.",
+                "tag": "p"
+            },
+            {
+                "content": "Next steps",
+                "tag": "h2"
+            },
+            {
+                "content": "We will use the findings from the event to make improvements to the digital driving licence. GDS and DVLA will continue working with DVS providers and the wider private sector, ahead of further testing events next year. We will soon begin engaging with key industry bodies across relevant sectors to help businesses understand what the digital driving licence will mean for them and how they can prepare to accept it ahead of its introduction. Testing in phases will help us create a digital driving licence that works well for the people who use it and the businesses that accept it.",
+                "tag": "p"
+            },
+            {
+                "content": "Recent changes to licensing legislation in England and Wales mean licensed premises can accept digital proof of age (which could include digital driving licences) for age checks when selling or supplying alcohol, provided the legal requirements are met. In future, digital driving licences are also expected to provide another way for businesses to check whether someone is eligible to buy tobacco and vaping products. This will support more secure age checks and help prevent underage sales.",
+                "tag": "p"
+            },
+            {
+                "content": "Businesses will be able to choose whether to offer digital age checks. People with driving licences in England, Scotland and Wales will also be able to choose whether to use their digital or physical driving licence.",
+                "tag": "p"
+            },
+            {
+                "content": "By testing and improving these journeys with industry, we can help ensure that the digital driving licence is secure and convenient to carry, and useful for age checks and other everyday interactions with businesses.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://gds.blog.gov.uk/2026/12/16/testing-digital-driving-licences-with-verification-providers/",
+        "blog": "Government Digital Service",
+        "blog_link": "https://gds.blog.gov.uk",
+        "description": "We brought digital verification providers together to test how the digital driving licence will be shared and checked. Here's what we learned."
+    },
+    {
+        "title": "Who gave the AI permission? Building trust in an agentic world",
+        "authors": [
+            "Michael Animashaun"
+        ],
+        "posted_on": "2026-12-16T14:28:03",
+        "categories": [
+            "OfDIA team"
+        ],
+        "content": [
+            {
+                "content": "AI is starting to do more than answer questions. AI agents can increasingly take actions for us, from searching for products and arranging travel to interacting with digital services.",
+                "tag": "p"
+            },
+            {
+                "content": "That creates a new trust challenge.",
+                "tag": "p"
+            },
+            {
+                "content": "Imagine asking an AI agent to book a train ticket. A booking service may be able to identify the agent and verify its credentials. But how does it know that you gave the agent permission to make the booking, how much it can spend, or what information it can share?",
+                "tag": "p"
+            },
+            {
+                "content": "As AI agents become more capable, identifying them will only be part of the answer. We will also need to know who authorised them, what they are allowed to do, and who remains accountable for their actions.",
+                "tag": "p"
+            },
+            {
+                "content": "This is where the UK's experience of digital identity and trust can help.",
+                "tag": "p"
+            },
+            {
+                "content": "Identity and authority are different",
+                "tag": "h2"
+            },
+            {
+                "content": "The Digital Verification Services (DVS) Trust Framework sets rules for services that help people prove their identity, information about themselves or their eligibility to do something.",
+                "tag": "p"
+            },
+            {
+                "content": "Some of the same trust principles could be useful for AI agents. But identifying an agent is not the same as knowing what it is allowed to do.",
+                "tag": "p"
+            },
+            {
+                "content": "An organisation interacting with an AI agent may need to know:",
+                "tag": "p"
+            },
+            {
+                "content": "In other words, identity tells us who or what is acting. Authority tells us what they are allowed to do.",
+                "tag": "p"
+            },
+            {
+                "content": "Context matters too. An organisation receiving a request may need to connect the agent's identity to who authorised it, the task it was asked to perform, what permissions apply and whether the specific action remains within those limits.",
+                "tag": "p"
+            },
+            {
+                "content": "When AI agents work with other agents",
+                "tag": "h2"
+            },
+            {
+                "content": "Things become more complicated when AI agents interact with other agents and services.",
+                "tag": "p"
+            },
+            {
+                "content": "An agent arranging a holiday might use different services to find accommodation, arrange transport and make a payment. The business accepting the final transaction could be several steps removed from the person who originally gave permission.",
+                "tag": "p"
+            },
+            {
+                "content": "We may therefore need reliable ways to carry authority through that chain. This could include machine-readable evidence showing what an agent can do, for which task, for how long and within what limits.",
+                "tag": "p"
+            },
+            {
+                "content": "If an agent delegates part of a task to another agent, that should not give the second agent greater authority. Any onward delegation should remain traceable to its source and within its original purpose, scope and duration.",
+                "tag": "p"
+            },
+            {
+                "content": "Trust needs to follow the chain of authority, not just the chain of technology.",
+                "tag": "p"
+            },
+            {
+                "content": "Building on what already works",
+                "tag": "h2"
+            },
+            {
+                "content": "This does not necessarily mean creating a completely new identity system for AI.",
+                "tag": "p"
+            },
+            {
+                "content": "Existing approaches to digital identity, authentication, credentials and authorisation already provide useful building blocks.",
+                "tag": "p"
+            },
+            {
+                "content": "We already have useful foundations through the DVS Trust Framework, independent certification and the DVS register. We are also already testing technology that will allow organisations to check information on the DVS register securely and at scale.",
+                "tag": "p"
+            },
+            {
+                "content": "The technology can help an organisation check that it is dealing with the expected service, confirm that the service is registered and understand what it has been certified to do. This work is not designed for AI agents, but it illustrates a wider principle: trusted interactions depend not only on identifying who or what is acting, but also on authoritative, up-to-date information about its status and permissions.",
+                "tag": "p"
+            },
+            {
+                "content": "The DVS Trust Framework was developed primarily around digital verification services for people. It is not currently a trust framework for AI agents.",
+                "tag": "p"
+            },
+            {
+                "content": "Our challenge is to understand what can be reused, what needs adapting and where something new is required.",
+                "tag": "p"
+            },
+            {
+                "content": "Keeping people in control",
+                "tag": "h2"
+            },
+            {
+                "content": "Digital identity is only one part of the picture.",
+                "tag": "p"
+            },
+            {
+                "content": "The Information Commission (ICO) has highlighted how the design of agentic AI affects data protection, including what information and tools an agent can access and the controls available to monitor or stop its activity.",
+                "tag": "p"
+            },
+            {
+                "content": "The ICO's work on agentic AI also considers transparency, automated decision-making and cyber security.",
+                "tag": "p"
+            },
+            {
+                "content": "This reinforces an important principle: giving an agent authority should not mean giving it unlimited authority.",
+                "tag": "p"
+            },
+            {
+                "content": "People need to understand when an agent is acting for them, what it can do and how they can remain in control. That does not mean approving every action. It means setting clear boundaries, identifying where human decisions are needed and having effective ways to intervene, restrict or stop an agent when necessary.",
+                "tag": "p"
+            },
+            {
+                "content": "Working with regulators and internationally",
+                "tag": "h2"
+            },
+            {
+                "content": "UK regulators are already considering the opportunities and risks created by personal AI agents.",
+                "tag": "p"
+            },
+            {
+                "content": "The Digital Regulation Cooperation Forum (DRCF), which brings together the CMA, FCA, ICO and Ofcom, has highlighted questions about how authority to act is given, accountability and what happens when something goes wrong.",
+                "tag": "p"
+            },
+            {
+                "content": "OfDIA brings a particular digital identity perspective: how can an organisation receiving a request from an AI agent establish who or what is acting, who authorised that action and what evidence it can trust?",
+                "tag": "p"
+            },
+            {
+                "content": "This is also an international issue. AI agents will operate across organisations and borders, so interoperability will matter.",
+                "tag": "p"
+            },
+            {
+                "content": "The World Wide Web Consortium (W3C), for example, launched an Agent Identity Registry Protocol Community Group in April 2026. It is exploring areas including verifiable agent identity, authorisation, credentials, trust and revocation. This is early-stage, community-led work, not an agreed W3C standard. There is not yet a single international approach to AI agent identity and trust.",
+                "tag": "p"
+            },
+            {
+                "content": "The DVS Trust Framework is an important starting point for us. The objective should not be to create a separate identity architecture for AI agents, but to build on established approaches to identity, authentication, authorisation and credentials where they work, and focus new standards work on the challenges that are genuinely different for AI agents.",
+                "tag": "p"
+            },
+            {
+                "content": "What happens next",
+                "tag": "h2"
+            },
+            {
+                "content": "For OfDIA, the next step is to explore how our experience of identity assurance, certification and trust infrastructure can help address the challenges AI agents create, particularly around delegated authority, assurance and accountability.",
+                "tag": "p"
+            },
+            {
+                "content": "Through our broader international standards engagement, we want to help shape common approaches to agent identity and authority that work across organisations and borders, building on existing standards wherever possible.",
+                "tag": "p"
+            },
+            {
+                "content": "Ultimately, trusted AI agents will require more than knowing which agent is acting. Organisations also need confidence in who authorised it, what it is permitted to do and who remains accountable.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://enablingdigitalidentity.blog.gov.uk/2026/12/16/who-gave-the-ai-permission-building-trust-in-an-agentic-world/",
+        "blog": "Enabling digital identity",
+        "blog_link": "https://enablingdigitalidentity.blog.gov.uk",
+        "description": "AI is starting to do more than answer questions. AI agents can increasingly take actions for us, from searching for products and arranging travel to interacting with digital services. That creates a new trust challenge. Imagine asking an AI agent \u2026"
+    },
+    {
+        "title": "Making difficult processes easier, one service at a time",
+        "authors": [
+            "Teresa Soter, Transformation Lead"
+        ],
+        "posted_on": "2026-12-16T12:51:48",
+        "categories": [
+            "Transformation",
+            "Ways of working"
+        ],
+        "content": [
+            {
+                "content": "Today, CustomerFirst has announced 2 new partnerships: one with HM Land Registry (HMLR), and one with the Student Loans Company (SLC) and the Department for Education (DfE).",
+                "tag": "p"
+            },
+            {
+                "content": "They join our work with the Driver and Vehicle Licensing Agency (DVLA) on the Drivers\u2019 Medical process, as we bring a NewCo approach to more public services. Here\u2019s what we\u2019ve achieved so far and what\u2019s next.",
+                "tag": "p"
+            },
+            {
+                "content": "Making a difficult task easier with HMLR",
+                "tag": "h2"
+            },
+            {
+                "content": "Our partnership with HMLR aims to make its services easier for people to use and simpler for staff to run.",
+                "tag": "p"
+            },
+            {
+                "content": "HMLR maintains the definitive land register for England and Wales. Some of its services still rely on paper forms, which can be difficult to understand and fill in, especially for people unfamiliar with the steps involved. This can lead to errors, delays, and many avoidable calls to HMLR for support.",
+                "tag": "p"
+            },
+            {
+                "content": "We want to tackle these issues so that people can confidently make changes to the register that protects their property. To do this, we formed NOVA, a joint multidisciplinary team bringing together expertise from HMLR and GDS to explore how HMLR's services could be improved.",
+                "tag": "p"
+            },
+            {
+                "content": "We started by focusing on one of HMLR\u2019s more frequently used services: updating the property register after the death of a joint owner. For a surviving owner, this can be another task they need to handle alongside other responsibilities such as registering the death and dealing with the estate. It\u2019s also a necessary step before they can begin the process of selling or remortgaging their home if they wish to do so.",
+                "tag": "p"
+            },
+            {
+                "content": "It should be a simple admin task that most property owners find easy to do without paying a conveyancer. But until now, individuals had to download, print, fill in and post a paper form that needed careful reading and technical knowledge to get right. Many people end up phoning HMLR for advice, and 8% of applications needed correcting, causing further delays.",
+                "tag": "p"
+            },
+            {
+                "content": "We built an alternative and got it live in just 7 weeks",
+                "tag": "h2"
+            },
+            {
+                "content": "Rather than simply digitising the existing form, we designed a guided online service that asks only what\u2019s needed, in plain language. That helps people provide the correct details the first time, even if they are unfamiliar with land registration.",
+                "tag": "p"
+            },
+            {
+                "content": "Before it was introduced, trials of the new service showed we could reduce the number of applications needing correction from 8% to 2% - a 75% reduction. Across the 30,000 applications people make each year, that could mean around 1,800 fewer applications would need correcting.",
+                "tag": "p"
+            },
+            {
+                "content": "These trials were crucial. We started small, interviewing 10 people to run through the proposed service, giving us fresh perspectives on what users expect from HMLR services. Then we put the new service on GOV.UK as a trial and 20 people completed the guided digital journey in a day.",
+                "tag": "p"
+            },
+            {
+                "content": "Our first trial showed us what wasn\u2019t working. We had to contact every applicant for additional information. But discovering this in just one day meant we could quickly fix it for the next attempt.",
+                "tag": "p"
+            },
+            {
+                "content": "A couple of weeks later, we tested a revised version with 300 people. This second trial had much greater success and provided us with the evidence to test a more ambitious version of the service.",
+                "tag": "p"
+            },
+            {
+                "content": "We reviewed all the applications that had issues and updated the form to catch more unusual cases the first time. To test this under real working conditions, we connected the form to the systems used by caseworkers day to day. This cut a lot of the time spent by caseworkers on copying information and getting it to the right place.",
+                "tag": "p"
+            },
+            {
+                "content": "Within a couple of weeks, we received around 700 applications and only had to ask for additional information in 1% of cases. More importantly, caseworkers became our biggest advocates and wanted the service live permanently.",
+                "tag": "p"
+            },
+            {
+                "content": "Working as one team with HMLR made the difference",
+                "tag": "h2"
+            },
+            {
+                "content": "Quick progress was possible because NOVA bought expertise from across HMLR and GDS, including casework, policy, design, and delivery specialists. With the right skills and authority to solve problems in one team, we could come up with solutions and make decisions within days rather than months.",
+                "tag": "p"
+            },
+            {
+                "content": "Support from HMLR\u2019s senior leaders was equally important. They backed the work early, stayed closely involved throughout, and cleared blockers so we could keep the work focused.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re just getting started. We'll continue working with HMLR colleagues in Swansea and across the country, and bring the same pace to the other services people rely on to update the register, protect their property from fraud, and make changes to their mortgages or sell a property.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re also making it simpler to repay a student loan from abroad",
+                "tag": "h2"
+            },
+            {
+                "content": "Our second new partnership is with SLC and DfE. Together, we\u2019re looking at how people living outside the UK repay their student loans.",
+                "tag": "p"
+            },
+            {
+                "content": "At home, repayments happen automatically through the tax system. Abroad, people have to tell SLC what they earn and arrange repayments directly, which can be harder to set up. We\u2019ll work as one team with SLC and DfE to make this process simpler, helping customers manage repayments and\u202favoid falling into arrears.\u202fWe\u2019re at the start of this work, and we\u2019ll share more as we progress.",
+                "tag": "p"
+            },
+            {
+                "content": "Get in touch",
+                "tag": "h2"
+            },
+            {
+                "content": "If you work on public services and want to find out more about our approach, or you\u2019d like to join us, we\u2019d love to hear from you. Please email customer.first@dsit.gov.uk\u202fto get in touch.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://gds.blog.gov.uk/2026/12/16/making-difficult-processes-easier-one-service-at-a-time/",
+        "blog": "Government Digital Service",
+        "blog_link": "https://gds.blog.gov.uk",
+        "description": "The CustomerFirst team shares how 2 new government partnerships are helping make public services simpler, including early results from transforming a HM Land Registry service in just 7 weeks."
+    },
+    {
+        "title": "Guest blog: Regenerating Manchester: thriving nature, climate resilience and healthier communities",
+        "authors": [
+            "Sally Maguire"
+        ],
+        "posted_on": "2026-12-16T12:19:50",
+        "categories": [
+            "Climate change",
+            "Growth",
+            "Local Nature Recovery Strategy (LNRS)",
+            "Mental health and wellbeing",
+            "Nature Recovery"
+        ],
+        "content": [
+            {
+                "content": "By Matt Doran, Strategy & Coordination Lead at Manchester City Council",
+                "tag": "p"
+            },
+            {
+                "content": "Tom Fenton, Strategic Partnerships Director at Far East Consortium",
+                "tag": "p"
+            },
+            {
+                "content": "Sally Maguire, Senior Officer for Sustainable Development at Natural England",
+                "tag": "p"
+            },
+            {
+                "content": "Natural England Chair Tony Juniper and colleagues from across the organisation visited Victoria North in Manchester, one of the UK\u2019s largest urban regeneration projects. They were hosted by joint venture partners Manchester City Council and Far East Consortium (FEC).",
+                "tag": "p"
+            },
+            {
+                "content": "In this blog, they share their reflections from the visit and describe how nature is being placed at the heart of one of the UK's most ambitious regeneration programmes. Together they show how large-scale regeneration can support nature recovery, climate resilience and healthier communities, helping meet Natural England\u2019s Strategy and ambitious Government targets for housing and growth.",
+                "tag": "p"
+            },
+            {
+                "content": "Victoria North, one of seven short-listed New Town locations, is creating new, and rejuvenating existing, Neighbourhoods across 155 hectares of brownfield and under-utilised land to the north east of the city centre. The programme aims to deliver 15,000 new homes along with supporting social and community infrastructure. This includes a network of high-quality green and blue infrastructure designed to benefit both people and nature.",
+                "tag": "p"
+            },
+            {
+                "content": "During the visit, we explored ideas and opportunities for habitat creation, biodiversity enhancement, active travel and community wellbeing along the River Irk corridor. This is being brought together through the concept of a City River Park.",
+                "tag": "p"
+            },
+            {
+                "content": "A model for urban nature recovery",
+                "tag": "p"
+            },
+            {
+                "content": "Cities have a critical role to play in helping achieve national and regional ambitions for nature recovery. At Victoria North we're demonstrating how large-scale regeneration can contribute to these goals. We have a long-term commitment to expanding and improving natural spaces alongside the delivery of new homes and infrastructure.",
+                "tag": "p"
+            },
+            {
+                "content": "The City River Park vision will create a 46-hectare network of parks, woodlands, wetlands, riverside habitats, green streets and community spaces. By restoring access to the River Irk and enhancing its surrounding landscape, the programme seeks to reconnect residents with nature, while creating a more resilient environment that is better able to adapt to the impacts of climate change.",
+                "tag": "p"
+            },
+            {
+                "content": "During the visit, we discussed the importance of partnership and integrating nature into the earliest stages of the planning process. This ensures that environmental gains are a defining feature of the development and part of the community from the very start.",
+                "tag": "p"
+            },
+            {
+                "content": "Celebrating the opening of St Catherine's Wood",
+                "tag": "p"
+            },
+            {
+                "content": "A key highlight of the visit was St Catherine's Wood, the first completed phase of the City River Park vision, which opened to the public in July 2026.",
+                "tag": "p"
+            },
+            {
+                "content": "Created on previously underused land, the woodland introduces significant new tree planting and habitat opportunities and made accessible and attractive to communities through safe pathways and lighting. The park forms the heart of the new Red Bank neighbourhood and offers an attractive space for residents to spend time outdoors. The project demonstrates how investment in green infrastructure can deliver immediate benefits for communities whilst also contributing to longer-term environmental outcomes.",
+                "tag": "p"
+            },
+            {
+                "content": "Wild Urbanism",
+                "tag": "p"
+            },
+            {
+                "content": "The visit also provided an opportunity to discuss the emerging Wild Urbanism approach being developed for the initial Red Bank neighbourhood phase.",
+                "tag": "p"
+            },
+            {
+                "content": "The ambition is to create a neighbourhood where biodiversity is visible and accessible in everyday life. This is done by using climate resilient planting, street trees and rooftop gardens woven into the fabric of the development. The approach aims to support nature recovery, strengthen ecological connectivity and create distinctive places that encourage people to engage with nature as part of their daily routines.",
+                "tag": "p"
+            },
+            {
+                "content": "As cities continue to grow, approaches such as Wild Urbanism offer valuable insights into how development and nature recovery can work together.",
+                "tag": "p"
+            },
+            {
+                "content": "Working with communities",
+                "tag": "p"
+            },
+            {
+                "content": "Our visit also focused on the importance of community involvement in shaping the future of Victoria North.",
+                "tag": "p"
+            },
+            {
+                "content": "The regeneration programme is being delivered through ongoing engagement with local residents, community organisations and stakeholders, helping ensure their priorities and aspirations are reflected in delivery.",
+                "tag": "p"
+            },
+            {
+                "content": "By involving local people throughout the design and delivery process, Victoria North aims to create places that are not only environmentally sustainable but also socially meaningful and well-used by the communities they serve.",
+                "tag": "p"
+            },
+            {
+                "content": "The challenges facing our towns and cities are significant, but projects like Victoria North show that, with the right partnerships and long-term commitment, nature can be central to creating better places for people to live, work and enjoy, when planned from the outset.",
+                "tag": "p"
+            },
+            {
+                "content": "Delivering nature recovery for Manchester - Delivering Greater Manchester\u2019s Local Nature Recovery Strategy",
+                "tag": "p"
+            },
+            {
+                "content": "The visit highlighted the shared ambition between Natural England and partners to make urban areas greener and more nature-rich, ensuring growth and nature go hand in hand.",
+                "tag": "p"
+            },
+            {
+                "content": "As we move to the delivery phase for the Greater Manchester Local Nature Recovery Strategy, this work captures how the priorities of \u2018nature regeneration\u2019 and \u2018more biodiverse waterways\u2019 are being delivered.",
+                "tag": "p"
+            },
+            {
+                "content": "Manchester City Council shows ambition to create high-quality spaces such as parks, woodlands and river walkways through wider partnership working. This will deliver a city-wide Green Infrastructure Strategy, incorporating high environmental standards in their emerging Local Plan. The wider policy framework will help ensure nature has a role in delivering a thriving, resilient and inclusive place, as Victoria North develops.",
+                "tag": "p"
+            },
+            {
+                "content": "We look forward to working with partners in Manchester to deliver on the vision and showcase how large-scale regeneration can support nature recovery.",
+                "tag": "p"
+            },
+            {
+                "content": "Victoria North is being delivered through a partnership between Manchester City Council and Far East Consortium (FEC), with environmental enhancement and community participation playing a central role in the programme's long-term vision for North Manchester.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://naturalengland.blog.gov.uk/2026/12/16/guest-blog-regenerating-manchester-thriving-nature-climate-resilience-and-healthier-communities/",
+        "blog": "Natural England",
+        "blog_link": "https://naturalengland.blog.gov.uk",
+        "description": "By Matt Doran, Strategy & Coordination Lead at Manchester City Council Tom Fenton, Strategic Partnerships Director at Far East Consortium Sally Maguire, Senior Officer for Sustainable Development at Natural England Natural England Chair Tony Juniper and colleagues from across the \u2026"
+    },
+    {
+        "title": "How the Environment Agency regulates oil refineries in England",
+        "authors": [
+            "Environment Agency"
+        ],
+        "posted_on": "2026-12-16T11:56:00",
+        "categories": [
+            "Regulated industry"
+        ],
+        "content": [
+            {
+                "content": "Oil refineries are among the most complex industrial sites in England. They handle large volumes of hazardous materials, use significant amounts of energy and water, and operate around the clock to supply fuels and products that support transport, manufacturing and everyday life.",
+                "tag": "p"
+            },
+            {
+                "content": "Because of the potential environmental risks, they are also among the most heavily regulated facilities in the country.",
+                "tag": "p"
+            },
+            {
+                "content": "Why refineries matter",
+                "tag": "p"
+            },
+            {
+                "content": "There are now four large-scale oil refineries operating in Great Britain: Fawley in Hampshire, Pembroke in Wales, Stanlow in Cheshire and Humber in North Lincolnshire.",
+                "tag": "p"
+            },
+            {
+                "content": "The government's recent call for evidence on the future of the downstream oil sector described the sector as critical national infrastructure, highlighting its role in supporting energy resilience, jobs and industrial supply chains. In the last 18 months, refining operations have ceased at Grangemouth and Prax Lindsey, increasing attention on the future of the sector.",
+                "tag": "p"
+            },
+            {
+                "content": "The Environment Agency's role is not to decide how many refineries the UK needs. That is a matter for government and industry. Our role is to ensure that sites operating in England comply with environmental law and protect people and the environment.",
+                "tag": "p"
+            },
+            {
+                "content": "Every refinery needs an environmental permit",
+                "tag": "p"
+            },
+            {
+                "content": "Oil refineries are regulated as installations under the Environmental Permitting Regulations. Operators cannot run these facilities without an environmental permit.",
+                "tag": "p"
+            },
+            {
+                "content": "Permits contain legally binding conditions covering emissions to air, water and land, waste management, monitoring requirements and accident prevention. Operators must also have a written environmental management system in place and ensure sites are managed by competent staff. More information is available here: How you'll be regulated: environmental permits - GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "A key requirement is the use of Best Available Techniques (BAT). These are the most effective techniques for preventing or reducing pollution that are both technically and economically viable for the sector.",
+                "tag": "p"
+            },
+            {
+                "content": "For refineries, this includes measures such as:",
+                "tag": "p"
+            },
+            {
+                "content": "Where an operator proposes an alternative approach, it must demonstrate that it achieves an equivalent level of environmental protection.",
+                "tag": "p"
+            },
+            {
+                "content": "Why refineries receive close regulatory oversight",
+                "tag": "p"
+            },
+            {
+                "content": "Refineries have a wide range of potential environmental impacts. Industrial processes such as boilers, heaters and catalytic cracking units can produce emissions including nitrogen oxides, sulphur dioxide and particulate matter.",
+                "tag": "p"
+            },
+            {
+                "content": "They are also energy-intensive sites. Environmental permits therefore include requirements on energy efficiency and, where relevant, reporting under wider climate and emissions schemes.",
+                "tag": "p"
+            },
+            {
+                "content": "Other important regulatory considerations include water use, wastewater treatment, waste management, noise, odour, protection of soil and groundwater, and the management of flaring and emergency events.",
+                "tag": "p"
+            },
+            {
+                "content": "Operators are expected to identify and manage environmental risks before they cause harm. This includes preparing for incidents, extreme weather, equipment failures and other foreseeable risks.",
+                "tag": "p"
+            },
+            {
+                "content": "How does the Environment Agency inspect oil refineries?",
+                "tag": "p"
+            },
+            {
+                "content": "The Environment Agency routinely assesses and inspects permitted sites. Inspections are often unannounced and may also follow incidents, complaints or emerging concerns.",
+                "tag": "p"
+            },
+            {
+                "content": "During inspections, officers review operations, inspect equipment, examine records and speak to site staff. We also carry out more detailed audits of specific aspects of site management and environmental performance.",
+                "tag": "p"
+            },
+            {
+                "content": "Following inspections, assessments or incidents, we issue Compliance Assessment Reports setting out any permit breaches and the actions required to address them. These reports are published on the public register, helping ensure transparency and accountability.",
+                "tag": "p"
+            },
+            {
+                "content": "Permits are also reviewed periodically to ensure they continue to reflect current environmental standards and best available techniques.",
+                "tag": "p"
+            },
+            {
+                "content": "What happens if an oil refinery does not comply with its permit?",
+                "tag": "p"
+            },
+            {
+                "content": "When operators fail to comply with permit conditions, we act in line with our Enforcement and Sanctions Policy.",
+                "tag": "p"
+            },
+            {
+                "content": "Depending on the circumstances, this can include advice and guidance, enforcement notices requiring improvements, suspension notices preventing activities from continuing, permit revocation or prosecution.",
+                "tag": "p"
+            },
+            {
+                "content": "Where serious pollution occurs, we can also take action to prevent or limit environmental harm and recover costs from the operator.",
+                "tag": "p"
+            },
+            {
+                "content": "Recent enforcement action demonstrates how these powers are used in practice. In November 2026, Essar Oil (UK) Limited, operator of the Stanlow refinery, was ordered to pay \u00a3873,473 after pleading guilty to 12 offences following an Environment Agency investigation.",
+                "tag": "p"
+            },
+            {
+                "content": "The court heard that the company exceeded permit limits for wastewater discharges at least 489 times between 2018 and 2020. Separate incidents in 2019 also resulted in chemicals and trade effluent entering watercourses.",
+                "tag": "p"
+            },
+            {
+                "content": "Supporting the energy transition",
+                "tag": "p"
+            },
+            {
+                "content": "Alongside regulating existing activities, the Environment Agency is working with industry and government to support the development of lower-carbon technologies.",
+                "tag": "p"
+            },
+            {
+                "content": "This includes guidance and regulatory approaches for hydrogen production, carbon capture and storage and carbon dioxide capture technologies, helping ensure environmental protections keep pace with changes across the energy sector.",
+                "tag": "p"
+            },
+            {
+                "content": "As the energy system evolves, our role remains the same: protecting people and the environment while enabling sustainable industry to operate within the law.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://environmentagency.blog.gov.uk/2026/12/16/how-the-environment-agency-regulates-oil-refineries-in-england/",
+        "blog": "Environment Agency: For homes and habitats.",
+        "blog_link": "https://environmentagency.blog.gov.uk",
+        "description": "Oil refineries are among the most complex industrial sites in England. They handle large volumes of hazardous materials, use significant amounts of energy and water, and operate around the clock to supply fuels and products that support transport, manufacturing and \u2026"
+    },
+    {
+        "title": "Occupational Maps: making it easier to see where skills can take you, by Jane Pierce",
+        "authors": [
+            "Skills England Communications"
+        ],
+        "posted_on": "2026-12-16T10:42:10",
+        "categories": [
+            "occupational maps",
+            "skills",
+            "skills england tools",
+            "upskilling"
+        ],
+        "content": [
+            {
+                "content": "It is not always clear how to enter a particular career, which qualifications or training are needed, or what opportunities exist for future progression.",
+                "tag": "p"
+            },
+            {
+                "content": "There is a wealth of information available across the skills and careers system, but people do not always know where to start or how different occupations, skills, qualifications and training routes fit together.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "That is where the Occupational Maps can help.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "We have been working with users and stakeholders to improve the Occupational Maps and make them easier to understand, navigate and use.",
+                "tag": "p"
+            },
+            {
+                "content": "These improvements have been shaped by extensive user research and findings from Skills for Work, responding to the need for clearer career pathways, stronger connections between occupations and skills, and information that better meets different audiences' needs.",
+                "tag": "p"
+            },
+            {
+                "content": "Importantly, this work also supports wider government ambitions to strengthen technical education pathways and create clearer routes into employment. By bringing academic and technical routes together, the Career Maps complement the Prime Minister's ambition to expand technical pathways for young people. They also provide a foundation for future work to better connect career progression with local skills priorities, helping people understand how their skills and training options could relate to opportunities in their area.",
+                "tag": "p"
+            },
+            {
+                "content": "A new look for the Occupational Maps",
+                "tag": "h2"
+            },
+            {
+                "content": "Alongside the new Career Maps, we have refreshed the Occupational Maps website to make it easier to navigate, understand and use.",
+                "tag": "p"
+            },
+            {
+                "content": "In response to user feedback, the refresh includes a new homepage, updated route pages and clearer explanations of how the service can help.",
+                "tag": "p"
+            },
+            {
+                "content": "We have also introduced Information Hubs, providing different audiences with a clearer starting point to find relevant guidance and trusted resources.",
+                "tag": "p"
+            },
+            {
+                "content": "What are the Occupational Maps",
+                "tag": "h2"
+            },
+            {
+                "content": "Skills England\u2019s Occupational Maps bring together information about occupations and job roles across England and show how they connect to apprenticeships, technical qualifications, skills and progression opportunities.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "They help people explore occupations and understand the different routes that can support entry and progression. They can also support a wide range of people and organisations across the skills system, when thinking about careers, skills and workforce needs, including:\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "The Occupational Maps have already supported approximately 493,000 users since launch in June 2023, giving us a strong foundation to build on.\u202f\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "Shaped by the people who use the skills system",
+                "tag": "h2"
+            },
+            {
+                "content": "Our improvements have been informed by extensive research, including 494 survey responses and 15 in-depth interviews.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "We have continued to listen to feedback from subject matter experts, industry contacts and careers professionals as the new features have developed.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "This evidence-led approach is about making the wealth of information already available through the Occupational Maps easier to understand, better connected and more useful to those who need it.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "What you told us",
+                "tag": "h2"
+            },
+            {
+                "content": "Our research has shown opportunities to increase awareness and improve the experience for users. People told us they wanted stronger connections between occupations, skills and qualifications, clearer career pathways and progression routes, and information tailored to the needs of different audiences.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "One of the strongest messages from our research was the importance of progression.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "People wanted a clearer picture of their routes into an occupation and where their skills and experience could take them next. Our research also reinforced that careers are not always linear. There can be different pathways into an occupation and opportunities to move between related roles as skills and experience develop.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "What we did to address your feedback",
+                "tag": "h2"
+            },
+            {
+                "content": "We have developed 20 new Career Maps covering 10 priority occupations, helping people explore different routes into careers and potential opportunities for progression.",
+                "tag": "p"
+            },
+            {
+                "content": "The maps do not prescribe a single career journey. Instead, they illustrate different possibilities, recognising that people's careers, experiences and circumstances will differ.",
+                "tag": "p"
+            },
+            {
+                "content": "For each occupation, there are two complementary maps. Together, they help answer two simple questions: How could I get into this career, and where could it take me next?",
+                "tag": "p"
+            },
+            {
+                "content": "Routes to a Career Maps",
+                "tag": "h3"
+            },
+            {
+                "content": "Routes to a Career Maps show different academic and technical routes into an occupation, bringing together qualifications, apprenticeships, training and other opportunities.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "Skills Progression Maps\u202f",
+                "tag": "h3"
+            },
+            {
+                "content": "Skills Progression Maps start with the skills associated with an occupation and show how those skills can connect to other roles, helping people explore where their skills could take them.\u202f\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "Explore the Career Maps.",
+                "tag": "p"
+            },
+            {
+                "content": "A clearer starting point for different audiences",
+                "tag": "h3"
+            },
+            {
+                "content": "People come to the Occupational Maps for different reasons.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "An employer thinking about their workforce will have different needs from someone exploring their first career, while a careers professional supporting someone to make a decision may need something different again.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "That has led us to develop our first information hubs for:\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "These hubs provide a clear starting point for different users, bringing together useful guidance, explanations and signposting to trusted resources.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "Rather than recreating services that already exist, they help people navigate the wider skills and careers landscape and find information most relevant to them.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "Further hubs will be developed for other audiences as we continue to build the service.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "Explore the Information hubs.",
+                "tag": "p"
+            },
+            {
+                "content": "How to use the maps",
+                "tag": "h2"
+            },
+            {
+                "content": "You can use Occupational Maps to not only explore different job roles, but also discover the possibilities around them.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "Whether you're considering your next career move, supporting someone else's choices or thinking about the skills your organisation needs, the Occupational Maps can help you:\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "The new progression maps, information hubs and refreshed website are all designed to make it easier to understand occupations, skills and routes through technical education.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "Our work does not stop here. We will continue to learn from people using the Occupational Maps, using their feedback to understand what works well and where we can make the service even better.\u202f\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "Explore the Occupational Maps and discover where skills could take you.",
+                "tag": "p"
+            },
+            {
+                "content": "Jane Pierce",
+                "tag": "p"
+            },
+            {
+                "content": "Skills England deputy director for reform and development",
+                "tag": "p"
+            }
+        ],
+        "link": "https://skillsengland.blog.gov.uk/2026/12/16/occupational-maps-making-it-easier-to-see-where-skills-can-take-you-by-jane-pierce/",
+        "blog": "Skills England",
+        "blog_link": "https://skillsengland.blog.gov.uk",
+        "description": "It is not always clear how to enter a particular career, which qualifications or training are needed, or what opportunities exist for future progression. There is a wealth of information available across the skills and careers system, but people do \u2026"
+    },
+    {
         "title": "Closing the gender equality and social inclusion (GESI) gap in shark and ray management in Indonesia",
         "authors": [
             "Paula Schiefer"
