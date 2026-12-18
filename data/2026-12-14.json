@@ -1,5 +1,995 @@
 [
     {
+        "title": "Understanding the needs of people affected by someone else's gambling",
+        "authors": [
+            "Yashasri Sadagopan"
+        ],
+        "posted_on": "2026-12-17T16:41:32",
+        "categories": [
+            "Alpha",
+            "Discovery",
+            "Gambling harms",
+            "User research"
+        ],
+        "content": [
+            {
+                "content": "In our previous blog, Exploring how digital services can prevent gambling harms, we shared how a\u00a0multidisciplinary team at the\u00a0Department of Health and Social Care (DHSC) is exploring the role digital services can play in preventing and reducing gambling harms.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Our initial discovery research focused on understanding the experiences and needs of people who gamble, particularly those experiencing low to moderate levels of harm.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "But gambling harms do not only affect the person who gambles. They can also have significant impact on partners, children, parents, siblings, friends and others around them, sometimes referred to as \u201caffected others\u201d. \u00a0Evidence suggests that for every person who gambles there are likely 6 affected others.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We wanted to better understand these experiences and what they mean for the digital services we're developing.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What we did\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Between October and early December, we carried out a focused piece of research with people affected by someone else's gambling.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We combined academic and existing research with interviews with five organisations working in gambling support, healthcare, public health and community services.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We also spoke directly with three people who had experienced gambling harms through a family member: a wife, a daughter and a sister.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Our research explored:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Although our participant sample was small, combining their perspectives with existing research and insights from support organisations helped us identify important themes to explore further during Alpha.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Gambling harms extend beyond the person gambling\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "One of the biggest\u00a0findings was how interconnected gambling harms can be.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "People may experience stress, isolation and uncertainty while also taking on additional responsibilities\u00a0either on behalf of a person who gambles, or to mitigate some of the harms experienced.\u00a0Financial difficulties can affect housing security, family relationships and emotional wellbeing.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "In our interviews, we heard how deeply involved family members can become in managing the consequences of someone else's gambling. Some took on responsibility for managing household finances and taking over complete financial control, monitoring spending and setting budgets, alongside trying to maintain relationships and support recovery. \u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "One participant described the emotional weight of these responsibilities:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Our research also highlighted how experiences differ depending on someone's relationship with the person gambling.\u00a0For example, a partner managing shared household finances may face different challenges from a sibling trying to support a brother or sister.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We also heard from support organisations about more serious experiences, including financial manipulation, coercive control and domestic abuse.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "These findings reinforce the importance of recognising friends and family as people who may need support in their own right, rather than only as people helping someone who gambles.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Finding the right support is not straightforward\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "We found that people often begin by searching online, particularly when they do not know where else to turn.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Their initial focus is frequently on understanding or helping the person who\u00a0gambles, rather than recognising their own need for support.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "As circumstances develop, their information needs can quickly become more practical, including managing debts, protecting finances and understanding what to do next.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "People may piece together information from search engines, charities, peer-support groups, forums and personal recommendations.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "While some participants valued peer support and connecting with others who had similar experiences, one of our participants found the repeated exposure to distressing stories difficult for their wellbeing.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Support organisations also told us that people affected by somebody else's\u00a0gambling may first seek help through food banks, housing and debt advice services, community organisations or their GP, without necessarily identifying gambling as the underlying issue.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "People need practical guidance, not just information\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Another important finding was the difficulty of talking to someone about their gambling.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Participants described trying different approaches, including conversations, letters, emails and sharing information, sometimes without getting the response they hoped for.\u00a0The effectiveness of these conversations is\u00a0shaped by trust, family relationships, emotional responses and whether the person gambling is receptive to advice.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "No single approach that works for everyone, and friends and family cannot control another person's decisions.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "One participant described what could have helped:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "People need practical, realistic guidance that helps them understand their options, navigate difficult conversations, establish boundaries and look after their own wellbeing. It also needs to acknowledge that people may not be ready or able to take a particular step.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "How we communicate matters\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "We also explored how language, tone and content influence people's experiences of seeking help.\u00a0Participants reviewed existing websites offering information for friends and family and shared their reactions to different terminology.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We explored the terms\u00a0affected others, friends and family of people who gamble which are\u00a0commonly used within gambling support services.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "They valued content that accurately reflected the difficulties of living with gambling harms, acknowledged their experiences and offered realistic guidance.\u00a0However, they also wanted tone of voice to be approachable and information to be practical, concise and easy to navigate.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "This is an important consideration as we develop digital content.\u00a0The language we use should help people recognise themselves, understand their experiences and feel comfortable exploring support, without introducing unnecessary confusion or judgement.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What this means for our digital services\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Our findings suggest several areas to explore as we move into the next phase of development.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We need to consider how digital services can:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "These are opportunities to explore, rather than solutions we have already decided to build.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What happens next?\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "We have now completed our discovery research and are preparing to move into alpha in January 2027. \u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "During alpha, we will explore and test different approaches to meeting the user needs identified through our research.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Two areas of focus will be:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The insights from our research with friends and family will contribute to this work alongside our wider discovery findings.\u00a0",
+                "tag": "p"
+            }
+        ],
+        "link": "https://digitalhealth.blog.gov.uk/2026/12/17/understanding-the-needs-of-people-affected-by-someone-elses-gambling/",
+        "blog": "Digital health and social care",
+        "blog_link": "https://digitalhealth.blog.gov.uk",
+        "description": "A team from the Department of Health and Social Care is researching how people's gambling affects those close to them. This will help us design better services for preventing gambling harms."
+    },
+    {
+        "title": "AI and Pensions Administration \u2013 The Changing World",
+        "authors": [
+            "Erin Slade - Pensions Technician"
+        ],
+        "posted_on": "2026-12-17T14:38:50",
+        "categories": [
+            "Artificial Intelligence (AI)",
+            "Pensions",
+            "Pensions administration"
+        ],
+        "content": [
+            {
+                "content": "AI is becoming an increasingly prominent part of everyday life. ",
+                "tag": "p"
+            },
+            {
+                "content": "Pension schemes have the opportunity to use this technology to enhance the efficiency and effectiveness of pensions administration, potentially improving experiences for scheme members. ",
+                "tag": "p"
+            },
+            {
+                "content": "For large schemes in particular, AI could support operational efficiencies in complex environments. ",
+                "tag": "p"
+            },
+            {
+                "content": "The greatest benefits may not initially be member-facing. Some schemes may find the strongest early returns come from supporting administrators and improving internal processes behind the scenes.",
+                "tag": "p"
+            },
+            {
+                "content": "How could AI support administration?",
+                "tag": "h2"
+            },
+            {
+                "content": "AI applications in pensions range from analysing data patterns to generating written content and automating routine tasks. These possibilities can understandably be daunting for schemes starting their AI journey. ",
+                "tag": "p"
+            },
+            {
+                "content": "The UK government\u2019s AI Playbook encourages organisations to begin with clearly defined problems and desired outcomes rather than the technology itself. A clear objective helps schemes assess where AI could be effective, and where it should be avoided. ",
+                "tag": "p"
+            },
+            {
+                "content": "As a first step, identify what the scheme is trying to achieve: improving member experience, operational efficiency or management information for decision makers. ",
+                "tag": "p"
+            },
+            {
+                "content": "Administrators deal with high volumes of member queries and calculations. Streamlining query handling and case management may be a useful starting point. For example, AI could help to:",
+                "tag": "p"
+            },
+            {
+                "content": "There is no one-size-fits-all approach: schemes should assess use cases against their specific needs before implementation.",
+                "tag": "p"
+            },
+            {
+                "content": "Governance, risk and regulatory considerations",
+                "tag": "h2"
+            },
+            {
+                "content": "AI also brings risks. Schemes must consider data security, cyber threats, bias and inaccurate outputs. Without sufficient oversight, these could lead to incorrect calculations or member communications. Historical errors or inconsistencies in training data could also be reproduced, potentially disadvantaging some members. ",
+                "tag": "p"
+            },
+            {
+                "content": "Schemes and administrators should not become overly reliant on AI-generated outputs. AI can identify patterns, summarise information or highlight issues, but should not replace professional judgement. Outputs affecting individual cases need appropriate checks. ",
+                "tag": "p"
+            },
+            {
+                "content": "Trustees and scheme managers need proportionate governance arrangements, with clear accountability, testing before implementation and ongoing monitoring and review. ",
+                "tag": "p"
+            },
+            {
+                "content": "The Pensions Regulator (TPR) published an AI Plan in May 2026 and further guidance in October 2026. It recognises AI\u2019s potential but emphasises that accountability remains with trustees and scheme managers. They should understand where AI is used, challenge providers and ensure appropriate controls are in place.",
+                "tag": "p"
+            },
+            {
+                "content": "The common denominator in successful implementation is data quality.",
+                "tag": "h2"
+            },
+            {
+                "content": "Accurate, complete and well-maintained data is fundamental to reliable AI outputs.",
+                "tag": "h3"
+            },
+            {
+                "content": "AI analyses information it receives. Where data is well maintained, it can identify trends and support automation. If underlying data is incomplete, inaccurate or outdated, errors and misleading outputs become more likely, limiting potential benefits. ",
+                "tag": "p"
+            },
+            {
+                "content": "Data audits and cleansing projects are therefore important preparatory steps. These can identify gaps and inconsistencies in member records. Preparations for the Pensions Dashboards Programme have already prompted many schemes to improve their data. ",
+                "tag": "p"
+            },
+            {
+                "content": "Better data can reduce administrator workload and improve member experience, even before AI is considered. ",
+                "tag": "p"
+            },
+            {
+                "content": "AI has the potential to transform pensions administration, as earlier technologies transformed record-keeping and member communications.",
+                "tag": "p"
+            },
+            {
+                "content": "Successful adoption will not be driven by technology alone.",
+                "tag": "h2"
+            },
+            {
+                "content": "Schemes need clear objectives, good data and strong governance to realise benefits while managing risks.",
+                "tag": "h3"
+            },
+            {
+                "content": "A data quality review, followed by a targeted improvement plan where needed, is a practical first step. ",
+                "tag": "p"
+            },
+            {
+                "content": "The schemes that benefit most may not be those that adopt AI fastest, but those that adopt it most responsibly. ",
+                "tag": "p"
+            },
+            {
+                "content": "GAD supports public service pension schemes with administration, data and governance challenges. ",
+                "tag": "p"
+            },
+            {
+                "content": "We can help scheme managers and administrators assess their needs and identify practical improvements. To discuss how we could support your scheme, contact Erin.Slade@gad.gov.uk or Isla.Coates@gad.gov.uk.",
+                "tag": "p"
+            },
+            {
+                "content": "Disclaimer",
+                "tag": "h4"
+            },
+            {
+                "content": "The views expressed are the author\u2019s own and the opinions in this blog post are not intended to provide specific advice. For our full disclaimer, please see the About this blog page. ",
+                "tag": "p"
+            }
+        ],
+        "link": "https://actuaries.blog.gov.uk/2026/12/17/ai-and-pensions-administration-the-changing-world/",
+        "blog": "Actuaries in government",
+        "blog_link": "https://actuaries.blog.gov.uk",
+        "description": "AI offers opportunities to improve pensions administration and member outcomes. We explore where it could add value, the risks schemes need to manage and why good-quality data matters."
+    },
+    {
+        "title": "Restoring the processes that help nature thrive",
+        "authors": [
+            "Professor Sallie Bailey FICFOR, FBES"
+        ],
+        "posted_on": "2026-12-17T12:46:01",
+        "categories": [
+            "Landscapes",
+            "Nature",
+            "Nature Recovery",
+            "Science and evidence",
+            "Wildlife"
+        ],
+        "content": [
+            {
+                "content": "By Professor Sallie Bailey, Chief Scientist, Natural England.",
+                "tag": "p"
+            },
+            {
+                "content": "Following the publication of a new article in Conservation Letters, co-authored with Natural England Board members Lynn Dicks and Clare Fitzsimmons, and subsequent presentation at the British Ecological Society Annual Meeting this week, Natural England Chief Scientist Sallie Bailey explains why lasting nature recovery requires us to protect species and habitats while restoring the natural processes that sustain whole ecosystems.",
+                "tag": "p"
+            },
+            {
+                "content": "Science increasingly shows that protecting nature\u2019s individual parts will not be enough unless we also restore the processes that connect and sustain them. Nature is our essential national infrastructure, underpinning our growth, health and security. ",
+                "tag": "p"
+            },
+            {
+                "content": "Our strategy published a year ago reaffirms Natural England\u2019s purpose to ensure that the natural environment is conserved, enhanced and managed for the benefit of present and future generations. It also marks an important evolution in how we pursue that purpose. Alongside targeted action for threatened species and habitats, we are placing greater emphasis on recovering nature across whole landscapes and seascapes.",
+                "tag": "p"
+            },
+            {
+                "content": "We need a deeper understanding of how to recover nature",
+                "tag": "p"
+            },
+            {
+                "content": "Fundamental to this significant shift in approach has been a better scientific understanding of ecosystems. Nature does not operate as a collection of separate sites and species. An ecosystem is a community of living things interacting with each other and their surroundings. Its health depends on processes such as pollination, decomposition, species movement and the cycling of water, carbon and nutrients.",
+                "tag": "p"
+            },
+            {
+                "content": "These processes can be easy to overlook, but they are what enable nature to function. They sustain clean air and water, food production and flood regulation. When pollution, habitat fragmentation, over-exploitation of resources or climate change disrupt them, both nature and people become more vulnerable.",
+                "tag": "p"
+            },
+            {
+                "content": "This is why lasting nature recovery requires us to look beyond individual interventions. We must continue protecting important species and sites, while also restoring the processes that underpin and connect them across whole landscapes and seascapes.",
+                "tag": "p"
+            },
+            {
+                "content": "Putting science \u00a0into practice",
+                "tag": "p"
+            },
+            {
+                "content": "The 2010 Lawton Review called for natural habitats to become \u2018bigger, better and more joined up\u2019. Since then, our ambitions for nature recovery have increasingly moved beyond the boundaries of individual sites. Our process-based conservation approach builds on that principle, supporting evolution, species movement and interactions, and the natural cycling of water, carbon and nutrients across larger areas. Just as importantly, it brings together the people who live in, work in and care for those places. Restoring ecological processes at this scale cannot be achieved by any one organisation or landowner acting alone.",
+                "tag": "p"
+            },
+            {
+                "content": "Through the voluntary, Government-funded Landscape Recovery scheme, farmers, land managers and other partners are delivering long-term nature recovery across large areas. These partnerships are rooted in places where there are significant opportunities to help natural processes function again. In West Cumbria, for example, the \u2018Upper Duddon\u2019 project is restoring a mosaic of natural habitats, such as temperate rainforest and blanket bogs, across 2,800 ha of uplands. By working with the natural movement and storage of water across the landscape, the project is helping to improve water quality and regulate flooding.",
+                "tag": "p"
+            },
+            {
+                "content": "Wildlife does not recognise artificial boundaries applied by society. A shift in our Protected Site Strategies provides an opportunity to tackle pressures across groups of protected sites rather than treating each site in isolation. In Sussex, Natural England is working with landowners across approximately 450 square kilometres to manage deer populations and enable ancient woodland to regenerate. Coordinated action should be more effective than site-by-site management, which can simply displace deer into neighbouring areas. The partnership is also exploring how a stronger venison market could support the long-term management needed.",
+                "tag": "p"
+            },
+            {
+                "content": "Building on what works",
+                "tag": "p"
+            },
+            {
+                "content": "None of this means turning away from the conservation measures that have protected rare species and habitats from extinction. Those protections remain essential and will continue to be at the heart of our work. Process-based conservation builds on that foundation. It asks us to consider not only the individual species or habitat in front of us, but also the wider system on which it depends. Inevitably, that will sometimes involve difficult choices and trade-offs. What works in one place may not work in another, so decisions must be grounded in local evidence and shaped with the people whose lives and livelihoods are connected to the landscape or seascape.",
+                "tag": "p"
+            },
+            {
+                "content": "For me, this is both the challenge and the promise of the approach. By protecting nature\u2019s constituent parts while restoring the processes that connect them, we can tackle the underlying causes of decline and give whole ecosystems a better chance to recover and adapt.",
+                "tag": "p"
+            },
+            {
+                "content": "That is how we can create healthier, more resilient places in which both nature and people can thrive.",
+                "tag": "p"
+            },
+            {
+                "content": "Read the full paper online, and the Chief Scientist Report for 2026.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://naturalengland.blog.gov.uk/2026/12/17/restoring-the-processes-that-help-nature-thrive/",
+        "blog": "Natural England",
+        "blog_link": "https://naturalengland.blog.gov.uk",
+        "description": "Following the publication of a new article in Conservation Letters, and subsequent presentation at the British Ecological Society Winter Meeting this week, Natural England Chief Scientist Sallie Bailey explains why lasting nature recovery requires us to protect species and habitats while restoring the natural processes that sustain whole ecosystems."
+    },
+    {
+        "title": "Developing a renewed area SEND inspection framework",
+        "authors": [
+            "Adam Sproston, HMI and Programme Director, Area SEND"
+        ],
+        "posted_on": "2026-12-17T10:05:00",
+        "categories": [
+            "Area SEND"
+        ],
+        "content": [
+            {
+                "content": "It's 10 years since Ofsted and the Care Quality Commission (CQC) began inspecting how well local area partnerships support children and young people with special educational needs and/or disabilities (SEND).",
+                "tag": "p"
+            },
+            {
+                "content": "A decade on, we are beginning work to develop a renewed area SEND inspection framework, ready for the future.\u202fInspections will continue under the current framework while we develop its replacement. In this blog post, we share an update on behalf of both inspectorates and reflect on how these inspections have evolved over time.",
+                "tag": "p"
+            },
+            {
+                "content": "How did local area SEND inspections begin?",
+                "tag": "h2"
+            },
+            {
+                "content": "Local area SEND inspections were established in 2016 as a one-off programme to review how well local authorities and NHS partners were implementing the SEND reforms introduced in the Children and Families Act (2014).",
+                "tag": "p"
+            },
+            {
+                "content": "These inspections were carried out jointly by Ofsted education inspectors and CQC health inspectors. They focused on how well local areas were meeting their responsibilities to children and young people with SEND and their families.",
+                "tag": "p"
+            },
+            {
+                "content": "What are the current area SEND inspection arrangements?",
+                "tag": "h2"
+            },
+            {
+                "content": "In 2023, Ofsted and CQC began inspecting under the current area SEND inspection framework.",
+                "tag": "p"
+            },
+            {
+                "content": "We introduced a continuous cycle of inspections to support accountability and encourage local areas to consistently review and improve the experiences and outcomes of children and young people with SEND. We broadened our inspection teams to include social care inspectors so we could better evaluate multi-agency working and more fully understand the experiences of children and young people with SEND and their families.",
+                "tag": "p"
+            },
+            {
+                "content": "We also introduced monitoring inspections, engagement meetings and thematic visits. These help us to better identify examples of effective practice or weaknesses in the SEND system and drive continuous improvement.",
+                "tag": "p"
+            },
+            {
+                "content": "These changes to our inspections were designed to ensure a greater focus on the experiences and outcomes of children and young people with SEND.",
+                "tag": "p"
+            },
+            {
+                "content": "At the time, some questioned whether we should have waited for SEND reforms to be embedded before updating our framework. We knew that large-scale system reform can take many years. It would not have been right to wait until reforms were implemented, given the challenges that many children and families with SEND were experiencing.",
+                "tag": "p"
+            },
+            {
+                "content": "The framework continues to be a catalyst for improvement at a time of change. For example, our monitoring inspections have found that most of the local areas with widespread and/or systemic failings are taking effective action to address the priority actions that our inspectors identify.",
+                "tag": "p"
+            },
+            {
+                "content": "When will area SEND inspections change?",
+                "tag": "h2"
+            },
+            {
+                "content": "We will not make changes to our area SEND inspections until legislative reforms have been implemented. These are not expected to come into effect until September 2029.",
+                "tag": "p"
+            },
+            {
+                "content": "The government's white paper, \u2018Every Child Achieving and Thriving\u2019, sets out an ambitious vision for reforming education and SEND services in England. We welcome these efforts to reform a SEND system that too often does not provide children and young people with the right support when they need it.",
+                "tag": "p"
+            },
+            {
+                "content": "What would government reforms mean for area SEND inspections?",
+                "tag": "h2"
+            },
+            {
+                "content": "Our ambition is to develop a renewed inspection framework that continues to help improve the lives of children and young people with SEND for years to come while holding local area partnerships to account.",
+                "tag": "p"
+            },
+            {
+                "content": "A renewed area SEND framework will reflect future reforms, while still keeping its focus on the experiences and outcomes of children and young people. We want to build on what we know works well. Our goal is to retain the strengths of our current approach while improving aspects that we know could work better.",
+                "tag": "p"
+            },
+            {
+                "content": "We have heard consistently from families, practitioners and local area leaders about the aspects of the framework they value most, including our focus on the experiences and outcomes of children and young people with SEND.",
+                "tag": "p"
+            },
+            {
+                "content": "That focus on lived experiences will remain at the heart of a renewed framework.",
+                "tag": "p"
+            },
+            {
+                "content": "Our renewed framework must also fit coherently within a shifting national landscape. We will continue to adapt and shape our thinking as more detail about the proposed SEND reforms is confirmed by government.",
+                "tag": "p"
+            },
+            {
+                "content": "Who will Ofsted and CQC work with to develop a renewed framework?",
+                "tag": "h2"
+            },
+            {
+                "content": "Over the coming years, Ofsted and CQC will work with children and young people with SEND, parents and carers, practitioners, sector leaders and other stakeholders.",
+                "tag": "p"
+            },
+            {
+                "content": "We have already started engaging with these groups to understand what is working well in our current inspection framework and what we could improve.",
+                "tag": "p"
+            },
+            {
+                "content": "We want the renewed framework to reflect the realities of children's and young people's lives and the services that support them and their families. We will continue to listen carefully to their experiences and perspectives in lots of ways, including through a formal public consultation, to help us understand what will make the greatest difference to the system.",
+                "tag": "p"
+            },
+            {
+                "content": "Will the current area SEND inspections continue?",
+                "tag": "h2"
+            },
+            {
+                "content": "Yes, area SEND inspections will continue to take place under the current framework until legislative reforms have been implemented. We expect this to happen in September 2029.",
+                "tag": "p"
+            },
+            {
+                "content": "Accountability is arguably more important than ever during periods of change. Area SEND inspections provide an objective evaluation of the impact of a local area partnership\u2019s actions on children's and young people\u2019s experiences and outcomes. Inspections also allow us to understand what is working well across the country and where there are challenges.",
+                "tag": "p"
+            },
+            {
+                "content": "How will the views of children and young people with SEND be taken into account?",
+                "tag": "h2"
+            },
+            {
+                "content": "Through our inspection surveys, we have heard from more than 150,000 children and young people with SEND, parents and carers, practitioners and leaders across education, health and social care. This is not to mention the countless numbers we have spoken to during our inspections.",
+                "tag": "p"
+            },
+            {
+                "content": "These views have contributed to our inspection evidence, helping us report on the things local area partnerships are doing well and where changes need to be made to get better outcomes for children and young people with SEND.",
+                "tag": "p"
+            },
+            {
+                "content": "Our collective knowledge from the area SEND framework has also been used to steer national policy and help inform government of the need for the SEND system to be improved.",
+                "tag": "p"
+            },
+            {
+                "content": "We recognise that local areas are already navigating significant change, and we recognise the challenges that partnerships are facing. However, we believe that continuing to inspect is essential in maintaining accountability and supporting improvement.",
+                "tag": "p"
+            },
+            {
+                "content": "We are committed to working with the sector as the renewed area SEND framework is developed so that, together, we can continue to improve the lives of children and young people with SEND.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://educationinspection.blog.gov.uk/2026/12/17/developing-a-renewed-area-send-inspection-framework/",
+        "blog": "Ofsted: education",
+        "blog_link": "https://educationinspection.blog.gov.uk",
+        "description": "It's 10 years since Ofsted and the Care Quality Commission (CQC) began inspecting how well local area partnerships support children and young people with special educational needs and/or disabilities (SEND). A decade on, we are beginning work to develop a \u2026"
+    },
+    {
+        "title": "Our year inside the courts: the Inside HMCTS round-up",
+        "authors": [
+            "HMCTS Communications"
+        ],
+        "posted_on": "2026-12-17T09:53:30",
+        "categories": [
+            "Podcast"
+        ],
+        "content": [
+            {
+                "content": "Listen to the best of Inside HMCTS from 2026.",
+                "tag": "p"
+            },
+            {
+                "content": "We tell you all you need to know about getting divorced, magistrates busting myths about their volunteer role, and how we support people to use the Welsh language in court. Spend a day in the custody suite at Manchester Magistrates Court, find out how we are opening up opportunities through social mobility, and learn how to spot a scam claiming to come from HMCTS. We finish with a tour of some very old court buildings, from Derby to London and Preston. ",
+                "tag": "p"
+            },
+            {
+                "content": "To hear the full episodes, search \"Inside HMCTS\" on GOV.UK or subscribe wherever you get your podcasts.",
+                "tag": "p"
+            },
+            {
+                "content": "Listen to the latest episode now, available wherever you get your podcasts from!",
+                "tag": "p"
+            },
+            {
+                "content": "Amazon",
+                "tag": "p"
+            },
+            {
+                "content": "Apple",
+                "tag": "p"
+            },
+            {
+                "content": "Buzzsprout",
+                "tag": "p"
+            },
+            {
+                "content": "Spotify",
+                "tag": "p"
+            },
+            {
+                "content": "A transcript of the podcast is also available.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://insidehmcts.blog.gov.uk/2026/12/17/our-year-inside-the-courts-the-inside-hmcts-round-up/",
+        "blog": "Inside HMCTS",
+        "blog_link": "https://insidehmcts.blog.gov.uk",
+        "description": "We tell you all you need to know about getting divorced, magistrates busting myths about their volunteer role, and how we support people to use the Welsh language in court. Spend a day in the custody suite at Manchester Magistrates Court, find out how we are opening up opportunities through social mobility, and learn how \u2026"
+    },
+    {
+        "title": "Supporting safer food, at home and across borders",
+        "authors": [
+            "Professor Susan Jebb, FSA Chair"
+        ],
+        "posted_on": "2026-12-17T09:32:53",
+        "categories": [
+            "Our mission"
+        ],
+        "content": [
+            {
+                "content": "Cymraeg",
+                "tag": "p"
+            },
+            {
+                "content": "We held the final FSA Board meeting of the year last\u00a0week and it was a timely opportunity to discuss the new Sanitary and Phytosanitary (SPS) Agreement between the UK and the European Union. This agreement has significant implications for the future of food safety regulation, and it was useful for the Board to have chance to reflect on the changes it will bring for businesses, the FSA and the wider food system.",
+                "tag": "p"
+            },
+            {
+                "content": "The UK and the EU have some of the safest food systems in the world. The Board were confident that the agreement will uphold this level of food safety and public protection. Closer cooperation with European authorities, including better access to information systems and intelligence, will help the FSA identify and respond more quickly to food incidents and emerging risks. ",
+                "tag": "p"
+            },
+            {
+                "content": "It should also strengthen our ability to work with partners to tackle food crime, an important consideration as the agreement may mean the risks around criminal activity will evolve. The agreement will support the important work of the National Food Crime Unit in protecting the public and legitimate businesses.",
+                "tag": "p"
+            },
+            {
+                "content": "The agreement recognises the strength of the UK's scientific capability and the contribution that UK evidence and expertise can make to future food safety decisions. Although we have no voting rights, the agreement sets out that the UK shall be consulted by the European Commission when developing future rules within scope of the agreement. ",
+                "tag": "p"
+            },
+            {
+                "content": "While these arrangements give the UK the opportunity to provide decision-shaping input into the development of EU measures, Board members reflected that there is work to do with the EU to ensure this process works effectively in practice, and that UK scientific evidence remains an influential part of future risk management discussions.",
+                "tag": "p"
+            },
+            {
+                "content": "We were also updated on the extended transition arrangements which have been agreed for a number of important areas of innovation, including cell-cultivated products (CCP), precision breeding and CBD products. We want to continue to support these emerging businesses which promise to bring greater resilience to our food system. The Board were very pleased to hear that the Department for Business, Innovation, Science and Trade has extended funding for the FSA\u2019s regulatory sandbox on CCP, which also includes precision-fermentation.",
+                "tag": "p"
+            },
+            {
+                "content": "The Board were very conscious of the practical changes businesses will need to prepare for ahead of implementation and the importance of providing clear and timely guidance. Businesses will need to understand what the agreement will mean in practice so they can plan with confidence. ",
+                "tag": "p"
+            },
+            {
+                "content": "We discussed the forthcoming cross-government consultation on the new rules and agreed the elements relating to the FSA\u2019s work. Board members recognised that early access arrangements could provide significant benefits to businesses by helping to smooth the transition to the new regime and allowing earlier access to products already authorised in the EU.",
+                "tag": "p"
+            },
+            {
+                "content": "There is still a great deal of work ahead, both for the FSA and for businesses preparing for these changes. The Board were clear that we should make the most of the transition period and continue to make as much progress as possible on the remaining authorisation caseload. ",
+                "tag": "p"
+            },
+            {
+                "content": "The Board will continue to review implementation as the programme develops and reinforced the need to work with partners across the food system to ensure these changes are delivered in a way that maintains public confidence and our high standards of food safety.",
+                "tag": "p"
+            },
+            {
+                "content": "Gwnaethon ni gynnal cyfarfod olaf Bwrdd yr Asiantaeth Safonau Bwyd (ASB) yr wythnos diwethaf ac roedd yn gyfle amserol i drafod y Cytundeb Iechydol a Ffytoiechydol (SPS) newydd rhwng y DU a\u2019r Undeb Ewropeaidd. Mae goblygiadau sylweddol i ddyfodol rheoleiddio diogelwch bwyd yn perthyn i\u2019r cytundeb hwn, ac roedd hi\u2019n ddefnyddiol i\u2019r Bwrdd achub ar gyfle i fyfyrio ar y newidiadau a fydd yn dod ar ran busnesau, yr ASB a\u2019r system fwyd ehangach o\u2019i herwydd.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae systemau bwyd y DU a\u2019r UE ymhlith y rhai mwyaf diogel yn y byd. Roedd y Bwrdd yn hyderus y bydd y cytundeb yn cynnal yr un lefel o ddiogelwch bwyd a diogelwch i\u2019r cyhoedd. Bydd cydweithio\u2019n agosach ag awdurdodau yn Ewrop, gan gynnwys gwell fynediad at systemau gwybodaeth a chudd-wybodaeth, yn helpu\u2019r ASB i ganfod ac ymateb yn gynt i ddigwyddiadau bwyd a risgiau sy\u2019n dod i\u2019r amlwg. ",
+                "tag": "p"
+            },
+            {
+                "content": "Dylai hyn hefyd gryfhau ein gallu i weithio gyda phartneriaid i fynd i\u2019r afael \u00e2 throseddau bwyd; ystyriaeth bwysig oherwydd efallai y bydd y cytundeb yn golygu bod risgiau ynghylch gweithgarwch troseddol yn esblygu. Bydd y cytundeb yn cefnogi\u2019r gwaith pwysig mae\u2019r Uned Genedlaethol Troseddau Bwyd yn ei wneud i ddiogelu\u2019r cyhoedd a busnesau cyfreithlon.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae\u2019r cytundeb yn cydnabod cryfder galluoedd gwyddonol y DU, yn ogystal \u00e2 sut gall arbenigedd a thystiolaeth gan y DU gyfrannu at benderfyniadau ar ddiogelwch bwyd yn y dyfodol. Er nad oes hawl gennym bleidleisio, mae\u2019r cytundeb yn nodi y bydd y Comisiwn Ewropeaidd yn ceisio cyngor y DU wrth lunio rheolau newydd o fewn cwmpas y cytundeb. ",
+                "tag": "p"
+            },
+            {
+                "content": "Mae\u2019r trefniadau hyn yn rhoi cyfle i\u2019r DU gyfrannu at ddatblygu mesurau\u2019r UE mewn ffordd a allai ddylanwadu ar benderfyniadau. Ar y llaw arall, roedd y Bwrdd yn cydnabod bod gwaith i\u2019w wneud o hyd gyda\u2019r UE i sicrhau bod y broses hon yn gweithio\u2019n effeithiol yn ymarferol, a bod tystiolaeth wyddonol y DU yn parhau i ddylanwadu ar drafodaethau ynghylch rheoli risgiau yn y dyfodol.",
+                "tag": "p"
+            },
+            {
+                "content": "Ar ben hyn, cawson ni\u2019r diweddaraf am gytuno i ymestyn y trefniadau pontio ar gyfer nifer o feysydd arloesi pwysig, gan gynnwys cynhyrchion a wneir drwy feithrin celloedd (CCP), bridio manwl a chynhyrchion CBD. Hoffwn ni barhau i gefnogi\u2019r busnesau hyn sy\u2019n dod i\u2019r amlwg ac sy\u2019n addo gwydnwch gwell i\u2019n system fwyd. Roedd y Bwrdd yn falch o glywed bod yr Adran Busnes, Arloesedd, Gwyddoniaeth a Masnach wedi ymestyn yr arian sydd ar gael ar gyfer blwch tywod rheoleiddiol yr ASB ar gynhyrchion a wneir drwy feithrin celloedd, a fydd hefyd yn cynnwys eplesu manwl.",
+                "tag": "p"
+            },
+            {
+                "content": "Roedd y Bwrdd yn effro i\u2019r newidiadau ymarferol y bydd angen i fusnesau baratoi ar eu cyfer cyn i\u2019r cytundeb newydd gael ei roi ar waith a phwysigrwydd darparu canllawiau clir a phrydlon. Bydd angen i fusnesau ddeall beth mae\u2019r cytundeb yn ei olygu\u2019n ymarferol fel y gallan nhw gynllunio \u00e2 hyder. ",
+                "tag": "p"
+            },
+            {
+                "content": "Trafodon ni\u2019r ymgynghoriad trawslywodraethol sydd ar ddod, sy\u2019n edrych ar y rheolau newydd, a chytunon ni ar yr elfennau sy\u2019n ymwneud \u00e2 gwaith yr ASB. Roedd aelodau\u2019r Bwrdd yn cydnabod y gallai trefnu mynediad cynnar gynnig buddion sylweddol i fusnesau, drwy helpu sicrhau bod trosglwyddo i\u2019r weithdrefn newydd yn digwydd mor ddidrafferth \u00e2 phosib, ac y gallai ganiat\u00e1u mynediad cynnar at gynhyrchion sydd eisoes wedi\u2019u hawdurdodi yn yr UE.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae cryn dipyn o waith yn dal i fod o\u2019n blaenau \u2013 i\u2019r ASB ac i fusnesau \u2013 wrth i ni baratoi ar gyfer y newidiadau hyn. Dywedodd y Bwrdd yn glir y dylen ni fanteisio ar y cyfnod pontio hwn a pharhau i weithio drwy gymaint o\u2019r awdurdodiadau sy\u2019n weddill \u00e2 phosib. ",
+                "tag": "p"
+            },
+            {
+                "content": "Bydd y Bwrdd yn parhau i adolygu\u2019r gwaith gweithredu wrth i\u2019r rhaglen ddatblygu, a phwysleisiodd yr angen i weithio gyda phartneriaid ar draws y system fwyd i sicrhau bod y newidiadau hyn yn cael eu cyflawni gan gynnal hyder y cyhoedd a\u2019n safonau uchel o ran diogelwch bwyd.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://food.blog.gov.uk/2026/12/17/supporting-safer-food-at-home-and-across-borders/",
+        "blog": "Food Standards Agency",
+        "blog_link": "https://food.blog.gov.uk",
+        "description": "Roundup of topics discussed in the last Board meeting of the year, including the new New Sanitary and Phytosanitary (SPS) Agreement."
+    },
+    {
+        "title": "Prevent Programme Factsheet - December 2026",
+        "authors": [
+            "Home Office news team"
+        ],
+        "posted_on": "2026-12-17T09:30:00",
+        "categories": [
+            "Fact sheet"
+        ],
+        "content": [
+            {
+                "content": "What is Prevent?",
+                "tag": "p"
+            },
+            {
+                "content": "The UK has one of the most robust counter-terrorism frameworks\u00a0in the world. Prevent is one of the four pillars of CONTEST, the UK\u2019s counter-terrorism strategy.",
+                "tag": "p"
+            },
+            {
+                "content": "Prevent is an early intervention programme. Channel, which is part of Prevent, aims to support people away from radicalisation before they commit an offence. Channel is a voluntary programme and people must consent to receive this support.",
+                "tag": "p"
+            },
+            {
+                "content": "Prevent is underpinned by the Counter-Terrorism and Security Act 2015 (CTSA), which places a duty on public bodies, including schools, colleges, universities, health, local authorities, police, and prisons to prevent people from being drawn into terrorism. It operates across England, Wales, and Scotland.",
+                "tag": "p"
+            },
+            {
+                "content": "Prevent deals with all forms of terrorism, including Islamist and Extreme Right-Wing ideologies, and emerging threats. As an early intervention programme, Prevent must consider susceptibility to involvement in terrorism, rather than be limited to cases where an ideology has already taken hold. Prevent is constantly evolving to reflect the changing threat and learning lessons from operational delivery to inform most effective management of risk. While Prevent cannot eliminate all risk, we aim to ensure that the Programme is robust, proportionate, and effective in protecting the public.",
+                "tag": "p"
+            },
+            {
+                "content": "Key Themes from the Statistics",
+                "tag": "p"
+            },
+            {
+                "content": "This continues a trend observed in the aftermath of the Southport attack and is likely to reflect an increased awareness of this potential risk. The Home Secretary has established a taskforce to develop a new approach to managing the risk from non-ideological extreme violence (NIEV), and as part of this work, interim guidance was issued in October 2026 to provide practical advice to frontline practitioners on managing these cases through existing arrangements.",
+                "tag": "p"
+            },
+            {
+                "content": "How Prevent Works",
+                "tag": "p"
+            },
+            {
+                "content": "A Prevent referral is a safeguarding referral made to the police when there are concerns that a person may be susceptible to radicalisation or could be at risk of becoming involved in or supporting terrorism.",
+                "tag": "p"
+            },
+            {
+                "content": "A Prevent referral does not lead to a criminal record, it is about safeguarding those that are at risk of radicalisation and protecting the public from harm and operates in the non-criminal space.",
+                "tag": "p"
+            },
+            {
+                "content": "Those who are worried about someone at risk of becoming involved in, or supporting, terrorism, should share their concerns with the police.",
+                "tag": "p"
+            },
+            {
+                "content": "To keep up with the pace of changing technology, the Home Office is testing new approaches to better spot and refer individuals at risk of radicalisation online, and how these insights can be translated into timely, proportionate interventions. This is particularly important considering the rise in children being arrested for terrorism related activity, much of which is carried out online.",
+                "tag": "p"
+            },
+            {
+                "content": "Making a referral",
+                "tag": "p"
+            },
+            {
+                "content": "If concerning behaviours are noticed, professionals should consider whether they indicate the person is at risk of becoming involved in, or supporting, terrorism. Professionals working in sectors covered by the statutory Prevent duty should follow the \u2018notice, check, share\u2019 process to determine if the concern is relevant to Prevent. This includes checking those concerns with the person responsible for safeguarding within their organisation, such as the designated safeguarding lead, and by referring to the Prevent duty training Awareness and Referrals courses.",
+                "tag": "p"
+            },
+            {
+                "content": "If there remains a concern that someone is at risk of becoming involved in, or supporting, terrorism, the concern should be shared by making a referral to the police using the Prevent National Referral Form (NRF). The NRF helps professionals to articulate their concern and includes factors to consider as part of a referral.",
+                "tag": "p"
+            },
+            {
+                "content": "Members of the public who are concerned that someone may be becoming radicalised should visit ACT Early for advice, support and information on making a Prevent referral or call the national police Prevent advice line on 0800 011 3764 to discuss their concerns.",
+                "tag": "p"
+            },
+            {
+                "content": "What happens when a referral is made?",
+                "tag": "p"
+            },
+            {
+                "content": "Once a referral is submitted, it is assessed by specialist police officers using the Prevent Assessment Framework (PAF). The PAF, when completed, provides an overview of a person\u2019s susceptibility to radicalisation, and their risks of committing or supporting terrorism. It is used to underpin the decision on whether the referral should progress to a multi-agency panel, called Channel.\u00a0Referrals deemed not suitable for Prevent may not require any further action, or may be signposted to alternative services for support, such as education or health.",
+                "tag": "p"
+            },
+            {
+                "content": "What is Channel?",
+                "tag": "p"
+            },
+            {
+                "content": "Channel is Prevent\u2019s multi-agency safeguarding programme that provides early support to people who are assessed as being susceptible to radicalisation and at risk of being drawn into terrorism. Channel is voluntary and consent based.",
+                "tag": "p"
+            },
+            {
+                "content": "Channel panels operate across England and Wales. In Scotland, the multi-agency panel is known as Prevent Multi-Agency Panel (PMAP).",
+                "tag": "p"
+            },
+            {
+                "content": "The Channel panel is chaired by the local authority and can include a variety of partners such as the police, children\u2019s services, social services, education professionals and mental health care professionals.",
+                "tag": "p"
+            },
+            {
+                "content": "Referrals progressed to Channel will be considered by the panel, and where appropriate, the panel will decide on a tailored package of support that can be offered to the person.",
+                "tag": "p"
+            },
+            {
+                "content": "In some cases, people who are already known to counter-terrorism partners may still benefit from early intervention support, which remains voluntary and consent based. Any decision to provide Channel support is carefully assessed, risk-managed and agreed with the relevant partners, beforehand.\u00a0 Public safety remains the priority.",
+                "tag": "p"
+            },
+            {
+                "content": "What kind of support is offered via Channel?",
+                "tag": "p"
+            },
+            {
+                "content": "If a Channel intervention is required, a tailored support package will be offered. This could include mentoring, theological guidance, education, and careers assistance to those assessed as being at risk of radicalisation and requiring support.",
+                "tag": "p"
+            },
+            {
+                "content": "Channel is voluntary and people who are referred to Prevent and assessed as at risk of radicalisation must give consent (via a parent or guardian if they are under 18) before they can be given support.",
+                "tag": "p"
+            },
+            {
+                "content": "If a person does not engage with Channel or decides not to continue with the process for any reason, alternative forms of support may be available from the local authority or other providers. Any risks are then carefully managed by the police.",
+                "tag": "p"
+            },
+            {
+                "content": "If there is an escalation of risk, where deemed appropriate, the police may transfer a case from Channel to a Police-Led Partnership (PLP). PLP\u00a0covers the management of individuals that are not suitable for Channel, but which have identified Prevent-relevant issues requiring support or mitigation.\u00a0PLPs\u00a0are led by police but work in partnership with other agencies and employ many of the same type of approaches used within the multiagency processes of Channel.",
+                "tag": "p"
+            },
+            {
+                "content": "Find out more about Prevent:",
+                "tag": "p"
+            },
+            {
+                "content": "Individuals referred to and supported through the Prevent Programme statistics - GOV.UK",
+                "tag": "p"
+            },
+            {
+                "content": "Get help for radicalisation concerns - GOV.UK",
+                "tag": "p"
+            },
+            {
+                "content": "Factsheet: Desistance and Disengagement Programme",
+                "tag": "p"
+            },
+            {
+                "content": "[1] The National Threat Level records the threat to the UK (England, Wales, Scotland and Northern Ireland) from all forms of terrorism, it is set independently by JTAC and is currently at SEVERE meaning an attack is highly likely.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://homeofficemedia.blog.gov.uk/2026/12/17/prevent-programme-factsheet-2026/",
+        "blog": "Home Office in the media",
+        "blog_link": "https://homeofficemedia.blog.gov.uk",
+        "description": "The UK faces an enduring and evolving threat from terrorism. The National Threat Level[1] is SEVERE, which means a terrorist attack is highly likely. Prevent is a critical part of the UK\u2019s Counter-Terrorism Strategy. It is an early intervention programme \u2026"
+    },
+    {
+        "title": "How better information could help government make smarter technology decisions",
+        "authors": [
+            "Ty Shadda, UKGEAR Service Owner, GDS"
+        ],
+        "posted_on": "2026-12-17T08:00:00",
+        "categories": [
+            "Architecture",
+            "Technology"
+        ],
+        "content": [
+            {
+                "content": "When a public sector team has a technology problem, how can it tell whether the problem is specific to its organisation or one that government should address more widely?",
+                "tag": "p"
+            },
+            {
+                "content": "Sometimes a team needs a local fix. Sometimes several teams could use the same guidance, design or product. To make that judgement, we need to understand which services are involved, what they rely on and the constraints teams face.",
+                "tag": "p"
+            },
+            {
+                "content": "Much of that information already exists. A service map shows how a service works. An application register tells us which software an organisation uses. Supplier records may tell us when support ends. At the Government Digital Service (GDS), we\u2019re exploring how to connect these records through the UK Government Enterprise Architecture Repository (UKGEAR). We\u2019re currently in discovery, so our first step is to find out whether linking this information helps teams make better decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "Using data to inform decisions",
+                "tag": "h2"
+            },
+            {
+                "content": "Imagine a council deciding whether to replace an application before its supplier stops supporting it. Knowing when support ends gives the team a deadline. It doesn\u2019t tell them which services would be affected by a delay, what data those services exchange or whether another team already uses a suitable alternative.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019ll start by working with one organisation to understand the questions it needs to answer and what information would help. Together, we\u2019ll look at the records it already holds, who owns them and what can be shared.",
+                "tag": "p"
+            },
+            {
+                "content": "Connecting services to their dependencies",
+                "tag": "h2"
+            },
+            {
+                "content": "Take that same application. A service team might know it helps residents apply for support. A colleague in another team might know that staff also use it to check the progress of applications received by phone. A link between those records could reveal a dependency neither team would see from the software\u2019s name alone.",
+                "tag": "p"
+            },
+            {
+                "content": "Using common definitions would help teams describe these connections in the same way, while recognising that organisations work differently. Each organisation would remain responsible for its own records, with government responsible for the shared model, definitions and standards.",
+                "tag": "p"
+            },
+            {
+                "content": "Informing architecture choices",
+                "tag": "h2"
+            },
+            {
+                "content": "If several organisations face the same difficulty connecting two systems, GDS could work with them to see whether a shared design or product would help. If teams repeatedly need an exception to a standard, we should understand why before proposing a change to guidance or to the checks teams use to assess their designs.",
+                "tag": "p"
+            },
+            {
+                "content": "The evidence might equally explain why two teams need different approaches. Services that look similar can have different users, security requirements or operating arrangements. We\u2019ll review findings with the teams involved before drawing wider conclusions.",
+                "tag": "p"
+            },
+            {
+                "content": "What this could mean for people using services",
+                "tag": "h2"
+            },
+            {
+                "content": "If the council replaces the application in our example, a resident should still be able to ring up and find out what has happened to their request. Knowing that the phone team relies on the same application gives both teams a reason to test that part of the service before the change. That could spare someone a second call or having to explain their circumstances again.",
+                "tag": "p"
+            },
+            {
+                "content": "The person using the service wouldn\u2019t need to know about UKGEAR. The test for us is whether the information helps the people running the service do something differently. In this example, we\u2019d ask whether the team spotted the dependency in time and whether it changed what they tested before switching systems.",
+                "tag": "p"
+            },
+            {
+                "content": "Informing the bigger picture",
+                "tag": "h2"
+            },
+            {
+                "content": "UKGEAR is part of the wider Future Architecture programme, which aims to build firmer foundations for public services. This isn\u2019t about making every organisation use the same technology. It\u2019s about understanding where teams can reuse what already exists, where services need to work together and where different approaches are needed.",
+                "tag": "p"
+            },
+            {
+                "content": "If we can better understand how services depend on technology, teams could plan changes together, avoid buying or building the same things more than once and spot risks earlier. For the public, that could mean fewer disruptions to the services they rely on, even when the technology behind them changes. Discovery will help us understand where UKGEAR could make a difference.",
+                "tag": "p"
+            },
+            {
+                "content": "Help shape UKGEAR",
+                "tag": "h2"
+            },
+            {
+                "content": "If you work in central or local government, or elsewhere in the public sector, we'd love to hear from you.",
+                "tag": "p"
+            },
+            {
+                "content": "Have you faced a technology decision where better information about how systems and services connect would have helped? Perhaps you've struggled to understand the impact of replacing a system or wondered whether another organisation has already solved a similar problem.",
+                "tag": "p"
+            },
+            {
+                "content": "What challenges did you encounter, and what information would have made the decision easier?",
+                "tag": "p"
+            },
+            {
+                "content": "Share your experiences with the team at publicsector.architecture@dsit.gov.uk.",
+                "tag": "p"
+            },
+            {
+                "content": "You can also join Architects Assemble, a community bringing together people from across the public sector to share experiences, exchange ideas and help shape the future of government technology and architecture. Register your interest in joining Architects Assemble",
+                "tag": "p"
+            }
+        ],
+        "link": "https://technology.blog.gov.uk/2026/12/17/how-better-information-could-help-government-make-smarter-technology-decisions/",
+        "blog": "Technology in government",
+        "blog_link": "https://technology.blog.gov.uk",
+        "description": "We\u2019re exploring how public sector teams could use information they already hold to make better technology decisions and protect the services people rely on."
+    },
+    {
         "title": "Travelodge decision does not undermine progress on the Rough Sleeping Programme",
         "authors": [
             "mhclgpress"
